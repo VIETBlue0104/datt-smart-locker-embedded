@@ -25,7 +25,7 @@ Thiết lập firmware hiện tại:
 | Cổng MQTT TLS | `8883` |
 | Client ID của firmware | Locker ID, ví dụ `Tu_1` |
 
-Firmware đồng bộ giờ qua SNTP trước khi kết nối TLS. Nếu đồng bộ giờ thất bại, MQTT không được khởi động.
+Firmware đồng bộ giờ qua SNTP trước khi kết nối TLS. Nếu đồng bộ giờ thất bại, firmware tiếp tục thử lại; MQTT chỉ khởi động sau khi đồng bộ giờ thành công. Wi-Fi được giám sát nền và tự thử kết nối lại: sau khi một lần thử thất bại, lần thử tiếp theo cách tối thiểu 5 giây; nếu một lần thử không hoàn tất trong 15 giây, firmware cũng thử lại. Khi Wi-Fi có IP và MQTT kết nối lại, firmware publish `ONLINE` ngay.
 
 Broker EMQX công cộng phù hợp cho thử nghiệm. Không dùng broker công cộng để vận hành dữ liệu thật: topic không có tính riêng tư/ACL của hệ thống và người khác có thể publish nếu broker cho phép. Khi triển khai thực tế, dùng broker riêng, tài khoản riêng và ACL giới hạn quyền theo Locker ID.
 
@@ -37,7 +37,7 @@ MQTT QoS của các bản tin publish nghiệp vụ là 1. Payload JSON được
 
 | Topic | Payload | Khi nào được gửi | Ý nghĩa |
 |---|---|---|---|
-| `ptit/{id}/status` | `ONLINE` hoặc `OFFLINE` | `ONLINE` khi kết nối và mỗi 30 giây; `OFFLINE` do Last Will khi mất kết nối bất thường | Theo dõi trạng thái kết nối của tủ. Chuỗi thuần, retained, QoS 1; đây là ngoại lệ không phải JSON. |
+| `ptit/{id}/status` | `ONLINE` hoặc `OFFLINE` | `ONLINE` QoS 1 khi kết nối, heartbeat `ONLINE` QoS 0 mỗi 30 giây; `OFFLINE` QoS 1 do Last Will khi mất kết nối bất thường | Theo dõi trạng thái kết nối của tủ. Bản tin retained; heartbeat QoS 0 để tránh xếp hàng và phát lại `ONLINE` cũ sau khi mạng có lại. Đây là ngoại lệ không phải JSON. Firmware dùng MQTT keepalive 5 giây; thời điểm broker phát Last Will còn phụ thuộc timeout của broker, vì vậy `ONLINE` retained có thể tồn tại một khoảng ngắn sau khi Wi-Fi mất. |
 
 Ví dụ với ID `Tu_1`: `ptit/Tu_1/status`.
 
@@ -94,7 +94,7 @@ Firmware subscribe các topic dưới đây theo QoS 1. Payload gửi xuống l�
 | `ptit/{id}/verified/order` | `1` / `0` | Kết quả tra lịch đặt trước cho QR đơn: `1` backend tiếp tục gửi lệnh mở ngăn đã đặt; `0` TFT hiển thị các ngăn khả dụng để shipper chọn. |
 | `ptit/{id}/verified/customer` | số nguyên `-1`, `0` hoặc `n` | Kết quả tra số điện thoại: `-1` không tồn tại; `0` không có đơn; số dương `n` là số đơn tìm được. |
 | `ptit/{id}/verified/qr_otp/failed` | `-1` | QR/OTP nhận hàng không hợp lệ; TFT hiện thông báo sai mã. Giao diện hiện tại điều hướng về màn hình nhập OTP. |
-| `ptit/{id}/locker/open` | `<index>,<mode>` ví dụ `0,deposit`, `1,pickup` hoặc `0,reclaim` | Mở ngăn. `index` bắt đầu từ 0; `deposit` là gửi hàng, `pickup` là khách nhận hàng, `reclaim` là shipper thu hồi hàng. Tủ bắt đầu theo dõi giao dịch để gửi event cảm biến. |
+| `ptit/{id}/locker/open` | `<index>,<mode>` ví dụ `0,deposit`, `1,pickup`, `0,reclaim` hoặc `0,emergency` | Mở ngăn. `index` bắt đầu từ 0; `deposit` là gửi hàng, `pickup` là khách nhận hàng, `reclaim` là shipper thu hồi hàng. `emergency` là admin mở khẩn cấp và không bắt đầu hoặc thay đổi giao dịch. |
 | `ptit/{id}/maintenance/locker` | `1` / `0` | Bật/tắt bảo trì toàn tủ. Khi bật, tủ khóa luồng thao tác thường và hiện màn hình bảo trì. Nên publish retained để khôi phục trạng thái sau reconnect. |
 | `ptit/{id}/maintenance/compartment` | `<index>,<state>` ví dụ `0,1` hoặc `1,0` | Bật/tắt bảo trì một ngăn. Index bắt đầu từ 0; state `1` là bảo trì, `0` là hoạt động. Nên publish retained. |
 
@@ -104,6 +104,7 @@ Firmware subscribe các topic dưới đây theo QoS 1. Payload gửi xuống l�
 - Không có đặt trước: sau `verified/order = 0`, TFT hiển thị các ngăn khả dụng để shipper chọn trực tiếp. Firmware **tự mở ngăn ngay** khi chọn và publish `locker/select_compartment` gồm QR đơn và ngăn để backend lưu đơn. Backend không cần gửi thêm `locker/open` cho lựa chọn này.
 - Nhận hàng: sau khi backend xác minh đúng, backend gửi `locker/open` với mode `pickup`.
 - Không gửi `locker/open` retained; đây là lệnh tức thời, không nên được phát lại khi client reconnect.
+- Firmware bỏ qua retained message trên các topic xác minh và điều khiển; chỉ trạng thái bảo trì retained được áp dụng sau reconnect.
 
 ## 5. Cách theo dõi và thử bằng MQTTX
 

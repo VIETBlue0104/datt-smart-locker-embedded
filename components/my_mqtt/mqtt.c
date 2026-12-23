@@ -2,6 +2,7 @@
 #include "mqtt.h"
 #include "esp_log.h"
 #include "esp_crt_bundle.h"
+#include "wifi.h"
 #include "cJSON.h"
 #include "freertos/FreeRTOS.h"
 #include "freertos/task.h"
@@ -14,6 +15,7 @@
 #define LOCKER_ID            CONFIG_LOCKER_ID
 #define TOPIC_PREFIX         "ptit/" LOCKER_ID "/"   // vd: "ptit/LOCKER_01/"
 #define HEARTBEAT_PERIOD_MS  30000
+#define MQTT_KEEPALIVE_SECONDS 5
 
 static const char *TAG = "MQTT_LIB";
 static esp_mqtt_client_handle_t client = NULL;
@@ -25,7 +27,7 @@ static volatile bool s_maintenance = false;
 static volatile bool s_compartment_maintenance[2] = {false, false};
 
 bool my_mqtt_is_connected(void) {
-    return s_connected;
+    return s_connected && wifi_is_connected();
 }
 
 void my_mqtt_set_maintenance(bool enabled) {
@@ -66,7 +68,7 @@ static bool publish_blocked(const char *topic)
 
 // Publish nguyên văn (dùng cho status/heartbeat và các hàm publish bên dưới)
 static int publish_raw(const char *topic, const char *data, int qos, int retain) {
-    if (client == NULL) return -1;
+    if (client == NULL || !my_mqtt_is_connected()) return -1;
     return esp_mqtt_client_publish(client, topic, data, 0, qos, retain);
 }
 
@@ -74,8 +76,10 @@ static int publish_raw(const char *topic, const char *data, int qos, int retain)
 static void heartbeat_task(void *arg) {
     while (1) {
         vTaskDelay(pdMS_TO_TICKS(HEARTBEAT_PERIOD_MS));
-        if (s_connected) {
-            publish_raw(status_topic, "ONLINE", 1, 1);
+        if (my_mqtt_is_connected()) {
+            // A heartbeat is disposable; QoS 0 prevents stale ONLINE messages
+            // from being queued and delivered after the connection returns.
+            publish_raw(status_topic, "ONLINE", 0, 1);
         }
     }
 }
@@ -85,6 +89,11 @@ static void mqtt_event_handler(void *handler_args, esp_event_base_t base, int32_
 
     switch ((esp_mqtt_event_id_t)event_id) {
         case MQTT_EVENT_CONNECTED:
+            if (!wifi_is_connected()) {
+                s_connected = false;
+                ESP_LOGW(TAG, "Ignoring MQTT connection event without Wi-Fi");
+                break;
+            }
             ESP_LOGI(TAG, "MQTT_EVENT_CONNECTED, locker_id=%s", LOCKER_ID);
             s_connected = true;
             publish_raw(status_topic, "ONLINE", 1, 1);
@@ -106,6 +115,10 @@ static void mqtt_event_handler(void *handler_args, esp_event_base_t base, int32_
 
         case MQTT_EVENT_DATA: {
             ESP_LOGI(TAG, "MQTT_EVENT_DATA");
+            if (!my_mqtt_is_connected()) {
+                ESP_LOGW(TAG, "Ignoring MQTT data while Wi-Fi/MQTT is disconnected");
+                break;
+            }
             if (user_data_callback == NULL) break;
 
             // Bản tin bị chia mảnh -> bỏ qua (payload của dự án đều ngắn)
@@ -129,6 +142,12 @@ static void mqtt_event_handler(void *handler_args, esp_event_base_t base, int32_
             const size_t plen = strlen(TOPIC_PREFIX);
             if (strncmp(topic_tmp, TOPIC_PREFIX, plen) != 0) {
                 ESP_LOGW(TAG, "Topic la, bo qua: %s", topic_tmp);
+                break;
+            }
+            if (event->retain &&
+                strcmp(topic_tmp, TOPIC_PREFIX "maintenance/locker") != 0 &&
+                strcmp(topic_tmp, TOPIC_PREFIX "maintenance/compartment") != 0) {
+                ESP_LOGW(TAG, "Ignoring retained command/result: %s", topic_tmp);
                 break;
             }
             char topic_out[96] = {0};
@@ -156,6 +175,7 @@ void my_mqtt_init(const char *uri, mqtt_data_callback_t data_cb) {
         .credentials.client_id = LOCKER_ID,     // mỗi tủ một client_id, không được trùng
         .credentials.username = CONFIG_MQTT_USERNAME[0] != '\0' ? CONFIG_MQTT_USERNAME : NULL,
         .credentials.authentication.password = CONFIG_MQTT_PASSWORD[0] != '\0' ? CONFIG_MQTT_PASSWORD : NULL,
+        .session.keepalive = MQTT_KEEPALIVE_SECONDS,
         .session.last_will = {
             .topic = status_topic,
             .msg = "OFFLINE",

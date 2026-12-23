@@ -29,11 +29,11 @@ static const char *TAG_EVENT = "EVENT";
 #define TOPIC_EVENT_FMT  "compartment/%d/event"
 #define TOPIC_STATUS_FMT "compartment/%d/status"
 
-#define HX711_ZERO_THRESHOLD_G 5.0f
-//#define HX711_CALIBRATION_FACTOR 434.0f
-#define HX711_CALIBRATION_FACTOR 2280.f
+#define HX711_ZERO_THRESHOLD_G 10.0f
+// ADC counts per gram: 2280 * 8.5 / 45, calibrated with a 45 g reference.
+#define HX711_CALIBRATION_FACTOR 430.6667f
 
-#define MC38_PIN_1 GPIO_NUM_34  // Cảm biến từ cửa ngăn 1
+#define MC38_PIN_1 GPIO_NUM_34  // Cảm biến từ cửa ngăn 1 
 #define MC38_PIN_2 GPIO_NUM_35  // Cảm biến từ cửa ngăn 2
 #define IR_SENSOR_PIN_1 GPIO_NUM_5  // Cảm biến IR ngăn 1
 #define IR_SENSOR_PIN_2 GPIO_NUM_15 // Cảm biến IR ngăn 2
@@ -45,6 +45,8 @@ static const gpio_num_t ir_sensor_pins[2] = {
     IR_SENSOR_PIN_2,
 };
 
+void on_mqtt_data(const char *topic, const char *data, int data_len);
+
 static esp_err_t sync_time_for_tls(void)
 {
     const esp_sntp_config_t config = ESP_NETIF_SNTP_DEFAULT_CONFIG("pool.ntp.org");
@@ -54,7 +56,7 @@ static esp_err_t sync_time_for_tls(void)
         return err;
     }
 
-    err = esp_netif_sntp_sync_wait(pdMS_TO_TICKS(15000));
+    err = esp_netif_sntp_sync_wait(pdMS_TO_TICKS(5000));
     esp_netif_sntp_deinit();
     if (err != ESP_OK) {
         ESP_LOGE(TAG, "SNTP time sync failed: %s", esp_err_to_name(err));
@@ -69,6 +71,21 @@ static esp_err_t sync_time_for_tls(void)
         return ESP_ERR_INVALID_STATE;
     }
     return ESP_OK;
+}
+
+static void mqtt_start_task(void *arg)
+{
+    while (!wifi_is_connected()) {
+        vTaskDelay(pdMS_TO_TICKS(500));
+    }
+
+    while (sync_time_for_tls() != ESP_OK) {
+        ESP_LOGW(TAG, "Will retry TLS time synchronization before starting MQTT");
+        vTaskDelay(pdMS_TO_TICKS(2000));
+    }
+
+    my_mqtt_init("mqtts://broker.emqx.io", on_mqtt_data);
+    vTaskDelete(NULL);
 }
 
 // Cảnh báo cửa mở quá lâu: 60 chu kỳ x 500ms = 30s
@@ -381,6 +398,11 @@ void on_mqtt_data(const char *topic, const char *data, int data_len)
                     waiting_for_reclaim[compartment_idx] = true;
                     waiting_for_deposit[compartment_idx] = false;
                     waiting_for_pickup[compartment_idx] = false;
+                }
+                else if (strcmp(mode_str, "emergency") == 0) {
+                    reset_compartment_transaction(compartment_idx);
+                    ESP_LOGW(TAG, "Emergency unlock requested for compartment %d; no transaction will be started",
+                             compartment_idx + 1);
                 }
                 else {
                     ESP_LOGW(TAG, "Unknown locker open mode: %s", mode_str);
@@ -761,13 +783,8 @@ void app_main(void)
 
     // 1. Config Network
     flash_init();
-    wifi_init_sta("P303", "12344321");
-    vTaskDelay(pdMS_TO_TICKS(5000));
+    wifi_init_sta("113", "11010401");
     qr_queue = xQueueCreate(10, 64);              // tạo queue trước khi MQTT/UART chạy
-    bool mqtt_time_ready = (sync_time_for_tls() == ESP_OK);
-    if (!mqtt_time_ready) {
-        ESP_LOGE(TAG, "MQTT not started because TLS certificate validation requires valid system time");
-    }
 
     // 2. Config Device
     gpio_config_t mc38_conf = {
@@ -808,8 +825,10 @@ void app_main(void)
     gui_init();
     _lock_release(&lvgl_api_lock);
 
-    if (mqtt_time_ready) {
-        my_mqtt_init("mqtts://broker.emqx.io", on_mqtt_data);
+    BaseType_t mqtt_task_result = xTaskCreate(mqtt_start_task, "mqtt_start",
+                                              4096, NULL, 3, NULL);
+    if (mqtt_task_result != pdPASS) {
+        ESP_LOGE(TAG, "Failed to create MQTT startup task");
     }
 
     // 3. Config Task

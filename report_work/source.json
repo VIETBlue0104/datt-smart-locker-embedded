@@ -1,0 +1,4230 @@
+[
+  {
+    "i": 0,
+    "text": "HỌC VIỆN CÔNG NGHỆ BƯU CHÍNH VIỄN THÔNG"
+  },
+  {
+    "i": 1,
+    "text": "KHOA VIỄN THÔNG I"
+  },
+  {
+    "i": 2,
+    "text": ""
+  },
+  {
+    "i": 3,
+    "text": ""
+  },
+  {
+    "i": 4,
+    "text": ""
+  },
+  {
+    "i": 5,
+    "text": "ĐỀ CƯƠNG ĐỒ ÁN TỐT NGHIỆP"
+  },
+  {
+    "i": 6,
+    "text": "ĐỀ TÀI: BẢN ĐỒ HỆ THỐNGTỦ GIAO NHẬN ĐỒ THÔNG MINHỨNG DỤNG IoT"
+  },
+  {
+    "i": 7,
+    "text": ""
+  },
+  {
+    "i": 8,
+    "text": ""
+  },
+  {
+    "i": 9,
+    "text": "Giảng viên hướng dẫn"
+  },
+  {
+    "i": 10,
+    "text": "TS. Ngô Thị Thu Trang"
+  },
+  {
+    "i": 11,
+    "text": "Tên thành viên"
+  },
+  {
+    "i": 12,
+    "text": "Mã sinh viên"
+  },
+  {
+    "i": 13,
+    "text": "Nguyễn Quốc ViệtNguyễn Thành ChungĐoàn Viết Hoàng"
+  },
+  {
+    "i": 14,
+    "text": "B22DCVT578B22DCVT082B22DCVT202"
+  },
+  {
+    "i": 15,
+    "text": ""
+  },
+  {
+    "i": 16,
+    "text": "MỤC LỤC"
+  },
+  {
+    "i": 17,
+    "text": "DANH MỤC CÁC TỪ VIẾT TẮT4"
+  },
+  {
+    "i": 18,
+    "text": "DANH MỤC HÌNH ẢNH6"
+  },
+  {
+    "i": 19,
+    "text": "DANH MỤC BẢNG8"
+  },
+  {
+    "i": 20,
+    "text": "PHẦN MỞ ĐẦU9"
+  },
+  {
+    "i": 21,
+    "text": "1. Lý do chọn đề tài9"
+  },
+  {
+    "i": 22,
+    "text": "2. Mục tiêu đề tài9"
+  },
+  {
+    "i": 23,
+    "text": "3. Đối tượng và phạm vi nghiên cứu10"
+  },
+  {
+    "i": 24,
+    "text": "4. Phương pháp nghiên cứu10"
+  },
+  {
+    "i": 25,
+    "text": "5. Kết quả dự kiến10"
+  },
+  {
+    "i": 26,
+    "text": "CHƯƠNG 1. CƠ SỞ LÝ THUYẾT12"
+  },
+  {
+    "i": 27,
+    "text": "1.1. Tổng quan về IoT12"
+  },
+  {
+    "i": 28,
+    "text": "1.1.1. Khái niệm và đặc điểm của IoT12"
+  },
+  {
+    "i": 29,
+    "text": "1.1.2. Kiến trúc hệ thống IoT12"
+  },
+  {
+    "i": 30,
+    "text": "1.1.3. Các thành phần phần cứng13"
+  },
+  {
+    "i": 31,
+    "text": "1.1.3.1. Bộ điều khiển và các giao tiếp ngoại vi13"
+  },
+  {
+    "i": 32,
+    "text": "1.1.3.2. Cảm biến và thu nhận dữ liệu16"
+  },
+  {
+    "i": 33,
+    "text": "1.1.3.3. Thiết bị nhập và hiển thị thông tin18"
+  },
+  {
+    "i": 34,
+    "text": "1.1.4. Các thành phần phần mềm19"
+  },
+  {
+    "i": 35,
+    "text": "1.1.4.1. Phần mềm nhúng19"
+  },
+  {
+    "i": 36,
+    "text": "1.1.4.2. Phần mềm máy chủ20"
+  },
+  {
+    "i": 37,
+    "text": "1.1.4.3. Cơ sở dữ liệu và hệ quản trị cơ sở dữ liệu21"
+  },
+  {
+    "i": 38,
+    "text": "1.1.4.4. Giao diện người dùng22"
+  },
+  {
+    "i": 39,
+    "text": "1.1.5. Công nghệ kết nối và giao thức truyền thông22"
+  },
+  {
+    "i": 40,
+    "text": "1.1.5.1. Công nghệ kết nối Wi-Fi22"
+  },
+  {
+    "i": 41,
+    "text": "1.1.5.2. Giao thức MQTT23"
+  },
+  {
+    "i": 42,
+    "text": "1.1.5.3. Giao thức HTTP24"
+  },
+  {
+    "i": 43,
+    "text": "1.1.5.4. API theo nguyên tắc REST25"
+  },
+  {
+    "i": 44,
+    "text": "1.1.6. Xác thực và bảo mật trong hệ thống IoT26"
+  },
+  {
+    "i": 45,
+    "text": "1.1.6.1. Xác thực và phân quyền truy cập26"
+  },
+  {
+    "i": 46,
+    "text": "1.1.6.2. Bảo mật đường truyền26"
+  },
+  {
+    "i": 47,
+    "text": "1.1.7. Ứng dụng IoT trong hệ thống tủ giao nhận thông minh27"
+  },
+  {
+    "i": 48,
+    "text": "1.2. Tổng quan về bản đồ số28"
+  },
+  {
+    "i": 49,
+    "text": "1.2.1. Khái niệm và vai trò của bản đồ số28"
+  },
+  {
+    "i": 50,
+    "text": "1.2.2. Dữ liệu không gian và dữ liệu thuộc tính28"
+  },
+  {
+    "i": 51,
+    "text": "1.2.3. Các lớp bản đồ và phương pháp biểu diễn dữ liệu29"
+  },
+  {
+    "i": 52,
+    "text": "1.2.4. Công nghệ và công cụ xây dựng bản đồ số29"
+  },
+  {
+    "i": 53,
+    "text": "1.2.4.1. Bản đồ nền và dịch vụ ô bản đồ29"
+  },
+  {
+    "i": 54,
+    "text": "1.2.4.2. Thư viện Leaflet30"
+  },
+  {
+    "i": 55,
+    "text": "1.2.5. Nguyên lý cung cấp và cập nhật dữ liệu bản đồ30"
+  },
+  {
+    "i": 56,
+    "text": "1.2.6. Cơ sở ứng dụng bản đồ số cho hệ thống tủ31"
+  },
+  {
+    "i": 57,
+    "text": "1.3. Phân tích đạo đức, trách nhiệm và tác động của đề tài32"
+  },
+  {
+    "i": 58,
+    "text": "1.3.1. Bảo vệ dữ liệu và quyền riêng tư32"
+  },
+  {
+    "i": 59,
+    "text": "1.3.2. Trung thực trong thử nghiệm và báo cáo33"
+  },
+  {
+    "i": 60,
+    "text": "1.3.3. An toàn và trách nhiệm với người sử dụng33"
+  },
+  {
+    "i": 61,
+    "text": "1.3.4. Tôn trọng bản quyền và trích dẫn nguồn34"
+  },
+  {
+    "i": 62,
+    "text": "1.3.5. Tác động của đề tài đến môi trường34"
+  },
+  {
+    "i": 63,
+    "text": "1.3.6. Tác động của đề tài đến xã hội35"
+  },
+  {
+    "i": 64,
+    "text": "1.4. Kết luận chương35"
+  },
+  {
+    "i": 65,
+    "text": "CHƯƠNG 2. THIẾT KẾ HỆ THỐNG TỦ GIAO NHẬN ĐỒ THÔNG MINH ỨNG DỤNG IoT36"
+  },
+  {
+    "i": 66,
+    "text": "2.1. Phân tích yêu cầu hệ thống36"
+  },
+  {
+    "i": 67,
+    "text": "2.1.1. Mô tả bài toán và phạm vi triển khai36"
+  },
+  {
+    "i": 68,
+    "text": "2.1.2. Yêu cầu về dữ liệu đầu vào36"
+  },
+  {
+    "i": 69,
+    "text": "2.1.3. Yêu cầu chức năng37"
+  },
+  {
+    "i": 70,
+    "text": "2.1.4. Yêu cầu phi chức năng37"
+  },
+  {
+    "i": 71,
+    "text": "2.2. Sơ đồ kiến trúc tổng thể37"
+  },
+  {
+    "i": 72,
+    "text": "2.2.1. Mô hình tổ chức hệ thống37"
+  },
+  {
+    "i": 73,
+    "text": "2.2.2. Sơ đồ khối và chức năng các thành phần39"
+  },
+  {
+    "i": 74,
+    "text": "2.2.3. Luồng dữ liệu và định danh thiết bị41"
+  },
+  {
+    "i": 75,
+    "text": "2.3. Xây dựng phần cứng41"
+  },
+  {
+    "i": 76,
+    "text": "2.3.1. Lựa chọn các thành phần phần cứng41"
+  },
+  {
+    "i": 77,
+    "text": "2.3.2. Sơ đồ đấu nối và xử lý tín hiệu cảm biến42"
+  },
+  {
+    "i": 78,
+    "text": "2.3.3. Mạch điều khiển khóa và hệ thống nguồn45"
+  },
+  {
+    "i": 79,
+    "text": "2.4. Xây dựng cơ sở dữ liệu47"
+  },
+  {
+    "i": 80,
+    "text": "2.4.1. Các thực thể và mối quan hệ47"
+  },
+  {
+    "i": 81,
+    "text": "2.4.2. Cấu trúc các bảng dữ liệu49"
+  },
+  {
+    "i": 82,
+    "text": "2.4.3. Ràng buộc dữ liệu và quản lý trạng thái50"
+  },
+  {
+    "i": 83,
+    "text": "2.5. Xây dựng phần mềm hệ thống51"
+  },
+  {
+    "i": 84,
+    "text": "2.5.1. Xây dựng chương trình điều khiển ESP3251"
+  },
+  {
+    "i": 85,
+    "text": "2.5.1.1. Cấu hình thiết bị và mạng.51"
+  },
+  {
+    "i": 86,
+    "text": "2.5.1.2. Phân chia tác vụ57"
+  },
+  {
+    "i": 87,
+    "text": "2.5.2. Ứng dụng Spring Boot để xây dựng máy chủ63"
+  },
+  {
+    "i": 88,
+    "text": "2.5.2.1. Đăng nhập và xác thực63"
+  },
+  {
+    "i": 89,
+    "text": "2.5.2.2. Vai trò các người dung65"
+  },
+  {
+    "i": 90,
+    "text": "2.5.2.3. Đơn hàng và tủ67"
+  },
+  {
+    "i": 91,
+    "text": "2.5.3. Ứng dụng MQTT/TLS để trao đổi dữ liệu69"
+  },
+  {
+    "i": 92,
+    "text": "2.5.4. Xây dựng giao diện quản lý web69"
+  },
+  {
+    "i": 93,
+    "text": "2.6. Xây dựng các quy trình giao nhận và quản lý tủ71"
+  },
+  {
+    "i": 94,
+    "text": "2.6.1. Quy trình lựa chọn tủ và đặt ngăn71"
+  },
+  {
+    "i": 95,
+    "text": "2.6.2. Quy trình gửi hàng71"
+  },
+  {
+    "i": 96,
+    "text": "2.6.3. Quy trình xác thực và nhận hàng72"
+  },
+  {
+    "i": 97,
+    "text": "2.6.4. Quy trình quản lý nhiều tủ và bưu kiện73"
+  },
+  {
+    "i": 98,
+    "text": "2.6.5. Xử lý tình huống bất thường73"
+  },
+  {
+    "i": 99,
+    "text": "2.7. Thiết kế mẫu tủ và tích hợp hệ thống73"
+  },
+  {
+    "i": 100,
+    "text": "2.7.1. Thiết kế kết cấu mẫu tủ73"
+  },
+  {
+    "i": 101,
+    "text": "2.7.2. Lắp ráp mẫu tủ và tích hợp phần cứng, phần mềm74"
+  },
+  {
+    "i": 102,
+    "text": "2.8. Kết luận chương74"
+  },
+  {
+    "i": 103,
+    "text": "CHƯƠNG 3. BẢN ĐỒ SỐ HỆ THỐNG TỦ GIAO NHẬN75"
+  },
+  {
+    "i": 104,
+    "text": "3.1. Yêu cầu và mô hình chức năng bản đồ số75"
+  },
+  {
+    "i": 105,
+    "text": "3.1.1. Yêu cầu hiển thị và tương tác75"
+  },
+  {
+    "i": 106,
+    "text": "3.1.2. Yêu cầu về dữ liệu và tính nhất quán75"
+  },
+  {
+    "i": 107,
+    "text": "3.2. Xây dựng dữ liệu vị trí và tình trạng tủ75"
+  },
+  {
+    "i": 108,
+    "text": "3.2.1. Dữ liệu vị trí và thông tin nhận diện tủ75"
+  },
+  {
+    "i": 109,
+    "text": "3.2.2. Quy tắc xác định tình trạng tủ76"
+  },
+  {
+    "i": 110,
+    "text": "3.3. Xây dựng chức năng cung cấp dữ liệu cho bản đồ76"
+  },
+  {
+    "i": 111,
+    "text": "3.3.1. Dữ liệu danh sách và chi tiết tủ76"
+  },
+  {
+    "i": 112,
+    "text": "3.3.2. Kiểm tra dữ liệu và quyền truy cập77"
+  },
+  {
+    "i": 113,
+    "text": "3.4. Ứng dụng Leaflet để xây dựng giao diện bản đồ77"
+  },
+  {
+    "i": 114,
+    "text": "3.4.1. Bản đồ nền và lớp điểm vị trí tủ77"
+  },
+  {
+    "i": 115,
+    "text": "3.4.2. Ký hiệu, nhãn và chú giải tình trạng78"
+  },
+  {
+    "i": 116,
+    "text": "3.4.3. Thông tin chi tiết và các công cụ tra cứu79"
+  },
+  {
+    "i": 117,
+    "text": "3.5. Cập nhật dữ liệu và tích hợp bản đồ với hệ thống tủ81"
+  },
+  {
+    "i": 118,
+    "text": "3.5.1. Luồng cập nhật từ thiết bị đến bản đồ81"
+  },
+  {
+    "i": 119,
+    "text": "3.5.2. Đồng bộ khi kết nối lại và bổ sung tủ81"
+  },
+  {
+    "i": 120,
+    "text": "3.6. Thử nghiệm và đánh giá81"
+  },
+  {
+    "i": 121,
+    "text": "3.6.1. Môi trường và kịch bản thử nghiệm81"
+  },
+  {
+    "i": 122,
+    "text": "3.6.2. Thử nghiệm giao nhận và quản lý nhiều tủ82"
+  },
+  {
+    "i": 123,
+    "text": "3.6.3. Thử nghiệm các chức năng bản đồ82"
+  },
+  {
+    "i": 124,
+    "text": "3.6.4. Tiêu chí đánh giá và tổng hợp kết quả82"
+  },
+  {
+    "i": 125,
+    "text": "3.7. Kết luận chương83"
+  },
+  {
+    "i": 126,
+    "text": "KẾT LUẬN VÀ HƯỚNG PHÁT TRIỂN84"
+  },
+  {
+    "i": 127,
+    "text": "TÀI LIỆU THAM KHẢO85"
+  },
+  {
+    "i": 128,
+    "text": ""
+  },
+  {
+    "i": 129,
+    "text": ""
+  },
+  {
+    "i": 130,
+    "text": "DANH MỤC CÁC TỪ VIẾT TẮT"
+  },
+  {
+    "i": 131,
+    "text": "Từ viết tắt"
+  },
+  {
+    "i": 132,
+    "text": "Tiếng Anh"
+  },
+  {
+    "i": 133,
+    "text": "Tiếng Việt"
+  },
+  {
+    "i": 134,
+    "text": "IoT"
+  },
+  {
+    "i": 135,
+    "text": "Internet of Things"
+  },
+  {
+    "i": 136,
+    "text": "Internet vạn vật"
+  },
+  {
+    "i": 137,
+    "text": "MCU"
+  },
+  {
+    "i": 138,
+    "text": "Microcontroller Unit"
+  },
+  {
+    "i": 139,
+    "text": "Vi điều khiển"
+  },
+  {
+    "i": 140,
+    "text": "API"
+  },
+  {
+    "i": 141,
+    "text": "Application Programming Interface"
+  },
+  {
+    "i": 142,
+    "text": "Giao diện lập trình ứng dụng"
+  },
+  {
+    "i": 143,
+    "text": "MQTT"
+  },
+  {
+    "i": 144,
+    "text": "Message Queuing Telemetry Transport"
+  },
+  {
+    "i": 145,
+    "text": "Giao thức truyền tải dữ liệu đo xa theo hàng đợi thông điệp"
+  },
+  {
+    "i": 146,
+    "text": "HTTP"
+  },
+  {
+    "i": 147,
+    "text": "Hypertext Transfer Protocol"
+  },
+  {
+    "i": 148,
+    "text": "Giao thức truyền tin siêu văn bản"
+  },
+  {
+    "i": 149,
+    "text": "UART"
+  },
+  {
+    "i": 150,
+    "text": "Universal Asynchronous Receiver-Transmitter"
+  },
+  {
+    "i": 151,
+    "text": "Giao tiếp nối tiếp bất đồng  bộ"
+  },
+  {
+    "i": 152,
+    "text": "SPI"
+  },
+  {
+    "i": 153,
+    "text": "Serial Peripheral Interface"
+  },
+  {
+    "i": 154,
+    "text": "Giao tiếp ngoại vi nối tiếp"
+  },
+  {
+    "i": 155,
+    "text": "GPIO"
+  },
+  {
+    "i": 156,
+    "text": "General-Purpose Input/Output"
+  },
+  {
+    "i": 157,
+    "text": "Ngõ vào ra đa năng"
+  },
+  {
+    "i": 158,
+    "text": "DMA"
+  },
+  {
+    "i": 159,
+    "text": "Direct Memory Access"
+  },
+  {
+    "i": 160,
+    "text": "Truy cập bộ nhớ trực tiếp"
+  },
+  {
+    "i": 161,
+    "text": "DC"
+  },
+  {
+    "i": 162,
+    "text": "Data / Command"
+  },
+  {
+    "i": 163,
+    "text": "Dữ liệu/lệnh"
+  },
+  {
+    "i": 164,
+    "text": "CS"
+  },
+  {
+    "i": 165,
+    "text": "Chip Select"
+  },
+  {
+    "i": 166,
+    "text": "Chân chọn chip"
+  },
+  {
+    "i": 167,
+    "text": "RTOS"
+  },
+  {
+    "i": 168,
+    "text": "Real-Time Operating System"
+  },
+  {
+    "i": 169,
+    "text": "Hệ điều hành thời gian thực"
+  },
+  {
+    "i": 170,
+    "text": "STA"
+  },
+  {
+    "i": 171,
+    "text": "Station"
+  },
+  {
+    "i": 172,
+    "text": "Chế độ trạm (kết nối vào điểm truy cập Wi-Fi)"
+  },
+  {
+    "i": 173,
+    "text": "TFT"
+  },
+  {
+    "i": 174,
+    "text": "Thin-Film Transistor"
+  },
+  {
+    "i": 175,
+    "text": "Màn hình bóng bán dẫn màng mỏng"
+  },
+  {
+    "i": 176,
+    "text": "TLS"
+  },
+  {
+    "i": 177,
+    "text": "Transport Layer Security"
+  },
+  {
+    "i": 178,
+    "text": "Giao thức bảo mật tầng giao vận"
+  },
+  {
+    "i": 179,
+    "text": "URL"
+  },
+  {
+    "i": 180,
+    "text": "Uniform Resource Locator"
+  },
+  {
+    "i": 181,
+    "text": "Định vị tài nguyên thống nhất"
+  },
+  {
+    "i": 182,
+    "text": "Wi-Fi"
+  },
+  {
+    "i": 183,
+    "text": "Wireless Fidelity"
+  },
+  {
+    "i": 184,
+    "text": "Mạng không dây"
+  },
+  {
+    "i": 185,
+    "text": "OTP"
+  },
+  {
+    "i": 186,
+    "text": "One-Time Password"
+  },
+  {
+    "i": 187,
+    "text": "Mật khẩu dùng một lần"
+  },
+  {
+    "i": 188,
+    "text": "QR"
+  },
+  {
+    "i": 189,
+    "text": "Quick Response"
+  },
+  {
+    "i": 190,
+    "text": "Mã phản hồi nhanh"
+  },
+  {
+    "i": 191,
+    "text": "LVGL"
+  },
+  {
+    "i": 192,
+    "text": "Light and Versatile Graphics Library"
+  },
+  {
+    "i": 193,
+    "text": "Thư viện đồ họa nhẹ và linh hoạt"
+  },
+  {
+    "i": 194,
+    "text": "IR"
+  },
+  {
+    "i": 195,
+    "text": "Infrared"
+  },
+  {
+    "i": 196,
+    "text": "Hồng ngoại"
+  },
+  {
+    "i": 197,
+    "text": ""
+  },
+  {
+    "i": 198,
+    "text": "DANH MỤC HÌNH ẢNH"
+  },
+  {
+    "i": 199,
+    "text": "Hình 1. 1. Mô hình kiến trúc IoT 4 lớp12"
+  },
+  {
+    "i": 200,
+    "text": "Hình 1. 2. Vi điều khiển ESP3213"
+  },
+  {
+    "i": 201,
+    "text": "Hình 1. 3. Chuẩn giao tiếp UART14"
+  },
+  {
+    "i": 202,
+    "text": "Hình 1. 4. Chuẩn giao tiếp SPI nhiều thiết bị14"
+  },
+  {
+    "i": 203,
+    "text": "Hình 1. 5. Cảm biến MC-3815"
+  },
+  {
+    "i": 204,
+    "text": "Hình 1. 6. Kết nối giữa HX711 và Loadcell16"
+  },
+  {
+    "i": 205,
+    "text": "Hình 1. 7. Cảm biến hồng ngoại17"
+  },
+  {
+    "i": 206,
+    "text": "Hình 1. 8. Đầu đọc QR code GM6518"
+  },
+  {
+    "i": 207,
+    "text": "Hình 1. 9. Kiến trúc giao thức MQTT22"
+  },
+  {
+    "i": 208,
+    "text": "Hình 1. 10. Mô hình kiến trúc giao thức HTTP24"
+  },
+  {
+    "i": 209,
+    "text": ""
+  },
+  {
+    "i": 210,
+    "text": "Hình 2. 1.Mô hình tổng thể hệ thống Smart Locker38"
+  },
+  {
+    "i": 211,
+    "text": "Hình 2. 2. Sơ đồ kết nối phần cứng tủ vật lí39"
+  },
+  {
+    "i": 212,
+    "text": "Hình 2. 3. Sơ đồ nguyên lí tổng thể43"
+  },
+  {
+    "i": 213,
+    "text": "Hình 2. 4. Sơ đồ nguyên lí kết nối màn hình43"
+  },
+  {
+    "i": 214,
+    "text": "Hình 2. 5. Sơ đồ nguyên lí khối cảm biến44"
+  },
+  {
+    "i": 215,
+    "text": "Hình 2. 6. Sơ đồ nguyên lí kết nối Module GM6545"
+  },
+  {
+    "i": 216,
+    "text": "Hình 2. 7. Sơ đồ nguyên lí điều khiển khóa điện45"
+  },
+  {
+    "i": 217,
+    "text": "Hình 2. 8. Sơ đồ nguyên lí điều khiển còi cảnh báo46"
+  },
+  {
+    "i": 218,
+    "text": "Hình 2. 9. Sơ đồ nguyên lí khối nguồn cấp47"
+  },
+  {
+    "i": 219,
+    "text": "Hình 2. 10. Lược đồ ERD48"
+  },
+  {
+    "i": 220,
+    "text": "Hình 2. 11. Khỏi tạo bus SPI51"
+  },
+  {
+    "i": 221,
+    "text": "Hình 2. 12. Các hàm tạo màn hình làm việc52"
+  },
+  {
+    "i": 222,
+    "text": "Hình 2. 13. Các hàm thao tác chính52"
+  },
+  {
+    "i": 223,
+    "text": "Hình 2. 14. Cấu hình đường truyền UART53"
+  },
+  {
+    "i": 224,
+    "text": "Hình 2. 15. Cấu hình khóa và hàm mở khóa53"
+  },
+  {
+    "i": 225,
+    "text": "Hình 2. 16. Cấu hình HX71154"
+  },
+  {
+    "i": 226,
+    "text": "Hình 2. 17. Đọc giá trị thô54"
+  },
+  {
+    "i": 227,
+    "text": "Hình 2. 18. Cấu hình Wi-fi chế độ STA55"
+  },
+  {
+    "i": 228,
+    "text": "Hình 2. 19. Xử lí sự kiện Wi-fi55"
+  },
+  {
+    "i": 229,
+    "text": "Hình 2. 20. Cấu hình giao thức MQTT56"
+  },
+  {
+    "i": 230,
+    "text": "Hình 2. 21. Xử lí sự kiện MQTT57"
+  },
+  {
+    "i": 231,
+    "text": "Hình 2. 22. Các tác vụ chính57"
+  },
+  {
+    "i": 232,
+    "text": "Hình 2. 23. Quản lí trong tác vụ Business58"
+  },
+  {
+    "i": 233,
+    "text": "Hình 2. 24. Logic Task thu thập dữ liệu cảm biến59"
+  },
+  {
+    "i": 234,
+    "text": "Hình 2. 25. Logic tác vụ cảnh báo60"
+  },
+  {
+    "i": 235,
+    "text": "Hình 2. 26. Logic xử lí giao dịch gửi phía shipper61"
+  },
+  {
+    "i": 236,
+    "text": "Hình 2. 27. Logic xử lí giao dịch nhận phía khách hàng62"
+  },
+  {
+    "i": 237,
+    "text": "Hình 2. 28. Logic xử lí thu hồi62"
+  },
+  {
+    "i": 238,
+    "text": "Hình 2. 29. Logic API admin/orders và /maintance-logs65"
+  },
+  {
+    "i": 239,
+    "text": "Hình 2. 30. Logic API tạo mã định danh QR và xác minh danh tính hợp lệ66"
+  },
+  {
+    "i": 240,
+    "text": "Hình 2. 31. Logic API bảo trì68"
+  },
+  {
+    "i": 241,
+    "text": "Hình 2. 32. Các API cho nhóm đơn hàng68"
+  },
+  {
+    "i": 242,
+    "text": "Hình 2. 33. Giao diện quản trị viên70"
+  },
+  {
+    "i": 243,
+    "text": "Hình 2. 34. Giao diện của Shipper70"
+  },
+  {
+    "i": 244,
+    "text": "Hình 2. 35. Quy trình gửi hàng71"
+  },
+  {
+    "i": 245,
+    "text": "Hình 2. 36. Quy trình nhận hàng72"
+  },
+  {
+    "i": 246,
+    "text": ""
+  },
+  {
+    "i": 247,
+    "text": "Hình 3. 1. API lấy danh sách tủ để hiển thị trạng thái lên bản đồ76"
+  },
+  {
+    "i": 248,
+    "text": "Hình 3. 2. Giao diện bản đồ số78"
+  },
+  {
+    "i": 249,
+    "text": "Hình 3. 3. Gán nhận dạngi cho trạng thái Maintance và OFFLINE78"
+  },
+  {
+    "i": 250,
+    "text": "Hình 3. 4. Gán nhận dạng cho trạng thái BUSY và AVAILABLE79"
+  },
+  {
+    "i": 251,
+    "text": "Hình 3. 5. Khách hàng tra cứu vị trí tủ gần nhất80"
+  },
+  {
+    "i": 252,
+    "text": "Hình 3. 6. Hiển thị lộ trình giao hàng80"
+  },
+  {
+    "i": 253,
+    "text": "Hình 3. 7. Dữ liệu đẩy lên MQTTX từ tủ vật lí82"
+  },
+  {
+    "i": 254,
+    "text": ""
+  },
+  {
+    "i": 255,
+    "text": ""
+  },
+  {
+    "i": 256,
+    "text": ""
+  },
+  {
+    "i": 257,
+    "text": ""
+  },
+  {
+    "i": 258,
+    "text": ""
+  },
+  {
+    "i": 259,
+    "text": ""
+  },
+  {
+    "i": 260,
+    "text": "DANH MỤC BẢNG"
+  },
+  {
+    "i": 261,
+    "text": "Bảng 2. 1. Chức năng, đầu vào, đầu ra và liên kết của các khối trong tủ vật lý40"
+  },
+  {
+    "i": 262,
+    "text": "Bảng 2. 2. Bảng chân kết nối thiết bị42"
+  },
+  {
+    "i": 263,
+    "text": "Bảng 2. 3. Bảng mô tả mối quan hệ49"
+  },
+  {
+    "i": 264,
+    "text": "Bảng 2. 4. Bảng phân chia các nhóm mã nguồn máy chủ63"
+  },
+  {
+    "i": 265,
+    "text": "Bảng 2. 5. Các API xác thực và quản lí tài khoản người dung64"
+  },
+  {
+    "i": 266,
+    "text": ""
+  },
+  {
+    "i": 267,
+    "text": "Bảng 3. 1. Quy tắc xác định tình trạng tủ trên Marker77"
+  },
+  {
+    "i": 268,
+    "text": ""
+  },
+  {
+    "i": 269,
+    "text": ""
+  },
+  {
+    "i": 270,
+    "text": "PHẦN MỞ ĐẦU"
+  },
+  {
+    "i": 271,
+    "text": "1. Lý do chọn đề tài"
+  },
+  {
+    "i": 272,
+    "text": "Trong giao nhận bưu kiện, một tình huống thường gặp là người nhận không có mặt vào thời điểm giao hàng. Khi đó, người giao hàng phải chờ, liên hệ lại hoặc thực hiện lại lượt giao vào thời điểm khác, làm mất thời gian của cả hai bên và làm quy trình giao nhận kém hiệu quả. Việc người nhận phải sắp xếp để có mặt đúng giờ cũng gây bất tiện, nhất là với những người có lịch làm việc cố định."
+  },
+  {
+    "i": 273,
+    "text": "Tủ giao nhận thông minh là một hướng giải quyết, vì tạo ra điểm giao nhận trung gian giữa người giao và người nhận. Nhân viên chỉ cần gửi bưu kiện vào một ngăn tủ rồi rời đi, còn người nhận chủ động đến lấy hàng vào thời điểm thuận tiện bằng mã QR hoặc mã OTP. Hai bên không cần gặp nhau trực tiếp, và việc nhận hàng được kiểm soát bằng xác thực thay vì dựa vào sự có mặt của người nhận."
+  },
+  {
+    "i": 274,
+    "text": "Khi hệ thống gồm nhiều tủ đặt ở nhiều địa điểm, người dùng và người quản lý cần biết tủ nằm ở đâu và đang ở tình trạng nào. Bản đồ số đáp ứng nhu cầu này: người dùng tra cứu vị trí, xem tủ còn chỗ hay không và có đang kết nối hay không để lựa chọn điểm giao nhận phù hợp, còn người quản lý theo dõi tập trung nhiều địa điểm trên cùng một giao diện. Từ những lý do trên, nhóm chọn đề tài xây dựng mô hình tủ giao nhận thông minh ứng dụng IoT kết hợp bản đồ số."
+  },
+  {
+    "i": 275,
+    "text": "2. Mục tiêu đề tài"
+  },
+  {
+    "i": 276,
+    "text": "Mục tiêu chung của đề tài là xây dựng mô hình tủ giao nhận ứng dụng IoT, có khả năng xác thực người dùng, điều khiển khóa và xác nhận việc gửi, nhận hàng dựa trên dữ liệu cảm biến, đồng thời hỗ trợ quản lý nhiều tủ thông qua bản đồ số."
+  },
+  {
+    "i": 277,
+    "text": "Để đạt mục tiêu này, nhóm xây dựng hệ thống gồm bốn thành phần: chương trình điều khiển trên vi điều khiển, máy chủ xử lý nghiệp vụ, cơ sở dữ liệu lưu trữ thông tin và giao diện web để quản lý nhiều tủ. Về phần giao nhận, hệ thống thực hiện xác thực bằng mã QR hoặc OTP, điều khiển khóa ngăn tủ và dùng dữ liệu cảm biến để xác nhận hàng đã được gửi hoặc đã được nhận."
+  },
+  {
+    "i": 278,
+    "text": "Về phần bản đồ số, hệ thống hiển thị vị trí của các tủ, số ngăn còn khả dụng và tình trạng của từng tủ, gồm rỗi, bận. Cuối cùng, hoạt động của toàn hệ thống được đánh giá thông qua các kịch bản thử nghiệm, nhằm kiểm tra xem các chức năng trên có vận hành đúng và nhất quán hay không."
+  },
+  {
+    "i": 279,
+    "text": "3. Đối tượng và phạm vi nghiên cứu"
+  },
+  {
+    "i": 280,
+    "text": "Đối tượng nghiên cứu của đề tài gồm kiến trúc IoT, phần cứng nhúng, giao thức truyền thông, dữ liệu và quy trình giao nhận, cùng công nghệ biểu diễn vị trí, tình trạng tủ và hỗ trợ dẫn đường trên bản đồ web."
+  },
+  {
+    "i": 281,
+    "text": "Về phạm vi triển khai, hệ thống quản lý 11 tủ, gồm một tủ vật lý và 10 tủ ảo. Tủ vật lý có khoảng 2 đến 3 ngăn, dùng vi điều khiển ESP32 kết hợp các cảm biến, khóa và màn hình, nhằm kiểm chứng hoạt động của phần cứng thực tế: xác thực bằng mã QR hoặc OTP, điều khiển khóa và xác nhận gửi, nhận hàng bằng dữ liệu cảm biến. 10 tủ ảo được tạo trên hệ thống web, mỗi tủ có tọa độ, tên, địa chỉ, số ngăn và tình trạng riêng, nhằm kiểm tra khả năng quản lý nhiều tủ ở nhiều địa điểm và hiển thị trên bản đồ mà không phải chế tạo thêm tủ vật lý. Vị trí các tủ được đăng ký bằng tọa độ, tên và địa chỉ. Trên bản đồ, người dùng xem được vị trí, số ngăn khả dụng và tình trạng của từng tủ, đồng thời được hỗ trợ dẫn đường đến tủ đã chọn."
+  },
+  {
+    "i": 282,
+    "text": "Về giới hạn, đề tài chưa tích hợp trực tiếp với hệ thống của doanh nghiệp vận chuyển và chưa hỗ trợ xác thực giao nhận khi tủ mất kết nối với máy chủ. Do chỉ có một tủ vật lý, hoạt động của phần cứng và dữ liệu cảm biến chỉ được kiểm chứng trên tủ này; các tủ ảo phục vụ việc kiểm tra quản lý nhiều tủ và hiển thị, không dùng để đánh giá phần cứng. Những nội dung nằm ngoài phạm vi thử nghiệm có thể xem là hướng phát triển tiếp theo."
+  },
+  {
+    "i": 283,
+    "text": "4. Phương pháp nghiên cứu"
+  },
+  {
+    "i": 284,
+    "text": "Đề tài kết hợp nghiên cứu lý thuyết với xây dựng và thử nghiệm thực tế. Trước hết, nhóm tìm hiểu cơ sở lý thuyết về IoT và bản đồ số, đồng thời phân tích yêu cầu của quy trình giao nhận để làm căn cứ lựa chọn công nghệ và xác định các thành phần của hệ thống."
+  },
+  {
+    "i": 285,
+    "text": "Tiếp theo, nhóm triển khai mô hình tủ, chương trình điều khiển, máy chủ và bản đồ theo các yêu cầu đã xác định. Sau khi xây dựng, hệ thống được thử nghiệm theo các kịch bản giao nhận. Trong mỗi kịch bản, nhóm đối chiếu dữ liệu tại bốn vị trí là thiết bị, máy chủ, cơ sở dữ liệu và giao diện, để kiểm tra dữ liệu có được truyền, lưu và hiển thị nhất quán hay không. Cách đối chiếu này cũng giúp xác định thành phần nào phát sinh lỗi khi có sai lệch."
+  },
+  {
+    "i": 286,
+    "text": "5. Kết quả dự kiến"
+  },
+  {
+    "i": 287,
+    "text": "Kết quả dự kiến của đề tài gồm các sản phẩm. Về phần cứng và phần nhúng có mẫu tủ A, thiết bị mô phỏng tủ B và chương trình chạy trên ESP32. Về phần mềm có máy chủ Spring Boot, cơ sở dữ liệu MySQL, giao diện quản lý và bản đồ số hiển thị vị trí, tình trạng các tủ."
+  },
+  {
+    "i": 288,
+    "text": "Cùng với sản phẩm, hồ sơ đồ án bao gồm sơ đồ kiến trúc hệ thống, sơ đồ phần cứng, mô hình dữ liệu, lưu đồ giao nhận, bản vẽ mẫu tủ và báo cáo thử nghiệm, đánh giá. Bộ hồ sơ này ghi lại thiết kế và kết quả đạt được, làm cơ sở để người khác hiểu, kiểm tra và phát triển tiếp hệ thống."
+  },
+  {
+    "i": 289,
+    "text": ""
+  },
+  {
+    "i": 290,
+    "text": "CHƯƠNG 1. CƠ SỞ LÝ THUYẾT"
+  },
+  {
+    "i": 291,
+    "text": "1.1. Tổng quan về IoT"
+  },
+  {
+    "i": 292,
+    "text": "1.1.1. Khái niệm và đặc điểm của IoT"
+  },
+  {
+    "i": 293,
+    "text": "Internet of Things (IoT – Internet vạn vật) là mạng lưới kết nối các thiết bị vật lý thông qua cảm biến, bộ điều khiển nhúng và hạ tầng mạng để thu thập, trao đổi dữ liệu và thực hiện điều khiển từ xa. Các đặc điểm cốt lõi của hệ thống IoT bao gồm tính định danh duy nhất cho từng thiết bị, khả năng thu nhận dữ liệu theo thời gian thực, kết nối liên thông đa nền tảng và tự động hóa quy trình vận hành. Trong bài toán quản lý hạ tầng phân tán như hệ thống tủ giao nhận hàng thông minh, IoT đóng vai trò cầu nối giữa trạng thái vật lý của từng ngăn tủ với hệ thống giám sát trung tâm và người dùng cuối."
+  },
+  {
+    "i": 294,
+    "text": "1.1.2. Kiến trúc hệ thống IoT"
+  },
+  {
+    "i": 295,
+    "text": "Để đảm bảo tính chuẩn hóa, khả năng mở rộng và phân tách rõ ràng trách nhiệm giữa các thành phần, một hệ thống IoT thường được xây dựng dựa trên mô hình kiến trúc tham chiếu bốn lớp gồm: lớp thiết bị (Device Layer), lớp mạng (Network Layer), lớp hỗ trợ dịch vụ (Service Support Layer) và lớp ứng dụng (Application Layer); đồng thời tích hợp hai chức năng xuyên suốt là quản lý và bảo mật. Trong đó, lớp thiết bị đảm nhận việc thu nhận trạng thái vật lý và thực thi tác động điều khiển tại hiện trường; lớp mạng chịu trách nhiệm vận chuyển dữ liệu an toàn giữa thiết bị biên và hạ tầng máy chủ; lớp hỗ trợ dịch vụ thực hiện lưu trữ, xử lý logic nghiệp vụ; và lớp ứng dụng cung cấp giao diện tương tác cho người dùng. Mối liên hệ chặt chẽ giữa các lớp giải thích rõ hai luồng vận hành chính trong hệ thống: luồng dữ liệu đi lên từ thiết bị cảm biến tới ứng dụng giám sát để phản ánh trạng thái thực tế, và luồng điều khiển đi ngược lại từ ứng dụng thông qua máy chủ xuống thiết bị nhằm thực thi các tác vụ như mở khóa ngăn tủ [1]."
+  },
+  {
+    "i": 296,
+    "text": "Cụ thể, lớp thiết bị bao gồm các cảm biến, bộ điều khiển và cơ cấu chấp hành, có nhiệm vụ chuyển đổi các đại lượng vật lý thành tín hiệu số và thực thi lệnh điều khiển nhận được từ hệ thống. Lớp mạng đảm bảo việc kết nối và truyền dữ liệu giữa thiết bị với máy chủ thông qua các công nghệ truyền thông không dây như Wi-Fi hoặc mạng di động, kết hợp với các giao thức ứng dụng như HTTP hoặc MQTT. Lớp hỗ trợ dịch vụ và ứng dụng đóng vai trò trung gian, tiếp nhận dữ liệu từ lớp mạng để xác thực, xử lý, lưu trữ và cung cấp các dịch vụ dùng chung cho các ứng dụng phía trên. Trên cùng, lớp ứng dụng khai thác các dịch vụ này để hiển thị thông tin, tiếp nhận thao tác của người dùng và đáp ứng các nghiệp vụ cụ thể của hệ thống [1]."
+  },
+  {
+    "i": 297,
+    "text": "Bên cạnh bốn lớp chức năng, hai nhóm chức năng quản lý và bảo mật được triển khai xuyên suốt tất cả các lớp. Chức năng quản lý bao gồm giám sát trạng thái hoạt động của thiết bị, cấu hình, cập nhật và xử lý sự cố; chức năng bảo mật bao gồm xác thực thiết bị và người dùng, phân quyền truy cập, bảo vệ tính toàn vẹn và bảo mật của dữ liệu trong quá trình truyền và lưu trữ. Việc tách biệt các lớp như vậy cho phép thay đổi hoặc nâng cấp một lớp mà ít ảnh hưởng đến các lớp còn lại, đồng thời thuận lợi cho việc mở rộng số lượng thiết bị. Kiến trúc bốn lớp cùng các chức năng xuyên suốt được minh họa trong Hình 1.1 [1]."
+  },
+  {
+    "i": 298,
+    "text": ""
+  },
+  {
+    "i": 299,
+    "text": ""
+  },
+  {
+    "i": 300,
+    "text": "Hình 1. 1. Mô hình kiến trúc IoT 4 lớp"
+  },
+  {
+    "i": 301,
+    "text": "1.1.3. Các thành phần phần cứng"
+  },
+  {
+    "i": 302,
+    "text": "1.1.3.1. Bộ điều khiển và các giao tiếp ngoại vi"
+  },
+  {
+    "i": 303,
+    "text": "Trong hệ thống IoT, bộ điều khiển trung tâm đóng vai trò tiếp nhận tín hiệu từ các cảm biến, thực thi chương trình điều khiển theo kịch bản nghiệp vụ và xuất tín hiệu điều khiển các cơ cấu chấp hành. Vi điều khiển được đặc trưng bởi kiến trúc tích hợp CPU, bộ nhớ và các khối ngoại vi trên một vi mạch đơn, giúp tối ưu chi phí và tiêu thụ năng lượng. Để tương tác với thế giới bên ngoài, vi điều khiển sử dụng các chân xuất nhập đa năng (GPIO) cho các tín hiệu mức logic rời rạc, kết hợp cùng các chuẩn giao tiếp nối tiếp phổ biến như UART (giao tiếp không đồng bộ hai dây với các module ngoại vi độc lập), SPI (giao tiếp đồng bộ tốc độ cao phù hợp cho màn hình hiển thị) và I2C (giao tiếp hai dây hỗ trợ kết nối nhiều cảm biến trên cùng một đường truyền). Dựa trên yêu cầu xử lý đa tác vụ, số lượng chân ngoại vi dồi dào cùng khả năng tích hợp sẵn kết nối không dây Wi-Fi/Bluetooth trên chip, vi điều khiển ESP32 được lựa chọn làm bộ điều khiển trung tâm cho đề tài [2]."
+  },
+  {
+    "i": 304,
+    "text": ""
+  },
+  {
+    "i": 305,
+    "text": ""
+  },
+  {
+    "i": 306,
+    "text": "Hình 1. 2. Vi điều khiển ESP32"
+  },
+  {
+    "i": 307,
+    "text": "* GPIO"
+  },
+  {
+    "i": 308,
+    "text": "GPIO (General Purpose Input/Output) là các chân đa dụng cho phép vi điều khiển đọc hoặc xuất tín hiệu số ở hai mức logic cao và thấp. Mỗi chân có thể được lập trình ở chế độ ngõ vào hoặc ngõ ra, đồng thời có thể bật điện trở kéo lên hoặc kéo xuống bên trong để giữ mức logic ổn định khi chưa có tín hiệu tác động. Trên ESP32, các chân GPIO hoạt động ở mức điện áp 3,3 V và dòng cấp ra trên mỗi chân bị giới hạn ở mức thấp, do đó không thể điều khiển trực tiếp các tải công suất lớn. Trong dự án, GPIO được sử dụng ở chế độ ngõ vào để đọc trạng thái đóng hoặc mở của cảm biến từ MC-38 gắn tại ngăn tủ, và ở chế độ ngõ ra để điều khiển khóa điện từ thông qua mạch đệm như relay hoặc transistor nhằm cách ly và bảo vệ vi điều khiển [2]."
+  },
+  {
+    "i": 309,
+    "text": "* UART"
+  },
+  {
+    "i": 310,
+    "text": "UART (Universal Asynchronous Receiver/Transmitter) là chuẩn giao tiếp nối tiếp không đồng bộ, sử dụng hai đường tín hiệu là TX (truyền) và RX (nhận) được nối chéo giữa hai thiết bị. Do không có đường xung nhịp chung, hai bên phải thống nhất trước các thông số như tốc độ truyền (baud rate), số bit dữ liệu, bit dừng và bit chẵn lẻ để khung dữ liệu được giải mã đúng. Chuẩn này có ưu điểm là đơn giản, ít dây và hỗ trợ truyền thông điểm-điểm giữa hai thiết bị. ESP32 tích hợp nhiều bộ UART độc lập, trong đó một bộ thường được dành cho việc nạp chương trình và theo dõi gỡ lỗi qua máy tính. Trong dự án, giao tiếp UART được dùng để nhận dữ liệu mã QR từ module đọc GM65: sau khi giải mã, module gửi chuỗi ký tự chứa nội dung mã về ESP32 để đối chiếu và xử lý [2]."
+  },
+  {
+    "i": 311,
+    "text": ""
+  },
+  {
+    "i": 312,
+    "text": "Hình 1. 3. Chuẩn giao tiếp UART"
+  },
+  {
+    "i": 313,
+    "text": "* SPI"
+  },
+  {
+    "i": 314,
+    "text": "SPI (Serial Peripheral Interface) là chuẩn giao tiếp nối tiếp đồng bộ theo mô hình chủ-tớ, trong đó thiết bị chủ cấp xung nhịp cho thiết bị tớ thông qua đường SCLK. Dữ liệu được truyền đồng thời hai chiều trên hai đường MOSI (chủ gửi tớ) và MISO (tớ gửi chủ), còn việc chọn thiết bị tớ cần giao tiếp được thực hiện bằng đường CS riêng cho mỗi thiết bị. Nhờ có xung nhịp chung và không bị ràng buộc bởi khung dữ liệu cố định, SPI đạt tốc độ truyền cao hơn đáng kể so với UART và I2C, phù hợp với các ứng dụng cần cập nhật lượng dữ liệu lớn như làm mới nội dung màn hình hiển thị. Đổi lại, chuẩn này đòi hỏi nhiều dây tín hiệu hơn, và số đường CS tăng theo số thiết bị tớ. Trong dự án, SPI được sử dụng để kết nối ESP32 với màn hình hiển thị thông tin cho người dùng [2]."
+  },
+  {
+    "i": 315,
+    "text": ""
+  },
+  {
+    "i": 316,
+    "text": "Hình 1. 4. Chuẩn giao tiếp SPI nhiều thiết bị"
+  },
+  {
+    "i": 317,
+    "text": "1.1.3.2. Cảm biến và thu nhận dữ liệu"
+  },
+  {
+    "i": 318,
+    "text": "Cảm biến là thành phần đầu vào có nhiệm vụ chuyển đổi các trạng thái hoặc đại lượng vật lý tại hiện trường thành tín hiệu điện để bộ điều khiển có thể đọc và xử lý. Đối với bài toán giám sát ngăn tủ giao nhận, hệ thống kết hợp ba loại cảm biến chuyên biệt. Thứ nhất là cảm biến từ MC-38 hoạt động dựa trên nguyên lý công tắc từ (Reed Switch), giúp phát hiện trạng thái đóng hoặc mở của cánh cửa tủ. Thứ hai là cảm biến tải trọng (Loadcell) hoạt động dựa trên sự thay đổi điện trở của các điện trở biến dạng khi chịu tải, kết hợp với bộ chuyển đổi tín hiệu tương tự sang số độ phân giải cao HX711 nhằm khuếch đại tín hiệu vi sai yếu và cung cấp giá trị khối lượng cho vi điều khiển, giúp hệ thống phát hiện có hàng trong ngăn tủ. Thứ ba là cảm biến hồng ngoại (IR) hoạt động dựa trên nguyên lý phát và thu tia hồng ngoại phản xạ từ vật thể, giúp phát hiện sự hiện diện của hàng hóa trong ngăn tủ. Việc kết hợp cảm biến tải trọng và cảm biến hồng ngoại giúp hệ thống hạn chế nhận biết nhầm ngăn tủ trống khi bên trong vẫn còn hàng."
+  },
+  {
+    "i": 319,
+    "text": "Cảm biến MC-38 là loại công tắc từ (reed switch) gồm hai phần: phần cảm biến chứa hai lá kim loại đặt trong ống thủy tinh kín và phần nam châm gắn trên cánh cửa. Khi nam châm ở gần, hai lá kim loại bị từ hóa và tiếp xúc với nhau làm mạch đóng; khi nam châm rời xa quá khoảng cách tác động, mạch hở trở lại. Nhờ cấu tạo cơ học đơn giản, cảm biến không cần nguồn cấp riêng, tiêu thụ năng lượng rất thấp và phù hợp để nhận biết trạng thái đóng hoặc mở của ngăn tủ. Tín hiệu từ MC-38 là tín hiệu logic hai mức nên được nối trực tiếp vào chân GPIO của ESP32 kèm điện trở kéo lên. Do tiếp điểm cơ khí có hiện tượng nảy khi đóng ngắt, chương trình cần lọc nhiễu bằng cách đọc lặp lại trong khoảng thời gian ngắn rồi mới xác nhận thay đổi trạng thái [x]."
+  },
+  {
+    "i": 320,
+    "text": ""
+  },
+  {
+    "i": 321,
+    "text": "Hình 1. 5. Cảm biến MC-38"
+  },
+  {
+    "i": 322,
+    "text": "Cảm biến tải trọng (load cell) hoạt động dựa trên hiệu ứng biến dạng của các điện trở biến dạng (strain gauge) được dán trên thân kim loại đàn hồi. Khi chịu lực, thân cảm biến biến dạng làm điện trở của các strain gauge thay đổi, và nhờ được mắc thành cầu Wheatstone, sự thay đổi này được chuyển thành một hiệu điện thế vi sai rất nhỏ, cỡ vài mV, tỷ lệ với khối lượng đặt lên. Mức tín hiệu này quá thấp để vi điều khiển đọc trực tiếp nên cần mạch khuếch đại và chuyển đổi tương tự sang số. Đây là vai trò của bộ chuyển đổi HX711 [11]."
+  },
+  {
+    "i": 323,
+    "text": "HX711 là bộ chuyển đổi ADC độ phân giải 24 bit, tích hợp bộ khuếch đại độ lợi có thể lập trình, được thiết kế riêng cho các ứng dụng cân điện tử. Module giao tiếp với vi điều khiển qua hai chân: chân DT (dữ liệu) và chân SCK (xung nhịp), theo giao thức nối tiếp riêng của HX711, và không thuộc các chuẩn UART, SPI hay I2C. Dữ liệu thô đọc về là một số nguyên chưa mang đơn vị khối lượng, nên hệ thống phải thực hiện hiệu chuẩn gồm hai bước: xác định giá trị tại điểm không tải (tare) và xác định hệ số quy đổi bằng một vật có khối lượng đã biết. Để giảm ảnh hưởng của nhiễu và rung động, giá trị đo thường được lấy trung bình của nhiều lần đọc liên tiếp, và hệ thống chỉ chấp nhận kết quả khi số đo ổn định trong một khoảng thời gian nhất định [11]."
+  },
+  {
+    "i": 324,
+    "text": ""
+  },
+  {
+    "i": 325,
+    "text": "Hình 1. 6. Kết nối giữa HX711 và Loadcell"
+  },
+  {
+    "i": 326,
+    "text": "Bên cạnh cảm biến tải trọng, hệ thống sử dụng cảm biến hồng ngoại (IR) để phát hiện sự hiện diện của vật trong ngăn tủ. Loại cảm biến phản xạ gồm một đèn LED phát tia hồng ngoại và một photodiode hoặc phototransistor thu tia phản xạ. Khi có vật chắn trong vùng phát hiện, tia hồng ngoại bị phản xạ trở lại bộ thu làm thay đổi mức tín hiệu; khi không có vật, lượng tia phản xạ rất nhỏ hoặc bằng không. Mạch so sánh trên module chuyển sự thay đổi này thành tín hiệu logic hai mức, đồng thời cho phép điều chỉnh ngưỡng nhạy bằng biến trở, nên có thể nối trực tiếp vào chân GPIO của ESP32 [x]."
+  },
+  {
+    "i": 327,
+    "text": "Việc dùng thêm cảm biến hồng ngoại xuất phát từ giới hạn của cảm biến tải trọng. Các đơn hàng có khối lượng rất nhỏ tạo ra tín hiệu thấp hơn ngưỡng phân biệt được so với nhiễu và độ trôi của HX711, nên nếu chỉ dựa vào khối lượng, hệ thống có thể kết luận nhầm là ngăn tủ trống. Cảm biến hồng ngoại không phụ thuộc vào khối lượng mà dựa vào sự hiện diện của vật, nhờ đó phát hiện được cả những đơn rất nhẹ. Kết quả từ hai cảm biến được kết hợp: ngăn được coi là có hàng khi khối lượng vượt ngưỡng hoặc cảm biến hồng ngoại ghi nhận có vật, và chỉ coi là trống khi cả hai cùng cho kết quả không có hàng. Cách kết hợp này làm tăng độ tin cậy của việc nhận biết trạng thái ngăn tủ so với dùng riêng từng cảm biến [x]."
+  },
+  {
+    "i": 328,
+    "text": ""
+  },
+  {
+    "i": 329,
+    "text": "Hình 1. 7. Cảm biến hồng ngoại"
+  },
+  {
+    "i": 330,
+    "text": "1.1.3.3. Thiết bị nhập và hiển thị thông tin"
+  },
+  {
+    "i": 331,
+    "text": "Thiết bị nhập và hiển thị đóng vai trò là giao diện tương tác trực tiếp (HMI) giữa người giao hàng, người nhận hàng với hệ thống tủ tại điểm đặt trạm. Về khâu nhập liệu, hệ thống sử dụng đầu đọc mã QR/mã vạch GM65 hoạt động dựa trên nguyên lý cảm biến quang học kết hợp bộ xử lý ảnh tích hợp để giải mã nhanh các mã hai chiều và truyền chuỗi ký tự thu được về vi điều khiển qua giao tiếp UART. Về khâu hiển thị và thao tác, màn hình màu TFT tích hợp cảm ứng đảm nhận việc hiển thị trực quan hướng dẫn sử dụng, mã trạng thái ngăn tủ, thông báo lỗi, đồng thời cho phép người dùng nhập mã PIN hoặc lựa chọn thao tác trực tiếp trên màn hình. Một nguyên tắc quan trọng trong xử lý nghiệp vụ được xác định rõ: việc đầu đọc GM65 đọc được một chuỗi mã hoàn chỉnh chỉ mang ý nghĩa thu nhận thành công dữ liệu đầu vào về mặt vật lý, hoàn toàn không đồng nghĩa với việc mã đó hợp lệ; toàn bộ quá trình kiểm tra tính đúng đắn, thời hạn sử dụng và quyền truy cập của mã phải do chức năng xác thực của hệ thống đảm nhận [7]."
+  },
+  {
+    "i": 332,
+    "text": "Đầu đọc mã GM65 là module quét mã vạch và mã QR có tích hợp camera, nguồn sáng và bộ giải mã ngay trên module. Khi quét, module tự nhận dạng mã, giải mã thành chuỗi ký tự rồi gửi kết quả về vi điều khiển qua giao tiếp UART với khung dữ liệu 8 bit, không kiểm tra chẵn lẻ, 1 bit dừng; tốc độ truyền mặc định thường là 9600 baud. Module hỗ trợ nhiều chế độ quét như quét liên tục hoặc quét theo lệnh, cho phép ESP32 chủ động bật hoặc tắt việc quét tùy tình huống để giảm đọc trùng và tiết kiệm năng lượng. Vì vậy, bộ vi điều khiển chỉ cần nhận chuỗi ký tự rồi xử lý, không phải tự giải mã hình ảnh [7]."
+  },
+  {
+    "i": 333,
+    "text": ""
+  },
+  {
+    "i": 334,
+    "text": "Hình 1. 8. Đầu đọc QR code GM65"
+  },
+  {
+    "i": 335,
+    "text": "1.1.4. Các thành phần phần mềm"
+  },
+  {
+    "i": 336,
+    "text": "1.1.4.1. Phần mềm nhúng"
+  },
+  {
+    "i": 337,
+    "text": "Phần mềm nhúng của hệ thống được viết bằng ngôn ngữ C và nạp vào bộ nhớ flash của ESP32. Vi điều khiển này có hai nhân xử lý và được hỗ trợ hệ điều hành thời gian thực FreeRTOS, cho phép chia chương trình thành nhiều tác vụ chạy song song, chẳng hạn một tác vụ đọc cảm biến, một tác vụ xử lý mạng và một tác vụ cập nhật giao diện. Cách chia này giúp các công việc có thời gian xử lý khác nhau không chờ nhau, ví dụ việc đọc mã QR hoặc chờ phản hồi từ máy chủ không làm đứng việc làm mới màn hình hay theo dõi trạng thái cửa ."
+  },
+  {
+    "i": 338,
+    "text": "Chương trình được tổ chức thành các mô-đun độc lập, mỗi mô-đun phụ trách một thiết bị hoặc một chức năng: mô-đun đọc cảm biến cửa MC-38, mô-đun đo khối lượng với HX711, mô-đun cảm biến hồng ngoại, mô-đun nhận mã từ GM65, mô-đun hiển thị và cảm ứng, mô-đun điều khiển khóa và mô-đun kết nối mạng. Mỗi mô-đun cung cấp một giao diện hàm rõ ràng gồm khởi tạo, đọc trạng thái và thực thi lệnh, còn chi tiết về chân kết nối và giao tiếp phần cứng được giấu bên trong. Nhờ đó, việc thay đổi một thiết bị, chẳng hạn đổi chân GPIO hoặc đổi loại màn hình, chỉ ảnh hưởng đến mô-đun tương ứng mà không phải sửa phần logic điều khiển chung, đồng thời từng mô-đun có thể được kiểm thử riêng trước khi ghép vào hệ thống ."
+  },
+  {
+    "i": 339,
+    "text": "Logic hoạt động chính được mô hình hóa bằng máy trạng thái hữu hạn, trong đó hệ thống ở một trạng thái tại mỗi thời điểm và chuyển sang trạng thái khác khi có sự kiện tương ứng. Một quy trình điển hình gồm các trạng thái: chờ thao tác, đã nhận mã, đang chờ xác thực từ máy chủ, mở khóa, chờ đóng cửa, kiểm tra hàng trong ngăn và trạng thái lỗi. Sự kiện chuyển trạng thái có thể đến từ người dùng (quét mã, chạm màn hình), từ cảm biến (cửa mở hoặc đóng, thay đổi khối lượng) hoặc từ mạng (phản hồi của máy chủ). Mỗi trạng thái đều có thời gian chờ tối đa để hệ thống tự quay về trạng thái an toàn khi không có phản hồi, tránh treo ở một bước nào đó. Cách tổ chức này làm hành vi của thiết bị dễ dự đoán và dễ gỡ lỗi, vì tại mỗi thời điểm chỉ một số thao tác nhất định là hợp lệ ."
+  },
+  {
+    "i": 340,
+    "text": "Để trao đổi dữ liệu với máy chủ, phần mềm nhúng kết nối vào mạng Wi-Fi và duy trì phiên làm việc với MQTT broker. Thiết bị xuất bản các thông điệp như mã vừa quét, trạng thái cửa và kết quả đo, đồng thời đăng ký chủ đề riêng của mình để nhận lệnh từ máy chủ, như lệnh mở khóa. Do kết nối không dây có thể gián đoạn, chương trình cần tự động kết nối lại khi mất Wi-Fi hoặc mất phiên MQTT, và các thao tác nhạy cảm như mở khóa chỉ được thực hiện khi nhận được lệnh hợp lệ từ máy chủ. Trong thời gian mất kết nối, thiết bị chuyển sang trạng thái an toàn và báo lỗi trên màn hình cho người dùng biết ."
+  },
+  {
+    "i": 341,
+    "text": "1.1.4.2. Phần mềm máy chủ"
+  },
+  {
+    "i": 342,
+    "text": "Phần mềm máy chủ giữ vai trò trung tâm xử lý logic nghiệp vụ, tiếp nhận các yêu cầu từ người dùng lẫn thiết bị biên và điều phối hoạt động toàn mạng lưới tủ. Trong kiến trúc hệ thống, cần phân biệt rạch ròi vai trò của hai thành phần máy chủ: MQTT Broker chỉ làm nhiệm vụ trung gian định tuyến và chuyển tiếp các bản tin giữa thiết bị và ứng dụng theo cơ chế chủ đề, hoàn toàn không xử lý logic nghiệp vụ; trong khi đó, máy chủ ứng dụng (Application Server) mới là nơi kiểm tra tính hợp lệ của dữ liệu, xác thực mã QR hợp lệ, quản lý vòng đời đơn hàng và ra quyết định điều khiển. Trong đề tài này, nền tảng Java Spring Boot  được lựa chọn để phát triển máy chủ ứng dụng nhờ khả năng xây dựng nhanh các dịch vụ xác thực, phân quyền, quản lý nghiệp vụ và cung cấp hệ thống API ổn định cho cả ứng dụng web lẫn các dịch vụ tích hợp."
+  },
+  {
+    "i": 343,
+    "text": "Trong hệ thống, máy chủ Spring Boot đăng ký các chủ đề trên MQTT broker để nhận dữ liệu từ thiết bị, như chuỗi mã QR vừa quét hoặc trạng thái ngăn tủ. Sau khi nhận, máy chủ thực hiện xác thực mã, đối chiếu với dữ liệu đã lưu, cập nhật trạng thái rồi xuất bản lệnh phản hồi, chẳng hạn lệnh mở khóa, về chủ đề của thiết bị tương ứng. Song song với đó, máy chủ cung cấp các API cho giao diện người dùng để quản lý thiết bị, ngăn tủ và đơn hàng. Toàn bộ logic xác thực và phân quyền được đặt ở phía máy chủ, còn thiết bị đầu cuối chỉ thu nhận dữ liệu và thực thi lệnh [3], [5]."
+  },
+  {
+    "i": 344,
+    "text": "1.1.4.3. Cơ sở dữ liệu và hệ quản trị cơ sở dữ liệu"
+  },
+  {
+    "i": 345,
+    "text": "Dữ liệu là các giá trị thô được ghi nhận từ thế giới thực, như mã định danh, khối lượng đo được hay thời điểm một sự kiện xảy ra; bản thân chúng chưa mang ý nghĩa cho đến khi được đặt trong ngữ cảnh. Cơ sở dữ liệu là tập hợp dữ liệu có liên quan với nhau, được tổ chức và lưu trữ có hệ thống để có thể truy xuất, cập nhật và khai thác khi cần. Hệ quản trị cơ sở dữ liệu là phần mềm đứng giữa ứng dụng và dữ liệu, chịu trách nhiệm lưu trữ, truy vấn, kiểm soát truy cập và bảo đảm dữ liệu luôn nhất quán khi nhiều ứng dụng cùng sử dụng [6]."
+  },
+  {
+    "i": 346,
+    "text": "Trong mô hình quan hệ, dữ liệu được tổ chức thành các bảng gồm hàng và cột, mỗi hàng là một bản ghi và mỗi cột là một thuộc tính. Mỗi bản ghi được phân biệt bởi khóa chính (primary key), còn mối quan hệ giữa các bảng được biểu diễn bằng khóa ngoại (foreign key) tham chiếu tới khóa chính của bảng khác. Cách tổ chức này hạn chế dữ liệu bị lặp, bảo đảm tính toàn vẹn tham chiếu, và cho phép kết hợp dữ liệu từ nhiều bảng bằng ngôn ngữ truy vấn SQL. Với hệ thống quản lý nhiều thiết bị và giao dịch, mô hình quan hệ phù hợp vì các đối tượng như thiết bị, ngăn tủ, đơn hàng và lịch sử hoạt động có quan hệ rõ ràng với nhau [6]."
+  },
+  {
+    "i": 347,
+    "text": "MySQL là hệ quản trị cơ sở dữ liệu quan hệ mã nguồn mở, được sử dụng rộng rãi trong các ứng dụng web nhờ hiệu năng ổn định và cộng đồng hỗ trợ lớn. Với công cụ lưu trữ InnoDB, MySQL hỗ trợ giao dịch theo các thuộc tính ACID: một chuỗi thao tác hoặc được thực hiện trọn vẹn hoặc không để lại thay đổi nào, kể cả khi xảy ra lỗi giữa chừng. Hệ quản trị này còn hỗ trợ khóa ngoại, chỉ mục để tăng tốc truy vấn và phân quyền truy cập theo người dùng [6]."
+  },
+  {
+    "i": 348,
+    "text": "Trong hệ thống, cơ sở dữ liệu đảm nhiệm bốn vai trò. Thứ nhất là lưu định danh của thiết bị và ngăn tủ. Thứ hai là lưu trạng thái hiện tại của từng ngăn, như trống, có hàng hoặc đang mở. Thứ ba là ghi lại thời điểm các sự kiện xảy ra. Thứ tư là lưu lịch sử hoạt động để truy vết ai đã thao tác trên ngăn nào vào lúc nào, phục vụ đối soát và phân tích sự cố. Các ràng buộc như khóa duy nhất cho mã đơn hoặc khóa ngoại giữa ngăn tủ và thiết bị được đặt ngay tại cơ sở dữ liệu, nhờ đó dữ liệu vẫn nhất quán khi nhiều thiết bị cùng gửi yêu cầu đồng thời. Tính nhất quán và ràng buộc dữ liệu chính là cơ sở để quản lý nhiều thiết bị và giao dịch một cách tin cậy [6]."
+  },
+  {
+    "i": 349,
+    "text": "1.1.4.4. Giao diện người dùng"
+  },
+  {
+    "i": 350,
+    "text": "Giao diện người dùng là thành phần giúp con người tương tác với hệ thống, cho phép giám sát trạng thái thiết bị, tra cứu thông tin và thực hiện các thao tác theo quyền truy cập được cấp. Trong hệ thống này, giao diện được xây dựng dưới dạng ứng dụng web chạy trên trình duyệt, nên người dùng có thể truy cập từ nhiều thiết bị khác nhau mà không phải cài đặt thêm phần mềm ."
+  },
+  {
+    "i": 351,
+    "text": "Giao diện web hoạt động theo mô hình khách-chủ. Trình duyệt đóng vai trò phía khách, gửi yêu cầu đến máy chủ thông qua các API theo giao thức HTTP và nhận kết quả dưới dạng dữ liệu có cấu trúc, thường là JSON. Giao diện không truy cập trực tiếp vào cơ sở dữ liệu hay thiết bị, mọi thao tác đều đi qua máy chủ để được kiểm tra xác thực và phân quyền trước khi thực hiện. Cách tổ chức này bảo đảm các quy tắc nghiệp vụ và bảo mật chỉ cần xây dựng ở một nơi, đồng thời cho phép thay đổi giao diện mà không ảnh hưởng đến phần xử lý phía sau ."
+  },
+  {
+    "i": 352,
+    "text": "Để phản ánh kịp thời tình trạng thực tế của các thiết bị, giao diện cần cập nhật thông tin trạng thái theo thời gian. Có hai cách phổ biến: giao diện chủ động gửi yêu cầu định kỳ để lấy dữ liệu mới, hoặc máy chủ chủ động đẩy thay đổi về giao diện thông qua kết nối duy trì liên tục. Cách thứ nhất đơn giản nhưng gây độ trễ và tăng số lượng yêu cầu, cách thứ hai cho phản hồi nhanh hơn nhưng cần thêm cơ chế quản lý kết nối. Ngoài ra, người dùng được phân thành các vai trò với phạm vi chức năng khác nhau, ví dụ vai trò quản trị được cấu hình thiết bị và xem lịch sử, còn vai trò thông thường chỉ được thực hiện các thao tác của mình. Cơ sở về biểu diễn vị trí và giao diện bản đồ được trình bày riêng tại mục 1.2."
+  },
+  {
+    "i": 353,
+    "text": "1.1.5. Công nghệ kết nối và giao thức truyền thông"
+  },
+  {
+    "i": 354,
+    "text": "1.1.5.1. Công nghệ kết nối Wi-Fi"
+  },
+  {
+    "i": 355,
+    "text": "Wi-Fi là công nghệ mạng cục bộ không dây dựa trên họ chuẩn IEEE 802.11, cung cấp đường truy cập mạng cho thiết bị IoT thông qua điểm truy cập (access point). Thiết bị muốn tham gia mạng phải kết nối đến một điểm truy cập có tên mạng (SSID) và thông tin xác thực, sau đó được cấp địa chỉ IP để giao tiếp theo bộ giao thức TCP/IP. Vi điều khiển ESP32 tích hợp sẵn bộ thu phát Wi-Fi trên chip, hoạt động ở băng tần 2,4 GHz và có thể làm việc ở chế độ trạm (kết nối vào mạng có sẵn) hoặc chế độ điểm truy cập (tự phát mạng), nên không cần thêm module ngoài [2]."
+  },
+  {
+    "i": 356,
+    "text": "Sau khi kết nối, thiết bị có thể trao đổi dữ liệu với máy chủ theo hai cách. Nếu máy chủ nằm trong cùng mạng nội bộ, dữ liệu đi trực tiếp qua điểm truy cập với độ trễ thấp và không phụ thuộc vào Internet. Nếu máy chủ đặt ở xa, dữ liệu đi qua bộ định tuyến ra Internet, thuận tiện cho việc giám sát từ xa nhưng phụ thuộc vào chất lượng đường truyền bên ngoài và đòi hỏi các biện pháp bảo mật mạnh hơn như mã hóa kết nối [2]."
+  },
+  {
+    "i": 357,
+    "text": "Chất lượng kết nối Wi-Fi bị ảnh hưởng bởi phạm vi phủ sóng, vật cản như tường hoặc kim loại, và nhiễu từ các thiết bị cùng băng tần. Trong môi trường như tủ kim loại, tín hiệu có thể suy giảm đáng kể, dẫn đến gián đoạn kết nối. Do đó, phần mềm thiết bị cần có cơ chế phát hiện mất kết nối và tự động kết nối lại, đồng thời chuyển sang trạng thái an toàn trong thời gian chờ. Cần lưu ý Wi-Fi chỉ đảm nhiệm việc vận chuyển dữ liệu ở tầng thấp, còn cách tổ chức và trao đổi bản tin giữa thiết bị với máy chủ do giao thức ở tầng ứng dụng như MQTT đảm nhiệm [2]."
+  },
+  {
+    "i": 358,
+    "text": "1.1.5.2. Giao thức MQTT"
+  },
+  {
+    "i": 359,
+    "text": "MQTT (Message Queuing Telemetry Transport) là giao thức tầng ứng dụng gọn nhẹ, hoạt động theo mô hình xuất bản và đăng ký (publish/subscribe), phù hợp với thiết bị có tài nguyên hạn chế và đường truyền không ổn định. Trong mô hình này có hai loại thành phần. Client là thiết bị hoặc ứng dụng tham gia trao đổi, có thể xuất bản bản tin, đăng ký nhận bản tin, hoặc làm cả hai. Broker là máy trung gian nhận mọi bản tin xuất bản và chuyển tiếp đến các client đã đăng ký tương ứng, nên các client không cần biết địa chỉ hay trạng thái của nhau [3]."
+  },
+  {
+    "i": 360,
+    "text": "Mỗi bản tin gồm chủ đề (topic) và dữ liệu bản tin (payload). Chủ đề là chuỗi có cấu trúc phân cấp, các cấp cách nhau bằng dấu gạch chéo, ví dụ locker/01/door/status; client đăng ký chủ đề nào thì chỉ nhận bản tin của chủ đề đó, và có thể dùng ký tự đại diện để đăng ký nhiều chủ đề cùng lúc. Dữ liệu bản tin là nội dung thực tế cần truyền, thường là chuỗi ký tự hoặc JSON. Cách đặt tên chủ đề theo thiết bị và chức năng giúp tách riêng luồng dữ liệu của từng thiết bị và dễ mở rộng khi thêm thiết bị mới [3]."
+  },
+  {
+    "i": 361,
+    "text": ""
+  },
+  {
+    "i": 362,
+    "text": "Hình 1. 9. Kiến trúc giao thức MQTT"
+  },
+  {
+    "i": 363,
+    "text": "Giao thức cung cấp ba mức đảm bảo truyền tin (QoS). QoS 0 gửi tối đa một lần, không xác nhận nên có thể mất bản tin. QoS 1 bảo đảm bản tin đến ít nhất một lần, nhưng có thể bị nhận trùng. QoS 2 bảo đảm bản tin đến đúng một lần thông qua quy trình bắt tay nhiều bước, độ tin cậy cao nhất nhưng tốn băng thông và độ trễ hơn. Mức QoS càng cao thì độ tin cậy càng lớn nhưng chi phí truyền càng nhiều, nên việc chọn mức nào phụ thuộc vào tầm quan trọng của từng loại bản tin [3]."
+  },
+  {
+    "i": 364,
+    "text": "Ngoài ra, MQTT có hai cơ chế hỗ trợ duy trì trạng thái. Bản tin lưu giữ (retained message) là bản tin cuối cùng của một chủ đề được broker lưu lại, để client mới đăng ký nhận ngay trạng thái gần nhất mà không phải chờ lần xuất bản kế tiếp. Cơ chế Keep Alive yêu cầu client gửi tín hiệu định kỳ trong một khoảng thời gian thỏa thuận; nếu broker không nhận được gì trong khoảng đó thì coi như client đã mất kết nối, nhờ vậy phát hiện được các kết nối bị đứt không báo trước [3]."
+  },
+  {
+    "i": 365,
+    "text": "Cần phân biệt xác nhận truyền bản tin với xác nhận xử lý lệnh. Xác nhận của MQTT chỉ cho biết bản tin đã đến nơi nhận ở tầng giao thức; điều đó chưa chứng tỏ thiết bị đã thực hiện lệnh. Chẳng hạn, việc lệnh mở khóa được chuyển đến thiết bị không đồng nghĩa khóa đã mở. Vì vậy, hệ thống cần thêm một bản tin phản hồi ở tầng ứng dụng, trong đó thiết bị báo lại kết quả sau khi hoàn tất thao tác, và máy chủ chỉ ghi nhận nghiệp vụ hoàn tất khi nhận được phản hồi này [3]."
+  },
+  {
+    "i": 366,
+    "text": "1.1.5.3. Giao thức HTTP"
+  },
+  {
+    "i": 367,
+    "text": "HTTP (HyperText Transfer Protocol) là giao thức tầng ứng dụng tổ chức trao đổi giữa máy khách và máy chủ theo mô hình yêu cầu - phản hồi: máy khách gửi một yêu cầu, máy chủ xử lý và trả về một phản hồi tương ứng. Giao thức không duy trì kết nối thường trực mà mỗi cặp yêu cầu - phản hồi độc lập với nhau, và máy chủ chỉ phản hồi khi nhận được yêu cầu từ máy khách [11]."
+  },
+  {
+    "i": 368,
+    "text": "Một yêu cầu HTTP xác định tài nguyên cần truy cập bằng địa chỉ tài nguyên (URL) và hành động cần thực hiện bằng phương thức. Bốn phương thức cơ bản là GET để lấy dữ liệu, POST để tạo mới tài nguyên hoặc gửi dữ liệu cần xử lý, PUT để cập nhật tài nguyên, và DELETE để xóa tài nguyên. Trong đó GET không làm thay đổi dữ liệu trên máy chủ, còn PUT và DELETE khi lặp lại nhiều lần cho cùng kết quả như thực hiện một lần [11]."
+  },
+  {
+    "i": 369,
+    "text": "Phản hồi của máy chủ gồm mã trạng thái, phần đầu và dữ liệu trả về. Mã trạng thái cho biết kết quả xử lý và được chia theo nhóm: nhóm 2xx là thành công (như 200, 201), nhóm 4xx là lỗi từ phía yêu cầu (như 400 yêu cầu không hợp lệ, 401 chưa xác thực, 403 không đủ quyền, 404 không tìm thấy), và nhóm 5xx là lỗi phía máy chủ. Dữ liệu trao đổi thường được biểu diễn dưới dạng JSON, và có thể được bảo vệ bằng cách chạy HTTP trên kết nối mã hóa (HTTPS) [11]."
+  },
+  {
+    "i": 370,
+    "text": ""
+  },
+  {
+    "i": 371,
+    "text": "Hình 1. 10. Mô hình kiến trúc giao thức HTTP"
+  },
+  {
+    "i": 372,
+    "text": "Trong hệ thống, HTTP là kênh giữa giao diện web và máy chủ ứng dụng: mỗi khi người dùng cần xem trạng thái, tra cứu lịch sử hay thực hiện thao tác quản lý, trình duyệt gửi yêu cầu HTTP đến máy chủ và nhận kết quả để hiển thị. Cách tiếp cận này khác với MQTT dùng cho luồng dữ liệu liên tục giữa thiết bị và máy chủ, vì HTTP phù hợp với các thao tác do người dùng chủ động khởi tạo [11]."
+  },
+  {
+    "i": 373,
+    "text": "1.1.5.4. API theo nguyên tắc REST"
+  },
+  {
+    "i": 374,
+    "text": "API (Application Programming Interface) là tập hợp các điểm truy cập và quy ước mà một phần mềm công bố để phần mềm khác sử dụng chức năng và dữ liệu của nó. Với hệ thống này, API của máy chủ là cầu nối cho phép giao diện người dùng truy cập các chức năng như quản lý thiết bị, tra cứu đơn hàng hay xem lịch sử, mà không phải biết cách máy chủ tổ chức bên trong."
+  },
+  {
+    "i": 375,
+    "text": "REST (Representational State Transfer) là một phong cách kiến trúc để thiết kế API, không phải một giao thức riêng; trên thực tế REST thường được triển khai trên nền HTTP. Trong REST, mọi thứ cần quản lý được xem là tài nguyên, mỗi tài nguyên có một địa chỉ riêng, và các thao tác trên tài nguyên được thể hiện bằng các phương thức HTTP. Ví dụ, GET /devices lấy danh sách thiết bị, GET /devices/5 lấy thiết bị số 5, POST /devices thêm thiết bị mới, PUT /devices/5 cập nhật và DELETE /devices/5 xóa thiết bị đó ."
+  },
+  {
+    "i": 376,
+    "text": "Một số nguyên tắc chính của REST gồm giao diện thống nhất, tức là cách đặt địa chỉ và dùng phương thức đồng nhất cho mọi tài nguyên; mô hình khách - chủ tách biệt giữa giao diện và xử lý; và yêu cầu không phụ thuộc trạng thái phiên lưu tại máy chủ (stateless), nghĩa là mỗi yêu cầu mang đủ thông tin cần thiết, như thông tin xác thực, để máy chủ xử lý độc lập. Đặc tính này giúp máy chủ dễ mở rộng vì không phải ghi nhớ trạng thái của từng khách ."
+  },
+  {
+    "i": 377,
+    "text": "Việc biểu diễn dữ liệu trao đổi thường dùng JSON vì gọn, dễ đọc và được trình duyệt xử lý trực tiếp. Dữ liệu từ API được dùng để dựng các thành phần giao diện, trong đó có giao diện quản lý và bản đồ hiển thị vị trí các thiết bị: giao diện gọi API để lấy danh sách thiết bị cùng tọa độ và trạng thái, rồi đặt từng thiết bị lên bản đồ. Nhờ API tách biệt, phần giao diện có thể thay đổi hoặc thay bằng ứng dụng khác mà không cần sửa phần xử lý ở máy chủ ."
+  },
+  {
+    "i": 378,
+    "text": "1.1.6. Xác thực và bảo mật trong hệ thống IoT"
+  },
+  {
+    "i": 379,
+    "text": "1.1.6.1. Xác thực và phân quyền truy cập"
+  },
+  {
+    "i": 380,
+    "text": "Xác thực (authentication) là quá trình kiểm tra danh tính hoặc thông tin mà một bên cung cấp, nhằm trả lời câu hỏi “người hoặc thiết bị này có đúng là đối tượng mà nó tự nhận hay không”. Phân quyền (authorization) diễn ra sau xác thực, xác định đối tượng đã được nhận diện đó được phép thực hiện thao tác nào và truy cập tài nguyên nào. Hai bước này tách biệt nhau: một đối tượng có thể xác thực thành công nhưng vẫn bị từ chối nếu không đủ quyền cho thao tác yêu cầu ."
+  },
+  {
+    "i": 381,
+    "text": "Trong hệ thống IoT, xác thực cần áp dụng cho cả người dùng và thiết bị. Với người dùng, hệ thống kiểm tra thông tin đăng nhập hoặc mã do người dùng cung cấp trước khi cho phép xem trạng thái hay thực hiện thao tác. Với thiết bị, máy chủ cần bảo đảm dữ liệu và yêu cầu đến từ một thiết bị hợp lệ đã đăng ký, tránh trường hợp thiết bị giả mạo gửi dữ liệu sai hoặc nhận lệnh điều khiển. Thông tin định danh của mỗi thiết bị được lưu trong cơ sở dữ liệu và được đối chiếu mỗi khi thiết bị kết nối hoặc gửi bản tin ."
+  },
+  {
+    "i": 382,
+    "text": "Một số hệ thống dùng mã QR và mã OTP làm phương tiện xác thực. Mã QR là cách biểu diễn dữ liệu dưới dạng ảnh hai chiều để thiết bị quét và đọc nhanh; bản thân nó chỉ chứa dữ liệu chứ không tự bảo đảm an toàn, vì một mã bị sao chép lại vẫn có thể bị quét lại. Do đó, việc kiểm tra tính hợp lệ của chuỗi mã phải được thực hiện ở phía máy chủ, đối chiếu với dữ liệu đã lưu và trạng thái sử dụng của mã. OTP (One-Time Password) là mã dùng một lần do hệ thống tạo và kiểm tra, thường có thời hạn hiệu lực ngắn và mất hiệu lực sau khi dùng hoặc khi hết hạn, nhờ đó mã bị lộ cũng khó bị lợi dụng về sau ."
+  },
+  {
+    "i": 383,
+    "text": "Về phân quyền, các hệ thống thường chia người dùng theo vai trò (role) và gắn mỗi vai trò với một tập quyền hạn xác định. Việc kiểm tra quyền được đặt tại máy chủ cho mọi yêu cầu, không dựa vào phía giao diện hay thiết bị đầu cuối, vì các phía này có thể bị can thiệp. Nguyên tắc cấp quyền tối thiểu, tức mỗi đối tượng chỉ được cấp đúng quyền cần thiết cho công việc, giúp hạn chế thiệt hại khi một tài khoản hoặc thiết bị bị xâm phạm ."
+  },
+  {
+    "i": 384,
+    "text": "1.1.6.2. Bảo mật đường truyền"
+  },
+  {
+    "i": 385,
+    "text": "Dữ liệu trao đổi giữa thiết bị, máy chủ và ứng dụng đi qua mạng không dây và Internet nên có thể bị nghe lén, sửa đổi hoặc giả mạo nếu truyền ở dạng không mã hóa. Với hệ thống này, các bản tin có thể chứa mã xác thực, lệnh mở khóa và thông tin trạng thái, vì vậy đường truyền cần được bảo vệ để kẻ tấn công không đọc được hoặc không chèn lệnh giả vào luồng dữ liệu [4]."
+  },
+  {
+    "i": 386,
+    "text": "TLS (Transport Layer Security) là giao thức bảo mật hoạt động giữa tầng giao vận và tầng ứng dụng, cung cấp ba đảm bảo cho kênh truyền. Thứ nhất là tính bí mật: dữ liệu được mã hóa nên bên thứ ba bắt được gói tin cũng không đọc được nội dung. Thứ hai là tính toàn vẹn: mỗi bản tin kèm mã kiểm tra để phát hiện mọi sự thay đổi trên đường truyền. Thứ ba là xác thực phía kết nối: thông qua chứng chỉ số, bên khách có thể kiểm tra mình đang giao tiếp với đúng máy chủ chứ không phải một bên mạo danh [4]."
+  },
+  {
+    "i": 387,
+    "text": "Quá trình thiết lập kênh TLS bắt đầu bằng bước bắt tay (handshake), trong đó hai bên thỏa thuận phiên bản giao thức và bộ thuật toán mã hóa, máy chủ gửi chứng chỉ để bên khách xác minh, và hai bên cùng thiết lập khóa phiên. Sau đó, dữ liệu được mã hóa bằng khóa phiên, vốn là cách mã hóa đối xứng nên nhanh hơn nhiều so với mã hóa khóa công khai dùng trong lúc bắt tay. TLS không phải là giao thức ứng dụng riêng mà là lớp bảo vệ có thể đặt dưới các giao thức sẵn có [4]."
+  },
+  {
+    "i": 388,
+    "text": "Trong hệ thống, TLS được áp dụng cho cả hai kênh truyền. Kênh giữa thiết bị và MQTT broker dùng MQTT trên TLS, còn kênh giữa giao diện web và máy chủ dùng HTTP trên TLS, gọi là HTTPS. Cách này giữ nguyên mô hình trao đổi của từng giao thức, chỉ thêm lớp mã hóa bên dưới. Đối với vi điều khiển như ESP32, việc xử lý TLS tiêu tốn thêm bộ nhớ và thời gian tính toán, nhất là ở bước bắt tay, nên thiết bị cần được cấu hình đủ tài nguyên và nên duy trì kết nối thay vì thiết lập lại liên tục. Thiết bị cũng cần kiểm tra chứng chỉ của máy chủ; nếu bỏ qua bước này thì kênh vẫn được mã hóa nhưng không chống được kẻ giả mạo máy chủ [4]."
+  },
+  {
+    "i": 389,
+    "text": "1.1.7. Ứng dụng IoT trong hệ thống tủ giao nhận thông minh"
+  },
+  {
+    "i": 390,
+    "text": "Trong hệ thống tủ giao nhận hàng thông minh, các thành phần của kiến trúc IoT được liên kết chặt chẽ để tự động hóa quá trình gửi và nhận bưu kiện. Tại mỗi trạm tủ, bộ điều khiển tiếp nhận tín hiệu từ các cảm biến để ghi nhận trạng thái thực tế của ngăn chứa, tiếp nhận thao tác của người dùng qua giao diện hỗ trợ thao tác, thực thi các lệnh điều khiển khóa ngăn tủ và trao đổi thông tin với hệ thống phía trên."
+  },
+  {
+    "i": 391,
+    "text": "Về kết nối và truyền thông, hạ tầng Wi-Fi cung cấp đường truyền mạng cho tủ kết nối tới máy chủ, trong khi giao thức MQTT trên nền bảo mật TLS hỗ trợ truyền tải bản tin trạng thái và lệnh điều khiển giữa thiết bị tủ với máy chủ một cách an toàn. Ở phía máy chủ và lưu trữ, nền tảng Spring Boot đảm nhận việc tiếp nhận, kiểm tra và xử lý nghiệp vụ, còn MySQL lưu trữ dữ liệu trạng thái, thông tin giao dịch và quản lý đồng thời nhiều tủ thông qua định danh riêng của từng tủ."
+  },
+  {
+    "i": 392,
+    "text": "Nguồn dữ liệu trạng thái tủ được thu thập, xử lý và lưu trữ tập trung này không chỉ phục vụ trực tiếp cho việc vận hành, kiểm soát tủ mà còn là nguồn dữ liệu cung cấp thông tin tình trạng tủ cho lớp bản đồ số, giúp người dùng và đơn vị quản lý theo dõi tình trạng các điểm giao nhận một cách đồng bộ."
+  },
+  {
+    "i": 393,
+    "text": "1.2. Tổng quan về bản đồ số"
+  },
+  {
+    "i": 394,
+    "text": "1.2.1. Khái niệm và vai trò của bản đồ số"
+  },
+  {
+    "i": 395,
+    "text": "Bản đồ số là bản đồ được xây dựng, lưu trữ và hiển thị dưới dạng dữ liệu số trên máy tính. Khác với bản đồ giấy, bản đồ số cho phép phóng to, thu nhỏ, bật hoặc tắt từng lớp thông tin và cập nhật nội dung mà không phải in lại. Bản đồ tương tác trên web là dạng bản đồ số chạy ngay trong trình duyệt, trong đó người dùng có thể kéo, thu phóng và nhấp vào một đối tượng để xem thông tin mà không cần cài thêm phần mềm [x]."
+  },
+  {
+    "i": 396,
+    "text": "Vai trò cốt lõi của bản đồ số gồm hai khả năng. Thứ nhất là thể hiện vị trí của đối tượng trên nền không gian địa lý. Thứ hai là tra cứu thông tin gắn với đối tượng địa lý đó, chẳng hạn tên, địa chỉ hay tình trạng. Hai khả năng này giúp người dùng không chỉ biết một đối tượng nằm ở đâu mà còn biết đối tượng ấy là gì và đang ở trạng thái nào [x]."
+  },
+  {
+    "i": 397,
+    "text": "Với hệ thống có các thiết bị đặt ở nhiều địa điểm, bản đồ giúp nhận biết vị trí và quan sát tình trạng của tất cả trên cùng một giao diện. Người dùng có thể tìm tủ gần mình, còn người quản trị nắm được sự phân bố và tình trạng của toàn hệ thống trực quan hơn so với việc đọc một danh sách dài [x]."
+  },
+  {
+    "i": 398,
+    "text": "1.2.2. Dữ liệu không gian và dữ liệu thuộc tính"
+  },
+  {
+    "i": 399,
+    "text": "Dữ liệu không gian xác định vị trí và hình dạng của đối tượng trên bề mặt Trái Đất, thường được biểu diễn dưới ba dạng cơ bản là điểm, đường và vùng. Vị trí thường được ghi bằng tọa độ địa lý gồm vĩ độ và kinh độ theo hệ WGS84, là hệ tọa độ phổ biến trong định vị vệ tinh và bản đồ web. Trong đề tài, mỗi tủ đặt cố định nên được biểu diễn bằng một điểm có vĩ độ và kinh độ [x]."
+  },
+  {
+    "i": 400,
+    "text": "Dữ liệu thuộc tính mô tả đặc điểm của đối tượng, như tên, địa chỉ và tình trạng hoạt động. Dữ liệu này không cho biết đối tượng nằm ở đâu mà cho biết đối tượng đó là gì và đang như thế nào. Như vậy, dữ liệu không gian trả lời câu hỏi “ở đâu”, còn dữ liệu thuộc tính trả lời câu hỏi “là gì, trạng thái ra sao”, và hai nhóm bổ sung cho nhau để bản đồ có ý nghĩa [x]."
+  },
+  {
+    "i": 401,
+    "text": "Hai nhóm dữ liệu được liên kết với nhau thông qua mã tủ, là định danh duy nhất của mỗi tủ trong hệ thống. Từ mã tủ, hệ thống lấy được cả tọa độ để đặt đúng vị trí lên bản đồ lẫn các thuộc tính để hiển thị thông tin tương ứng. Cách tách này có lợi vì vị trí của tủ gần như không đổi, còn tình trạng thay đổi thường xuyên theo dữ liệu từ thiết bị, nên khi trạng thái cập nhật thì không cần sửa lại tọa độ [x]."
+  },
+  {
+    "i": 402,
+    "text": "1.2.3. Các lớp bản đồ và phương pháp biểu diễn dữ liệu"
+  },
+  {
+    "i": 403,
+    "text": "Bản đồ web được tổ chức thành nhiều lớp xếp chồng lên nhau. Lớp bản đồ nền cung cấp đường phố, địa danh và các yếu tố địa lý chung, tạo bối cảnh để người dùng định hướng. Phía trên lớp nền là lớp dữ liệu nghiệp vụ, ở đây là lớp điểm biểu diễn các tủ. Việc tách lớp cho phép thay đổi hoặc cập nhật riêng từng lớp, chẳng hạn đổi bản đồ nền mà không ảnh hưởng đến dữ liệu tủ [x]."
+  },
+  {
+    "i": 404,
+    "text": "Để người dùng hiểu nhanh thông tin, mỗi điểm trên lớp tủ được thể hiện bằng ký hiệu, màu sắc và nhãn. Màu sắc hoặc hình dạng ký hiệu thể hiện tình trạng của tủ, nhãn cho biết tên hoặc mã tủ, còn chú giải (legend) giải thích ý nghĩa từng ký hiệu. Khi người dùng nhấp vào một tủ, cửa sổ thông tin xuất hiện để cung cấp thuộc tính chi tiết, nhờ đó bản đồ không bị chật bởi quá nhiều chữ. Nên kết hợp thêm hình dạng hoặc nhãn bên cạnh màu để người khó phân biệt màu vẫn nhận ra được tình trạng [x]."
+  },
+  {
+    "i": 405,
+    "text": "Phương pháp biểu diễn dạng điểm phù hợp với các tủ đặt tại vị trí cố định, vì kích thước thực của tủ rất nhỏ so với tỷ lệ của bản đồ. Khi bản đồ thu nhỏ và nhiều tủ nằm gần nhau, các ký hiệu có thể chồng lên nhau gây khó đọc, và khi đó có thể gộp nhóm các điểm gần nhau thành một ký hiệu chung rồi tách ra khi người dùng phóng to [x]."
+  },
+  {
+    "i": 406,
+    "text": "1.2.4. Công nghệ và công cụ xây dựng bản đồ số"
+  },
+  {
+    "i": 407,
+    "text": "1.2.4.1. Bản đồ nền và dịch vụ ô bản đồ"
+  },
+  {
+    "i": 408,
+    "text": "Bản đồ nền là lớp thể hiện đường phố, địa danh và các yếu tố địa lý chung, tạo bối cảnh để người dùng định hướng. Ứng dụng web thường không tải một ảnh bản đồ lớn mà dùng dịch vụ ô bản đồ (tile): bản đồ được chia thành các ảnh vuông theo từng mức thu phóng và vị trí, trình duyệt chỉ tải những ô nằm trong khung nhìn hiện tại rồi ghép lại. Cách này giảm lượng dữ liệu truyền và giúp thao tác kéo, thu phóng mượt hơn so với việc tải một ảnh bản đồ lớn [x]."
+  },
+  {
+    "i": 409,
+    "text": "Trong đề tài, lớp nền chính lấy ô bản đồ kiểu đường phố từ dịch vụ bản đồ của Google [x]. Khi việc tải ô gặp lỗi, thư viện bản đồ tự chuyển sang lớp dự phòng lấy ô từ OpenStreetMap, nhờ đó bản đồ không bị trắng khi một nguồn không phản hồi. OpenStreetMap (OSM) là dự án bản đồ do cộng đồng xây dựng, trong đó dữ liệu địa lý như đường phố, tòa nhà và địa điểm được công bố mở theo giấy phép cho phép sử dụng và chia sẻ với điều kiện ghi nhận nguồn [9]. Mức độ chi tiết của nhãn địa danh phụ thuộc vào dữ liệu và kiểu bản đồ của từng nhà cung cấp, nên có thể khác nhau giữa hai lớp; riêng với OSM còn khác nhau giữa các khu vực vì dữ liệu do cộng đồng đóng góp [9]."
+  },
+  {
+    "i": 410,
+    "text": "Mỗi nguồn có điều khoản sử dụng riêng. Ứng dụng hiển thị dòng ghi nguồn dữ liệu ở góc bản đồ. Việc truy cập trực tiếp ô bản đồ mà không qua giao diện lập trình chính thức chỉ phù hợp cho mục đích thử nghiệm; khi triển khai thực tế, cần chuyển sang dịch vụ có giấy phép phù hợp với quy mô sử dụng, chẳng hạn giao diện lập trình bản đồ có khóa truy cập của nhà cung cấp, hoặc nhà cung cấp ô bản đồ dựa trên dữ liệu OSM."
+  },
+  {
+    "i": 411,
+    "text": "1.2.4.2. Thư viện Leaflet"
+  },
+  {
+    "i": 412,
+    "text": "Leaflet là thư viện JavaScript mã nguồn mở để xây dựng bản đồ tương tác trên web. Thư viện có dung lượng nhỏ, không phụ thuộc vào thư viện khác và chạy được trên cả máy tính lẫn thiết bị di động, nên phù hợp với ứng dụng cần hiển thị bản đồ đơn giản, nhẹ và dễ tích hợp vào trang web có sẵn [8]."
+  },
+  {
+    "i": 413,
+    "text": "Leaflet tổ chức bản đồ theo cấu trúc lớp. Đối tượng bản đồ là khung chứa, bên trong có các lớp xếp chồng lên nhau: lớp ô bản đồ nền lấy từ nguồn như OpenStreetMap ở dưới cùng, và các lớp đối tượng của ứng dụng ở phía trên. Các đối tượng điểm được biểu diễn bằng điểm đánh dấu (marker) đặt tại tọa độ vĩ độ và kinh độ; ngoài ra còn có đường, vùng và các lớp dữ liệu địa lý như GeoJSON. Cách tổ chức này cho phép bật tắt, thêm hoặc xóa từng lớp độc lập [8]."
+  },
+  {
+    "i": 414,
+    "text": "Về tương tác, Leaflet cung cấp sẵn các công cụ như kéo bản đồ, thu phóng, cửa sổ thông tin (popup) hiện ra khi nhấp vào đối tượng, và hệ thống sự kiện để ứng dụng phản ứng với thao tác của người dùng. Điều này giúp xây dựng chức năng như nhấp vào một tủ để xem tên, địa chỉ và tình trạng [8]."
+  },
+  {
+    "i": 415,
+    "text": "Trong hệ thống, giao diện web dùng Leaflet làm lớp hiển thị. Thư viện không tự lưu dữ liệu mà nhận dữ liệu từ API của máy chủ, thường ở dạng JSON gồm danh sách tủ kèm tọa độ và trạng thái, rồi tạo điểm đánh dấu tương ứng trên bản đồ. Khi trạng thái của một tủ thay đổi, giao diện chỉ cần cập nhật ký hiệu hoặc nội dung cửa sổ thông tin của điểm đánh dấu đó mà không phải tải lại toàn bộ bản đồ. Cách tách riêng phần hiển thị và phần dữ liệu là cơ sở để tích hợp Leaflet với máy chủ quản lý tủ [8]."
+  },
+  {
+    "i": 416,
+    "text": "1.2.5. Nguyên lý cung cấp và cập nhật dữ liệu bản đồ"
+  },
+  {
+    "i": 417,
+    "text": "Dữ liệu hiển thị trên bản đồ đi qua một chuỗi thành phần, mỗi thành phần đảm nhiệm một nhiệm vụ riêng. Thiết bị tại tủ ghi nhận trạng thái và gửi lên máy chủ thông qua MQTT broker. Máy chủ ứng dụng nhận dữ liệu, xử lý và lưu vào cơ sở dữ liệu. Khi giao diện cần hiển thị, nó gọi API của máy chủ để lấy dữ liệu, sau đó thư viện bản đồ dựng hoặc cập nhật các điểm đánh dấu tương ứng. Giao diện không truy cập trực tiếp vào thiết bị hay cơ sở dữ liệu mà luôn đi qua máy chủ, nhờ đó việc xác thực, phân quyền và kiểm tra dữ liệu được thực hiện tại một nơi [x]."
+  },
+  {
+    "i": 418,
+    "text": "Vị trí của tủ gần như cố định, còn trạng thái thì thay đổi thường xuyên, nên hai loại dữ liệu này được cung cấp theo hai cách khác nhau. Danh sách tủ cùng tọa độ chỉ cần tải khi mở bản đồ. Trạng thái cần được làm mới liên tục để phản ánh đúng tình hình thực tế. Việc tách như vậy giúp giảm lượng dữ liệu phải truyền, vì mỗi lần cập nhật chỉ gửi phần thay đổi thay vì gửi lại toàn bộ thông tin của mọi tủ [x]."
+  },
+  {
+    "i": 419,
+    "text": "Có hai phương án để cập nhật trạng thái lên giao diện. Theo chu kỳ, giao diện chủ động gửi yêu cầu lên máy chủ sau mỗi khoảng thời gian cố định. Cách này đơn giản và dễ triển khai bằng các yêu cầu HTTP thông thường, nhưng có độ trễ tối đa bằng chu kỳ và phát sinh yêu cầu cả khi không có gì thay đổi. Theo sự kiện, máy chủ đẩy thay đổi đến giao diện ngay khi xảy ra thông qua kết nối được duy trì liên tục. Cách này cho phản hồi nhanh và tiết kiệm yêu cầu hơn, nhưng cần thêm cơ chế quản lý kết nối và xử lý khi kết nối bị đứt. Việc lựa chọn phụ thuộc vào yêu cầu về độ trễ và quy mô hệ thống; trong trường hợp số lượng tủ vừa phải và yêu cầu thời gian thực không quá chặt, cập nhật theo chu kỳ là phương án đủ dùng [x]."
+  },
+  {
+    "i": 420,
+    "text": "Dù chọn phương án nào, dữ liệu trên bản đồ vẫn có thể không còn đúng với thực tế, chẳng hạn khi thiết bị mất kết nối hoặc đường truyền chậm. Vì vậy, giao diện cần hiển thị thời điểm cập nhật gần nhất của mỗi tủ và tình trạng kết nối. Nếu máy chủ không nhận được tín hiệu từ thiết bị trong một khoảng thời gian quy định thì tủ được đánh dấu là mất kết nối, thay vì giữ nguyên trạng thái cũ. Nhờ đó người dùng nhận biết được dữ liệu có thể đã cũ và không đưa ra quyết định dựa trên thông tin lỗi thời [x]."
+  },
+  {
+    "i": 421,
+    "text": "1.2.6. Cơ sở ứng dụng bản đồ số cho hệ thống tủ"
+  },
+  {
+    "i": 422,
+    "text": "Hệ thống tủ giao nhận gồm nhiều tủ đặt cố định tại các địa điểm khác nhau, nên bản đồ cần đáp ứng bốn nhu cầu. Thứ nhất là biểu diễn vị trí các tủ để người dùng nhìn thấy tủ nằm ở đâu. Thứ hai là tra cứu thông tin từng tủ như tên, địa chỉ và sức chứa, kèm tìm kiếm và lọc theo tình trạng. Thứ ba là cập nhật tình trạng của tủ để biết tủ nào còn chỗ, đang bảo trì hay mất kết nối. Thứ tư là giúp người dùng tìm tủ gần vị trí của mình và xem đường đi đến tủ. Bản đồ số phù hợp vì thể hiện cả vị trí lẫn thông tin liên quan trên cùng một giao diện [x]."
+  },
+  {
+    "i": 423,
+    "text": "Từ các nhu cầu trên, đề tài chọn Leaflet làm thư viện hiển thị, ô bản đồ nền từ dịch vụ bản đồ của Google với OpenStreetMap làm lớp dự phòng, và dịch vụ định tuyến OSRM để lấy đường đi thực tế. Leaflet nhẹ, dễ tích hợp vào trang web và hỗ trợ sẵn điểm đánh dấu, cửa sổ thông tin và tương tác kéo, thu phóng. Các thành phần này kết hợp cho phép biểu diễn mỗi tủ bằng một điểm, hiển thị thông tin khi người dùng chọn, đổi ký hiệu theo tình trạng tủ và vẽ đường đi từ vị trí người dùng đến tủ [8], [9]."
+  },
+  {
+    "i": 424,
+    "text": "Bản đồ sử dụng hai nguồn dữ liệu từ máy chủ. Nguồn thứ nhất là tọa độ đăng ký, gồm vĩ độ và kinh độ của từng tủ, ghi nhận một lần khi tủ được đưa vào hệ thống và ít thay đổi sau đó. Nguồn thứ hai là dữ liệu thuộc tính, gồm tên, địa chỉ, sức chứa và tình trạng hiện tại của tủ, trong đó tình trạng được cập nhật theo dữ liệu từ thiết bị. Hai nguồn liên kết với nhau bằng mã tủ như đã trình bày ở mục 1.2.2, và giao diện nhận cả hai qua API của máy chủ [x]."
+  },
+  {
+    "i": 425,
+    "text": "Về phạm vi, đề tài hiển thị, tra cứu và hỗ trợ tìm đường đến tủ, nhưng không tự xây dựng thuật toán định tuyến trên mạng lưới đường: đường đi thực tế lấy từ dịch vụ định tuyến bên ngoài, còn khoảng cách dùng để sắp xếp tủ gần nhất được tính theo công thức Haversine trên mặt cầu. Khi dịch vụ định tuyến không phản hồi, hệ thống vẽ đoạn thẳng nối hai điểm và ghi rõ đó là đường chim bay, để người dùng không nhầm với quãng đường thật. Thứ tự ghé nhiều tủ của nhân viên giao hàng được xác định theo cách chọn tủ gần nhất chưa ghé, không phải bài toán tối ưu hóa tuyến đường đầy đủ. Đề tài cũng không cần nội suy không gian hoặc bản đồ nhiệt, vì dữ liệu là các tủ tại vị trí xác định cùng trạng thái rời rạc, không phải hiện tượng liên tục cần ước lượng."
+  },
+  {
+    "i": 426,
+    "text": "1.3. Phân tích đạo đức, trách nhiệm và tác động của đề tài"
+  },
+  {
+    "i": 427,
+    "text": "Một hệ thống IoT vận hành ngoài thực tế không chỉ là bài toán kỹ thuật mà còn liên quan đến con người sử dụng nó, dữ liệu mà nó thu thập và môi trường nơi nó được đặt. Vì vậy, khi triển khai đề tài, nhóm phân tích và giải trình trách nhiệm ở bốn khía cạnh: thu thập, xử lý, lưu trữ và hiển thị dữ liệu đúng nguyên tắc; bảo đảm an toàn khi chế tạo và thử nghiệm; trung thực khi báo cáo kết quả; và tôn trọng bản quyền của các nguồn đã tham khảo."
+  },
+  {
+    "i": 428,
+    "text": "Bên cạnh đó, nhóm xem xét lợi ích, rủi ro và giới hạn tác động dự kiến của mô hình đối với môi trường và xã hội. Việc đánh giá được đặt trong phạm vi thử nghiệm của đề tài, tránh suy rộng kết luận vượt quá quy mô thực tế của mô hình."
+  },
+  {
+    "i": 429,
+    "text": "1.3.1. Bảo vệ dữ liệu và quyền riêng tư"
+  },
+  {
+    "i": 430,
+    "text": "Hệ thống tủ giao nhận xử lý nhiều loại thông tin có thể liên quan đến cá nhân, gồm thông tin người nhận, thông tin bưu kiện, mã xác thực (QR, OTP) và lịch sử giao nhận. Lịch sử này có thể cho biết ai nhận hàng gì, ở đâu và vào lúc nào, nên nếu bị lộ thì ảnh hưởng đến quyền riêng tư và an toàn của người dùng. Vì vậy, nguyên tắc bảo vệ thông tin được đặt ra xuyên suốt từ khâu thu thập, lưu trữ đến cung cấp dữ liệu."
+  },
+  {
+    "i": 431,
+    "text": "Ở khâu thu thập và lưu trữ, nhóm chỉ thu thập những thông tin cần thiết cho việc giao nhận, không thu thập thêm dữ liệu không phục vụ mục đích của hệ thống. Thông tin được lưu trong cơ sở dữ liệu có kiểm soát truy cập, và dữ liệu truyền giữa các thành phần được bảo vệ bằng kênh mã hóa như đã trình bày ở mục 1.1.6. Mã xác thực có thời hạn hiệu lực ngắn và mất hiệu lực sau khi dùng, để mã bị lộ cũng khó bị lợi dụng. Việc xử lý dữ liệu cá nhân còn cần tuân theo quy định hiện hành của pháp luật Việt Nam về bảo vệ dữ liệu cá nhân."
+  },
+  {
+    "i": 432,
+    "text": "Ở khâu cung cấp dữ liệu, giao diện quản lý và bản đồ chỉ hiển thị thông tin phù hợp với quyền truy cập của từng người dùng. Bản đồ công khai chỉ cần nêu vị trí và tình trạng chung của tủ, không hiển thị thông tin người nhận, nội dung bưu kiện, mã QR hay OTP. Những thông tin nhạy cảm chỉ được người có quyền xem, và khi cần hiển thị thì ưu tiên che bớt một phần để giảm nguy cơ lộ lọt."
+  },
+  {
+    "i": 433,
+    "text": "1.3.2. Trung thực trong thử nghiệm và báo cáo"
+  },
+  {
+    "i": 434,
+    "text": "Trung thực trong nghiên cứu yêu cầu báo cáo đúng những gì đã làm và đã đo được, không điều chỉnh số liệu để đẹp hơn thực tế. Với đề tài này, nguyên tắc đó được cụ thể hóa bằng việc ghi rõ nguồn dữ liệu, điều kiện thử nghiệm và cách xác định kết quả, để người đọc có thể đánh giá mức độ tin cậy và lặp lại phép thử nếu cần."
+  },
+  {
+    "i": 435,
+    "text": "Một điểm cần phân biệt rõ là bản chất của dữ liệu. Số liệu cảm biến thật của tủ A được đo từ thiết bị thực, còn dữ liệu của các tủ còn lại là dữ liệu mô phỏng, dùng để kiểm tra khả năng quản lý nhiều tủ và hiển thị trên bản đồ. Hai loại dữ liệu này không được trình bày lẫn lộn, và dữ liệu mô phỏng không được dùng để khẳng định độ chính xác của phần cứng."
+  },
+  {
+    "i": 436,
+    "text": "Ngoài các kết quả đạt yêu cầu, báo cáo cần nêu đầy đủ các trường hợp chưa đạt, các sai số quan sát được và giới hạn của thử nghiệm, chẳng hạn số lần thử, điều kiện môi trường và phạm vi áp dụng. Việc nêu rõ hạn chế không làm giảm giá trị của đề tài mà giúp người đọc hiểu đúng phạm vi mà kết quả có thể áp dụng."
+  },
+  {
+    "i": 437,
+    "text": "1.3.3. An toàn và trách nhiệm với người sử dụng"
+  },
+  {
+    "i": 438,
+    "text": "Mô hình có sử dụng nguồn điện, mạch điều khiển khóa và cơ cấu đóng mở cửa, nên các yêu cầu an toàn được xem xét ngay từ khi xây dựng. Về điện, nhóm chú ý mức điện áp nguồn cấp, cách bố trí dây dẫn, việc cách ly giữa mạch điều khiển công suất thấp và tải của khóa, cùng các biện pháp bảo vệ như cầu chì hoặc mạch chống quá dòng khi cần. Về cơ khí, cửa tủ và cơ cấu khóa cần được thiết kế để tránh kẹt tay hoặc gây thương tích trong lúc thao tác."
+  },
+  {
+    "i": 439,
+    "text": "Về vận hành, hệ thống cần hạn chế nguy cơ mở nhầm ngăn hoặc ghi nhận sai giao dịch, vì hậu quả có thể là người dùng lấy nhầm hàng hoặc hàng bị thất lạc. Do đó, lệnh mở khóa chỉ được thực hiện sau khi xác thực hợp lệ ở phía máy chủ, và trạng thái ngăn tủ được kiểm tra bằng các cảm biến sau khi thao tác hoàn tất, thay vì chỉ giả định lệnh đã được thực hiện."
+  },
+  {
+    "i": 440,
+    "text": "Khi có sự cố như mất kết nối, lỗi cảm biến hoặc xác thực thất bại, hệ thống cần chuyển sang trạng thái an toàn và cung cấp thông báo rõ ràng cho người dùng, để họ biết tình trạng hiện tại và cách xử lý tiếp theo. Việc ghi lại lịch sử sự kiện còn hỗ trợ truy vết và khắc phục khi xảy ra sai lệch."
+  },
+  {
+    "i": 441,
+    "text": "1.3.4. Tôn trọng bản quyền và trích dẫn nguồn"
+  },
+  {
+    "i": 442,
+    "text": "Đồ án sử dụng nhiều nguồn có bản quyền hoặc điều kiện sử dụng riêng, gồm tài liệu kỹ thuật, thư viện phần mềm, mã nguồn mẫu và dữ liệu bản đồ. Nhóm có trách nhiệm ghi rõ nguồn và trích dẫn theo quy định, đồng thời tuân thủ giấy phép của từng thành phần, chẳng hạn các thư viện mã nguồn mở được dùng đúng theo điều khoản đi kèm."
+  },
+  {
+    "i": 443,
+    "text": "Phần tham khảo cần được phân biệt với phần nhóm tự xây dựng. Nội dung lấy từ tài liệu được dẫn nguồn, còn các thiết kế, mã nguồn và kết quả do nhóm thực hiện được trình bày là sản phẩm của nhóm. Việc phân biệt này tránh nhầm lẫn về đóng góp và bảo đảm sự trung thực học thuật."
+  },
+  {
+    "i": 444,
+    "text": "Đối với bản đồ, giao diện hiển thị dòng ghi nguồn dữ liệu ở góc bản đồ theo yêu cầu của từng nhà cung cấp ô bản đồ, gồm lớp nền chính và lớp dự phòng OpenStreetMap, trong đó dữ liệu OSM yêu cầu ghi nhận nguồn. Nhóm cũng cần tuân thủ điều khoản của các dịch vụ này và ghi nhận rằng việc truy cập trực tiếp ô bản đồ chỉ phục vụ thử nghiệm, nên khi triển khai thực tế phải chuyển sang dịch vụ có giấy phép phù hợp."
+  },
+  {
+    "i": 445,
+    "text": "1.3.5. Tác động của đề tài đến môi trường"
+  },
+  {
+    "i": 446,
+    "text": "Mô hình sử dụng điện và linh kiện điện tử ở cả ba giai đoạn: chế tạo, vận hành và bảo trì. Ở giai đoạn chế tạo, tác động đến từ việc sản xuất và sử dụng linh kiện như vi điều khiển, cảm biến, màn hình và mạch nguồn. Ở giai đoạn vận hành, tác động chủ yếu là điện năng tiêu thụ của thiết bị và máy chủ. Ở giai đoạn bảo trì, linh kiện hỏng hoặc hết vòng đời trở thành rác thải điện tử."
+  },
+  {
+    "i": 447,
+    "text": "Trong phạm vi thử nghiệm, nhóm xem xét mức tiêu thụ tài nguyên của mô hình và có các biện pháp hạn chế tác động: chỉ mua đủ linh kiện cần thiết để tránh dư thừa, ưu tiên tái sử dụng linh kiện và mô-đun khi phù hợp, và thu gom linh kiện hỏng đúng cách thay vì bỏ chung với rác thải sinh hoạt, vì rác thải điện tử có thể chứa chất độc hại và cần được xử lý riêng. Phần mềm nhúng cũng có thể tối ưu bằng cách tránh để thiết bị hoạt động liên tục khi không cần thiết."
+  },
+  {
+    "i": 448,
+    "text": "Cần lưu ý rằng đánh giá này chỉ phản ánh quy mô của một mô hình thử nghiệm nhỏ. Nhóm không suy rộng thành lợi ích môi trường trên diện rộng, chẳng hạn giảm phát thải nhờ giao nhận tập trung, vì để kết luận như vậy cần có số liệu và nghiên cứu ở quy mô lớn hơn nhiều."
+  },
+  {
+    "i": 449,
+    "text": "1.3.6. Tác động của đề tài đến xã hội"
+  },
+  {
+    "i": 450,
+    "text": "Tủ giao nhận kết hợp bản đồ số có thể giúp người dùng tra cứu vị trí tủ, biết tình trạng các ngăn và chủ động chọn thời điểm nhận hàng, thay vì phải chờ người giao hàng ở một thời điểm cố định. Điều này hỗ trợ quy trình giao nhận và giảm tình trạng giao không thành công do người nhận vắng mặt. Việc lưu lịch sử giao nhận cũng giúp việc đối soát và giải quyết khiếu nại rõ ràng hơn."
+  },
+  {
+    "i": 451,
+    "text": "Tuy nhiên, hệ thống cũng có những giới hạn xã hội cần nhìn nhận. Người ít quen sử dụng điện thoại thông minh hoặc các hình thức xác thực như QR và OTP có thể gặp khó khăn khi thao tác. Trạng thái tủ hiển thị sai hoặc mất kết nối cũng có thể gây bất tiện, chẳng hạn người dùng đến nơi nhưng không mở được ngăn. Ngoài ra, nếu dữ liệu cá nhân không được bảo vệ tốt thì hệ thống có thể trở thành nguồn gây lộ thông tin."
+  },
+  {
+    "i": 452,
+    "text": "Để hạn chế các tác động tiêu cực, nhóm nêu rõ phạm vi người dùng tham gia thử nghiệm, cung cấp hướng dẫn thao tác đơn giản và dễ hiểu, và nêu rõ các giới hạn của mô hình để người dùng có kỳ vọng phù hợp. Đồng thời, nhóm cam kết không công khai dữ liệu cá nhân của người tham gia thử nghiệm."
+  },
+  {
+    "i": 453,
+    "text": "1.4. Kết luận chương"
+  },
+  {
+    "i": 454,
+    "text": "Chương 1 đã tổng hợp cơ sở lý thuyết về IoT và bản đồ số, làm rõ vai trò của các công nghệ dự kiến sử dụng, từ các thành phần phần cứng, phần mềm đến công nghệ kết nối, xác thực và hiển thị bản đồ. Nội dung chương cũng xác định mối liên hệ giữa ba khâu chính của hệ thống: thu thập dữ liệu từ thiết bị, quản lý tủ tại máy chủ và hiển thị tình trạng tủ trên bản đồ."
+  },
+  {
+    "i": 455,
+    "text": "Bên cạnh nội dung kỹ thuật, chương đã nêu các nguyên tắc về quyền riêng tư, trung thực, an toàn, bản quyền cùng trách nhiệm đối với xã hội và môi trường. Các nguyên tắc này định hướng việc xây dựng và thử nghiệm mô hình, và sẽ được áp dụng cụ thể ở các chương sau. Nội dung chương là nền tảng để xây dựng hệ thống ở Chương 2 và bản đồ số ở Chương 3."
+  },
+  {
+    "i": 456,
+    "text": "CHƯƠNG 2. THIẾT KẾ HỆ THỐNG TỦ GIAO NHẬN ĐỒ THÔNG MINH ỨNG DỤNG IoT"
+  },
+  {
+    "i": 457,
+    "text": "2.1. Phân tích yêu cầu hệ thống"
+  },
+  {
+    "i": 458,
+    "text": "2.1.1. Mô tả bài toán và phạm vi triển khai"
+  },
+  {
+    "i": 459,
+    "text": "Bài toán xuất phát từ tình huống giao hàng khi người nhận vắng mặt. Thay vì chờ đợi hoặc giao lại, nhân viên giao hàng gửi bưu kiện vào một ngăn tủ, còn người nhận đến lấy sau bằng mã xác thực. Hệ thống phải bảo đảm bưu kiện được gửi đúng ngăn, chỉ người có mã hợp lệ mới lấy được hàng, và trạng thái của tủ luôn được ghi nhận chính xác. Khi có nhiều tủ đặt ở các địa điểm khác nhau, hệ thống còn phải quản lý tập trung các tủ và cho phép người dùng biết tủ nằm ở đâu, còn chỗ hay không và đường đi đến tủ."
+  },
+  {
+    "i": 460,
+    "text": "Hệ thống có ba tác nhân tham gia. Nhân viên giao hàng gửi bưu kiện vào ngăn tủ. Người nhận tra cứu tủ, chọn điểm nhận hàng và xác thực để lấy hàng. Quản trị viên quản lý tủ, theo dõi bưu kiện, lịch sử giao nhận và tình trạng hoạt động của hệ thống."
+  },
+  {
+    "i": 461,
+    "text": "Về phạm vi triển khai, mô hình gồm 10 tủ. Một tủ vật lý có khoảng 2 ngăn, dùng vi điều khiển ESP32 kết hợp cảm biến, khóa và màn hình, dùng để kiểm chứng hoạt động của phần cứng thực tế, 9 tủ còn lại là tủ ảo được tạo trên hệ thống web dùng để kiểm tra khả năng quản lý nhiều tủ và hiển thị trên bản đồ. Dữ liệu cảm biến của các tủ ảo là dữ liệu mô phỏng, nên kết quả đo của phần cứng chỉ được đánh giá trên tủ vật lý."
+  },
+  {
+    "i": 462,
+    "text": "2.1.2. Yêu cầu về dữ liệu đầu vào"
+  },
+  {
+    "i": 463,
+    "text": "Dữ liệu đầu vào của hệ thống chia thành hai nhóm là dữ liệu vận hành và dữ liệu cấu hình. Dữ liệu vận hành phát sinh trong quá trình giao nhận, gồm mã tủ, mã ngăn, trạng thái cửa, số đo tải trọng, tín hiệu cảm biến hồng ngoại, trạng thái kết nối, thông tin bưu kiện và mã xác thực. Các dữ liệu này thay đổi theo từng giao dịch và từng thời điểm, nên cần được ghi nhận cùng mốc thời gian để phục vụ đối soát."
+  },
+  {
+    "i": 464,
+    "text": "Dữ liệu cấu hình mô tả bản thân tủ và ít thay đổi sau khi đăng ký, gồm tọa độ, tên và địa chỉ của tủ. Nhóm dữ liệu này phục vụ bản đồ: tọa độ dùng để đặt điểm đánh dấu và tính đường đi, còn tên và địa chỉ hiển thị trong cửa sổ thông tin khi người dùng chọn tủ."
+  },
+  {
+    "i": 465,
+    "text": "Dữ liệu cảm biến chỉ phát sinh từ tủ vật lý TU_01 và được truyền qua MQTT. Các tủ ảo là điểm tủ quản lý, chỉ có thông tin cấu hình gồm mã tủ, tên, địa chỉ, tọa độ và trạng thái khai báo trên hệ thống, không có bộ điều khiển hay cảm biến. Vì vậy dữ liệu cảm biến chỉ được dùng để đánh giá phần cứng của tủ vật lý, còn các tủ ảo dùng để kiểm tra việc quản lý nhiều tủ và hiển thị trên bản đồ."
+  },
+  {
+    "i": 466,
+    "text": "2.1.3. Yêu cầu chức năng"
+  },
+  {
+    "i": 467,
+    "text": "Đối với người dùng gửi và nhận hàng, hệ thống cần hỗ trợ tra cứu sức chứa của tủ, đặt ngăn, gửi hàng và nhận hàng. Người dùng xem được vị trí, số ngăn còn khả dụng và tình trạng của từng tủ trên bản đồ, đồng thời được hỗ trợ dẫn đường đến tủ đã chọn. Khi gửi hoặc nhận hàng, người dùng xác thực bằng mã QR hoặc OTP, và chỉ khi xác thực hợp lệ thì ngăn tủ mới được mở."
+  },
+  {
+    "i": 468,
+    "text": "Đối với quản trị viên, hệ thống cần hỗ trợ quản lý tủ, quản lý bưu kiện và tra cứu lịch sử giao nhận. Quản trị viên có thể thêm tủ mới cùng tọa độ, tên và địa chỉ, theo dõi tình trạng hoạt động của các tủ và truy vết lại các giao dịch đã diễn ra."
+  },
+  {
+    "i": 469,
+    "text": "Về ràng buộc nghiệp vụ, xác thực phải gắn đúng tủ và đúng giao dịch, nghĩa là mã dùng cho tủ này hoặc giao dịch này không được dùng để mở tủ khác hoặc thực hiện giao dịch khác. Việc hoàn tất gửi hoặc nhận chỉ được ghi nhận khi dữ liệu cửa và tải trọng xác nhận, chứ không dựa vào việc lệnh mở khóa đã được gửi đi. Cuối cùng, thông tin vị trí và tình trạng của các tủ được cung cấp cho bản đồ để hiển thị và cập nhật."
+  },
+  {
+    "i": 470,
+    "text": "2.1.4. Yêu cầu phi chức năng"
+  },
+  {
+    "i": 471,
+    "text": "Về bảo mật, dữ liệu truyền giữa thiết bị, máy chủ và giao diện cần được bảo vệ bằng kênh mã hóa. Hệ thống phải phân quyền theo vai trò, trong đó mỗi tác nhân chỉ được truy cập chức năng và dữ liệu thuộc phạm vi của mình, và việc kiểm tra quyền được thực hiện tại máy chủ."
+  },
+  {
+    "i": 472,
+    "text": "Về tính nhất quán và khả năng mở rộng, hệ thống phải giữ dữ liệu nhất quán khi nhiều người dùng hoặc nhiều thiết bị truy cập đồng thời, chẳng hạn hai yêu cầu cùng muốn dùng một ngăn không được cùng thành công. Hệ thống cũng cần dễ mở rộng, cho phép quản lý thêm tủ mà không phải sửa lại phần xử lý chung."
+  },
+  {
+    "i": 473,
+    "text": "Về độ tin cậy khi kết nối không ổn định, hệ thống cần nhận biết tình trạng mất kết nối của tủ và hiển thị cho người dùng. Các lệnh trùng, chẳng hạn lệnh mở khóa bị gửi lặp lại do truyền lại, phải được kiểm soát để không thực hiện hai lần. Khi tủ kết nối lại, trạng thái tại thiết bị được đối chiếu với trạng thái trên máy chủ để khôi phục sự nhất quán. Trong phạm vi triển khai, hệ thống không cho phép bắt đầu giao dịch xác thực mới tại tủ đang mất kết nối với máy chủ, vì không thể kiểm tra mã và ghi nhận giao dịch một cách đáng tin cậy."
+  },
+  {
+    "i": 474,
+    "text": "2.2. Sơ đồ kiến trúc tổng thể"
+  },
+  {
+    "i": 475,
+    "text": "2.2.1. Mô hình tổ chức hệ thống"
+  },
+  {
+    "i": 476,
+    "text": "Hệ thống được tổ chức thành ba nhóm thành phần như thể hiện trong Hình 2.1, gồm nhóm thiết bị và danh mục tủ, nhóm xử lý và lưu trữ, và nhóm giao diện và bản đồ. Cách chia này tách riêng việc thu thập dữ liệu tại tủ, việc xử lý nghiệp vụ và lưu trữ ở phía máy chủ, và việc tương tác với người dùng, nhờ đó mỗi nhóm có thể được xây dựng, kiểm thử và thay đổi tương đối độc lập với các nhóm còn lại."
+  },
+  {
+    "i": 477,
+    "text": "Nhóm thiết bị và danh mục tủ gồm hai loại đối tượng. Tủ giao nhận vật lý TU_01 có khối cảm biến và thiết bị ngoại vi gồm cảm biến cửa MC-38, cảm biến tải trọng kèm bộ chuyển đổi HX711, đầu đọc mã QR, màn hình TFT và khóa ngăn. Các thiết bị này được nối với bộ điều khiển ESP32, có nhiệm vụ thu thập trạng thái cửa và khối lượng, điều khiển khóa ngăn và trao đổi dữ liệu với máy chủ qua Wi-Fi bằng giao thức MQTT trên TLS. Loại thứ hai là các điểm tủ quản lý TU_02 đến TU_N, là danh mục tủ phục vụ quản lý và hiển thị bản đồ. Mỗi điểm tủ gồm mã tủ, tên, địa chỉ, tọa độ và trạng thái được khai báo trên hệ thống; các điểm tủ này không tích hợp bộ điều khiển hay cảm biến và không phát sinh bản tin cảm biến qua MQTT."
+  },
+  {
+    "i": 478,
+    "text": "Nhóm xử lý và lưu trữ gồm MQTT broker, máy chủ ứng dụng và cơ sở dữ liệu. MQTT broker tiếp nhận bản tin trạng thái từ TU_01 và định tuyến lệnh điều khiển theo chiều ngược lại, đóng vai trò kết nối giữa thiết bị và hệ thống xử lý. Máy chủ ứng dụng xây dựng bằng Spring Boot nhận bản tin qua MQTT, xử lý giao nhận và xác thực QR hoặc OTP, quản lý danh mục và trạng thái tủ, đồng thời cung cấp REST API cho ứng dụng web. Cơ sở dữ liệu MySQL lưu dữ liệu cảm biến và lịch sử hoạt động, danh mục tủ cùng địa chỉ và tọa độ, và trạng thái, cấu hình của các tủ."
+  },
+  {
+    "i": 479,
+    "text": "Nhóm giao diện và bản đồ phục vụ ba tác nhân là nhân viên giao hàng, người nhận và quản trị viên. Giao diện web trao đổi dữ liệu với máy chủ qua HTTPS và REST API để quản lý danh mục và trạng thái các điểm tủ, tra cứu và theo dõi giao nhận, đồng thời hiển thị vị trí và tình trạng hoạt động của tủ. Bản đồ số sử dụng thư viện Leaflet để biểu diễn các điểm tủ trên nền bản đồ OpenStreetMap, dựa trên vị trí và trạng thái do máy chủ cung cấp."
+  },
+  {
+    "i": 480,
+    "text": ""
+  },
+  {
+    "i": 481,
+    "text": "Hình 2. 1.Mô hình tổng thể hệ thống Smart Locker"
+  },
+  {
+    "i": 482,
+    "text": "2.2.2. Sơ đồ khối và chức năng các thành phần"
+  },
+  {
+    "i": 483,
+    "text": "Tủ giao nhận vật lý TU_01 được tổ chức quanh bộ xử lý trung tâm ESP32, kết nối với ba nhóm thiết bị: nhóm cảm biến thu nhận trạng thái ngăn tủ, nhóm đọc mã và hiển thị để giao tiếp với người dùng, và nhóm chấp hành để đóng mở khóa ngăn, cùng khối nguồn cấp điện cho toàn bộ. Sơ đồ kết nối phần cứng của tủ được thể hiện trong Hình 2.2. Các điểm tủ quản lý (tủ ảo) chỉ là bản ghi cấu hình trên hệ thống, không có phần cứng nên không xuất hiện trong sơ đồ này. Tất cả module dùng chung GND, cấp 3,3 V hoặc 5 V theo từng module"
+  },
+  {
+    "i": 484,
+    "text": ""
+  },
+  {
+    "i": 485,
+    "text": "Hình 2. 2. Sơ đồ kết nối phần cứng tủ vật lí"
+  },
+  {
+    "i": 486,
+    "text": "Bộ xử lý ESP32 là khối trung tâm, đọc tín hiệu từ các cảm biến, nhận chuỗi mã từ đầu đọc QR, cập nhật màn hình, phát lệnh cho khóa và trao đổi dữ liệu với máy chủ qua Wi-Fi bằng giao thức MQTT. Việc tập trung xử lý tại một khối giúp luồng điều khiển rõ ràng và dễ kiểm thử từng khối riêng."
+  },
+  {
+    "i": 487,
+    "text": "Nhóm cảm biến gồm ba thiết bị cùng đưa dữ liệu về ESP32. Cảm biến cửa MC-38 cho biết cửa đang đóng hay mở dưới dạng tín hiệu logic hai mức, nối vào một chân GPIO ở chế độ ngõ vào có điện trở kéo lên. Cảm biến hồng ngoại phát hiện sự hiện diện của vật trong ngăn, có đầu ra logic nối vào một chân GPIO, và bổ sung cho cảm biến tải trọng ở những đơn quá nhẹ. Cảm biến tải trọng gồm load cell và bộ chuyển đổi HX711: tín hiệu vi sai rất nhỏ của load cell được HX711 khuếch đại và số hóa, rồi gửi về ESP32 qua hai chân DT (dữ liệu) và SCK (xung nhịp) theo giao thức nối tiếp riêng của HX711. Dữ liệu của ba cảm biến này là căn cứ để xác nhận hàng đã được gửi hoặc đã được nhận."
+  },
+  {
+    "i": 488,
+    "text": "Nhóm đọc mã và hiển thị gồm module GM65 và màn hình TFT cảm ứng. Module GM65 quét và giải mã mã QR rồi gửi chuỗi ký tự về ESP32 qua giao tiếp UART, trong đó chân TX của module nối với chân RX của ESP32 và ngược lại. Màn hình TFT giao tiếp với ESP32 qua SPI, thông qua các đường SCLK, MOSI, MISO cùng các chân CS, DC và RST. Lớp cảm ứng do chip XPT2046 quản lý, dùng chung các đường SCLK, MOSI, MISO với màn hình nhưng có chân chọn chip T_CS riêng và chân ngắt T_IRQ báo khi có thao tác chạm. Nhờ chân CS riêng cho từng thiết bị, ESP32 chọn được thiết bị cần giao tiếp trên cùng một đường SPI."
+  },
+  {
+    "i": 489,
+    "text": "Khối khóa gồm mạch relay và khóa điện từ. Chân GPIO của ESP32 chỉ cấp được dòng nhỏ và làm việc ở mức 3,3 V, nên không điều khiển trực tiếp khóa mà đi qua mạch relay để cách ly và đóng cắt nguồn 12 V cho khóa. Khóa chỉ mở khi ESP32 nhận lệnh hợp lệ từ máy chủ, và sau khi mở, trạng thái ngăn được kiểm tra lại bằng các cảm biến thay vì chỉ giả định lệnh đã thực hiện."
+  },
+  {
+    "i": 490,
+    "text": "Khối nguồn gồm bộ chuyển đổi nguồn 12 V và mạch hạ áp 5 V. Mức 5 V cấp cho ESP32, còn 12 V cấp riêng cho khóa thông qua relay, nhằm tránh dòng đóng cắt lớn của khóa làm sụt áp hoặc gây khởi động lại vi điều khiển. Các module dùng chung GND và được cấp 3,3 V hoặc 5 V theo yêu cầu của từng module. Bảng 2.1 tổng hợp chức năng, đầu vào, đầu ra và cách kết nối của từng khối."
+  },
+  {
+    "i": 491,
+    "text": "Khối"
+  },
+  {
+    "i": 492,
+    "text": "Chức năng"
+  },
+  {
+    "i": 493,
+    "text": "Đầu vào"
+  },
+  {
+    "i": 494,
+    "text": "Đầu ra"
+  },
+  {
+    "i": 495,
+    "text": "Liên kết MCU"
+  },
+  {
+    "i": 496,
+    "text": "Điều khiển (ESP32)"
+  },
+  {
+    "i": 497,
+    "text": "Xử lý, điều khiển, kết nối mạng"
+  },
+  {
+    "i": 498,
+    "text": "Tín hiệu cảm biến, chuỗi mã QR, thao tác chạm, lệnh từ máy chủ"
+  },
+  {
+    "i": 499,
+    "text": "Lệnh khóa, nội dung hiển thị, bản tin MQTT"
+  },
+  {
+    "i": 500,
+    "text": "Khối trung tâm; Wi-Fi tới máy chủ"
+  },
+  {
+    "i": 501,
+    "text": "Cảm biến cửa MC-38"
+  },
+  {
+    "i": 502,
+    "text": "Phát hiện cửa đóng hoặc mở"
+  },
+  {
+    "i": 503,
+    "text": "Từ trường của nam châm"
+  },
+  {
+    "i": 504,
+    "text": "Tín hiệu logic hai mức"
+  },
+  {
+    "i": 505,
+    "text": "GPIO"
+  },
+  {
+    "i": 506,
+    "text": "Đo tải trọng (load cell, HX711)"
+  },
+  {
+    "i": 507,
+    "text": "Đo khối lượng trong ngăn"
+  },
+  {
+    "i": 508,
+    "text": "Lực tác dụng lên load cell"
+  },
+  {
+    "i": 509,
+    "text": ""
+  },
+  {
+    "i": 510,
+    "text": ""
+  },
+  {
+    "i": 511,
+    "text": "Giá trị số 24 bit"
+  },
+  {
+    "i": 512,
+    "text": "Hai chân DT và SCK"
+  },
+  {
+    "i": 513,
+    "text": "Cảm biến hồng ngoại"
+  },
+  {
+    "i": 514,
+    "text": "Phát hiện vật, nhất là đơn nhẹ"
+  },
+  {
+    "i": 515,
+    "text": "Tia hồng ngoại phản xạ"
+  },
+  {
+    "i": 516,
+    "text": "Tín hiệu logic hai mức"
+  },
+  {
+    "i": 517,
+    "text": "GPIO"
+  },
+  {
+    "i": 518,
+    "text": "Đọc mã QR (GM65)"
+  },
+  {
+    "i": 519,
+    "text": "Quét và giải mã QR"
+  },
+  {
+    "i": 520,
+    "text": "Mã QR"
+  },
+  {
+    "i": 521,
+    "text": "Chuỗi ký tự"
+  },
+  {
+    "i": 522,
+    "text": "UART"
+  },
+  {
+    "i": 523,
+    "text": "Màn hình TFT cảm ứng (XPT2046)"
+  },
+  {
+    "i": 524,
+    "text": "Hiển thị và nhập thao tác"
+  },
+  {
+    "i": 525,
+    "text": "Nội dung hiển thị, thao tác chạm"
+  },
+  {
+    "i": 526,
+    "text": "Hình ảnh, tọa độ chạm"
+  },
+  {
+    "i": 527,
+    "text": "SPI"
+  },
+  {
+    "i": 528,
+    "text": "Khóa ngăn"
+  },
+  {
+    "i": 529,
+    "text": "Giữ hoặc mở ngăn tủ"
+  },
+  {
+    "i": 530,
+    "text": "Tín hiệu điều khiển qua mạch đệm"
+  },
+  {
+    "i": 531,
+    "text": "Trạng thái khóa"
+  },
+  {
+    "i": 532,
+    "text": "GPIO qua mạch đệm"
+  },
+  {
+    "i": 533,
+    "text": "Nguồn"
+  },
+  {
+    "i": 534,
+    "text": "Cấp điện cho các khối"
+  },
+  {
+    "i": 535,
+    "text": "Nguồn ngoài"
+  },
+  {
+    "i": 536,
+    "text": "Điện áp phù hợp từng khối"
+  },
+  {
+    "i": 537,
+    "text": "Cấp cho toàn bộ"
+  },
+  {
+    "i": 538,
+    "text": "Bảng 2. 1. Chức năng, đầu vào, đầu ra và liên kết của các khối trong tủ vật lý"
+  },
+  {
+    "i": 539,
+    "text": "2.2.3. Luồng dữ liệu và định danh thiết bị"
+  },
+  {
+    "i": 540,
+    "text": "Hệ thống có hai luồng dữ liệu chính đi ngược chiều nhau, như thể hiện trong Hình 2.1. Luồng trạng thái đi từ tủ vật lý lên: ESP32 gửi bản tin về trạng thái cửa, khối lượng, kết quả đọc mã và tình trạng kết nối qua MQTT broker đến máy chủ, máy chủ xử lý rồi lưu vào cơ sở dữ liệu. Luồng lệnh điều khiển đi từ máy chủ xuống: máy chủ xuất bản lệnh, chẳng hạn lệnh mở khóa, lên chủ đề của tủ tương ứng, MQTT broker chuyển đến ESP32 và ESP32 thực thi. Giao diện web không giao tiếp trực tiếp với thiết bị mà luôn đi qua máy chủ."
+  },
+  {
+    "i": 541,
+    "text": "Chỉ tủ vật lý TU_01 phát sinh bản tin MQTT. Các điểm tủ quản lý từ TU_02 đến TU_N không có bộ điều khiển và cảm biến nên không gửi bản tin nào; thông tin của chúng gồm mã tủ, tên, địa chỉ, tọa độ và trạng thái do người quản trị khai báo, được quản lý qua giao diện web và lưu trong cơ sở dữ liệu, rồi cung cấp cho chức năng bản đồ."
+  },
+  {
+    "i": 542,
+    "text": "Để máy chủ nhận biết bản tin đến từ đâu và lệnh đi tới đâu, mỗi tủ được gán một định danh gồm mã thiết bị và mã tủ, đồng thời có chủ đề MQTT riêng chứa mã tủ, một chủ đề để thiết bị xuất bản trạng thái và một chủ đề để nhận lệnh. Khi nhận bản tin, máy chủ dựa vào mã tủ trong chủ đề để đối chiếu với bản ghi của tủ trong cơ sở dữ liệu, nhờ đó dữ liệu được gán đúng tủ. Lệnh điều khiển cũng chỉ gửi vào chủ đề nhận lệnh của đúng tủ, không ảnh hưởng đến tủ khác. Mỗi lệnh kèm một mã riêng để thiết bị và máy chủ nhận ra lệnh trùng, và thiết bị gửi bản tin phản hồi để máy chủ biết lệnh đã được thực hiện hay chưa."
+  },
+  {
+    "i": 543,
+    "text": "Máy chủ quản lý danh sách tủ theo dữ liệu đăng ký trong cơ sở dữ liệu, không cố định số lượng tủ trong chương trình. Khi thêm một tủ mới, quản trị viên chỉ cần đăng ký thông tin tủ, và nếu đó là tủ có thiết bị thật thì cấp thêm định danh và chủ đề riêng, không phải sửa mã nguồn chung của máy chủ."
+  },
+  {
+    "i": 544,
+    "text": "2.3. Xây dựng phần cứng"
+  },
+  {
+    "i": 545,
+    "text": "2.3.1. Lựa chọn các thành phần phần cứng"
+  },
+  {
+    "i": 546,
+    "text": "Mẫu tủ vật lý có hai ngăn, nên các thành phần được lựa chọn theo chức năng của từng ngăn và theo khả năng kết nối với bộ xử lý ESP32. Mỗi ngăn có một cảm biến cửa MC-38, một cảm biến tải trọng kèm bộ chuyển đổi HX71, IR và một khóa điện từ . Các thành phần dùng chung cho cả tủ gồm đầu đọc mã QR GM65, màn hình TFT cảm ứng, còi báo và khối nguồn. Bộ xử lý là ESP32 DevKit V1 30 chân, được chọn vì tích hợp Wi-Fi, có đủ chân GPIO cùng các giao tiếp UART và SPI cho số lượng thiết bị ngoại vi của tủ."
+  },
+  {
+    "i": 547,
+    "text": "Từng linh kiện được chọn theo yêu cầu sử dụng. Cảm biến cửa MC-38 là công tắc từ có cấu tạo đơn giản, không cần nguồn riêng nên phù hợp để nhận biết cửa đóng hoặc mở. Cảm biến tải trọng dùng load cell kết hợp HX711, bộ chuyển đổi ADC 24 bit tích hợp khuếch đại, phù hợp với tín hiệu vi sai rất nhỏ của load cell. Đầu đọc GM65 giải mã mã QR ngay trên module và gửi kết quả qua UART. Màn hình TFT kèm chip cảm ứng XPT2046 vừa hiển thị vừa nhận thao tác nhập, giao tiếp qua SPI. Khóa điện từ 12 V cần dòng lớn hơn khả năng của chân GPIO nên được điều khiển qua mạch đệm gồm MOSFET kênh P và transistor NPN. Nguồn cấp là adapter 12 V DC, mức 5 V cho ESP32 và đầu đọc mã được tạo bằng module hạ áp LM2596."
+  },
+  {
+    "i": 548,
+    "text": "2.3.2. Sơ đồ đấu nối và xử lý tín hiệu cảm biến"
+  },
+  {
+    "i": 549,
+    "text": "Sơ đồ nguyên lý đấu nối của tủ được tổ chức thành một trang tổng thể và năm trang con, như thể hiện trong Hình 2.3. Trang tổng thể đặt ESP32 ở giữa, các chân được sắp theo chức năng thay vì theo vị trí vật lý trên board; các trang con gồm nguồn, màn hình cảm ứng, cân và cảm biến cửa, khóa điện và còi, và đầu đọc GM65. Trong sơ đồ, đường đỏ là nguồn dương, đường đen là GND chung, đường xanh là tín hiệu hoặc điều khiển, đường cam là đường hồi E− của load cell. Đây là sơ đồ đấu dây ở mức nguyên lý, chưa phải thiết kế mạch in. Việc gán chân giữa ESP32 và các thiết bị được tổng hợp trong bảng 2.2."
+  },
+  {
+    "i": 550,
+    "text": ""
+  },
+  {
+    "i": 551,
+    "text": "Thiết bị"
+  },
+  {
+    "i": 552,
+    "text": "Tín hiệu"
+  },
+  {
+    "i": 553,
+    "text": "Chân MCU"
+  },
+  {
+    "i": 554,
+    "text": "Chiều"
+  },
+  {
+    "i": 555,
+    "text": "TFT+XPT2046"
+  },
+  {
+    "i": 556,
+    "text": "MOSI, SCK, MISO"
+  },
+  {
+    "i": 557,
+    "text": "GPIO23, GPIO18, GPIO19"
+  },
+  {
+    "i": 558,
+    "text": "Dùng chung SPI"
+  },
+  {
+    "i": 559,
+    "text": "TFT"
+  },
+  {
+    "i": 560,
+    "text": "TFT_CS, DC, RESET"
+  },
+  {
+    "i": 561,
+    "text": "GPIO21, GPIO22, GPIO13"
+  },
+  {
+    "i": 562,
+    "text": "ESP32 ra"
+  },
+  {
+    "i": 563,
+    "text": "XPT2046"
+  },
+  {
+    "i": 564,
+    "text": "TOUCH_CS, TOUCH_IRQ"
+  },
+  {
+    "i": 565,
+    "text": "GPIO4, GPIO14"
+  },
+  {
+    "i": 566,
+    "text": "CS ra, IRQ vào"
+  },
+  {
+    "i": 567,
+    "text": "       HX711 ngăn 1"
+  },
+  {
+    "i": 568,
+    "text": "DT, SCK"
+  },
+  {
+    "i": 569,
+    "text": "GPIO36, GPIO32"
+  },
+  {
+    "i": 570,
+    "text": "DT vào, SCK ra"
+  },
+  {
+    "i": 571,
+    "text": "HX711 ngăn 2"
+  },
+  {
+    "i": 572,
+    "text": "DT, SCK"
+  },
+  {
+    "i": 573,
+    "text": "GPIO39, GPIO33"
+  },
+  {
+    "i": 574,
+    "text": "DT vào, SCK ra"
+  },
+  {
+    "i": 575,
+    "text": "MC-38 ngăn 1, ngăn 2"
+  },
+  {
+    "i": 576,
+    "text": "DOOR1, DOOR2"
+  },
+  {
+    "i": 577,
+    "text": "GPIO34, GPIO35"
+  },
+  {
+    "i": 578,
+    "text": "ESP32 vào"
+  },
+  {
+    "i": 579,
+    "text": "Khóa ngăn 1, ngăn 2"
+  },
+  {
+    "i": 580,
+    "text": "LOCK1_EN, LOCK2_EN"
+  },
+  {
+    "i": 581,
+    "text": "GPIO25, GPIO26"
+  },
+  {
+    "i": 582,
+    "text": "ESP32 ra"
+  },
+  {
+    "i": 583,
+    "text": "Còi báo"
+  },
+  {
+    "i": 584,
+    "text": "BUZZ_EN"
+  },
+  {
+    "i": 585,
+    "text": "GPIO27"
+  },
+  {
+    "i": 586,
+    "text": "ESP32 ra"
+  },
+  {
+    "i": 587,
+    "text": "GM65"
+  },
+  {
+    "i": 588,
+    "text": "TX → RX, RX ← TX"
+  },
+  {
+    "i": 589,
+    "text": "GPIO16 (RX2), GPIO17 (TX2)"
+  },
+  {
+    "i": 590,
+    "text": "UART2"
+  },
+  {
+    "i": 591,
+    "text": "Bảng 2. 2. Bảng chân kết nối thiết bị"
+  },
+  {
+    "i": 592,
+    "text": ""
+  },
+  {
+    "i": 593,
+    "text": "Hình 2. 3. Sơ đồ nguyên lí tổng thể"
+  },
+  {
+    "i": 594,
+    "text": "Màn hình TFT với chip cảm ứng XPT2046 được nối với ESP32 qua đầu nối 14 chân và cấp nguồn 3,3 V (Hình 2.4). Hai thiết bị dùng chung ba đường SPI là MOSI (GPIO23), SCK (GPIO18) và MISO (GPIO19), còn mỗi thiết bị có chân chọn chip riêng: TFT_CS (GPIO21) cho màn hình và TOUCH_CS (GPIO4) cho cảm ứng. Ngoài ra màn hình dùng chân DC (GPIO22) để phân biệt lệnh và dữ liệu, chân RESET (GPIO13), còn cảm ứng có chân ngắt T_IRQ (GPIO14) báo khi có thao tác chạm. Các chân CS, RESET và T_IRQ được kéo lên 3,3 V bằng điện trở 10 kΩ để giữ mức logic xác định khi ESP32 đang khởi động, và nguồn của đầu nối có tụ lọc 100 nF."
+  },
+  {
+    "i": 595,
+    "text": ""
+  },
+  {
+    "i": 596,
+    "text": "Hình 2. 4. Sơ đồ nguyên lí kết nối màn hình"
+  },
+  {
+    "i": 597,
+    "text": "Mỗi ngăn có một bộ cân độc lập (Hình 2.5). Load cell bốn dây được nối vào module HX711 qua các chân E+, E− (cấp kích thích cho cầu điện trở) và A+, A− (tín hiệu vi sai). Đường E− là đường hồi của nguồn kích thích nên được vẽ riêng, không nối vào GND của mạch. HX711 cấp nguồn 3,3 V và giao tiếp với ESP32 qua hai chân DT và SCK: ngăn 1 dùng GPIO36 và GPIO32, ngăn 2 dùng GPIO39 và GPIO33. Việc mỗi ngăn có bộ HX711 và cặp chân riêng cho phép đo khối lượng của hai ngăn song song, không phải chia sẻ đường truyền. Module HX711 là module ngoài, nối vào mạch qua đầu nối bốn chân gồm 3V3, GND, DT và SCK."
+  },
+  {
+    "i": 598,
+    "text": "Cảm biến cửa MC-38 của mỗi ngăn được nối qua đầu nối cửa có hai tiếp điểm. Một tiếp điểm nối xuống GND, tiếp điểm còn lại nối tới chân GPIO qua điện trở 1 kΩ, đồng thời có điện trở 10 kΩ kéo lên 3,3 V và tụ 100 nF nối xuống GND. Khi tiếp điểm đóng, chân GPIO xuống mức thấp; khi tiếp điểm hở, điện trở kéo lên đưa chân về mức cao. Cụm điện trở và tụ tạo bộ lọc thông thấp giảm nhiễu và hạn chế dòng vào chân. Cửa ngăn 1 dùng GPIO34, cửa ngăn 2 dùng GPIO35. Hai chân này chỉ có chức năng ngõ vào và không có điện trở kéo lên bên trong, nên điện trở 10 kΩ ngoài là cần thiết."
+  },
+  {
+    "i": 599,
+    "text": ""
+  },
+  {
+    "i": 600,
+    "text": "Hình 2. 5. Sơ đồ nguyên lí khối cảm biến"
+  },
+  {
+    "i": 601,
+    "text": "Đầu đọc GM65 giao tiếp với ESP32 qua UART2 (Hình 2.6): chân TX của GM65 nối với chân RX2 (GPIO16) của ESP32, và chân RX của GM65 nối với chân TX2 (GPIO17), tức nối chéo theo đúng nguyên tắc UART. Module được cấp nguồn 5 V và dùng chung GND với toàn mạch."
+  },
+  {
+    "i": 602,
+    "text": ""
+  },
+  {
+    "i": 603,
+    "text": "Hình 2. 6. Sơ đồ nguyên lí kết nối Module GM65"
+  },
+  {
+    "i": 604,
+    "text": "2.3.3. Mạch điều khiển khóa và hệ thống nguồn"
+  },
+  {
+    "i": 605,
+    "text": "Chân GPIO của ESP32 chỉ làm việc ở mức 3,3 V và cấp được dòng rất nhỏ, trong khi khóa điện từ cần nguồn 12 V và dòng lớn hơn nhiều, nên mỗi khóa được điều khiển qua một mạch đệm công suất (Hình 2.7). Mạch gồm transistor NPN 2N3904 và MOSFET kênh PIRF9540N đặt phía nguồn dương, nghĩa là MOSFET đóng cắt đường 12 V cấp cho khóa. Chân điều khiển (LOCK1_EN hoặc LOCK2_EN) đi qua điện trở 1 kΩ vào cực nền của transistor; khi chân này lên mức cao, transistor dẫn và kéo cổng của MOSFET xuống thấp, làm MOSFET dẫn và cấp 12 V cho khóa. Nhờ vậy tín hiệu 3,3 V từ ESP32 điều khiển được tải 12 V mà ESP32 không phải chịu dòng của khóa."
+  },
+  {
+    "i": 606,
+    "text": ""
+  },
+  {
+    "i": 607,
+    "text": "Hình 2. 7. Sơ đồ nguyên lí điều khiển khóa điện"
+  },
+  {
+    "i": 608,
+    "text": "Mạch được thiết kế để khóa ở trạng thái tắt khi không có lệnh. Điện trở 10 kΩ kéo cổng MOSFET lên 12 V nên MOSFET mặc định ngắt, và điện trở 10 kΩ ở cực nền kéo xuống GND giữ transistor ngắt khi chân GPIO chưa được xác định, chẳng hạn lúc ESP32 đang khởi động hoặc đặt lại. Diode zener BZX55C12 đặt giữa nguồn và cổng giới hạn điện áp cổng-nguồn của MOSFET. Diode 1N4007 mắc song song với cuộn dây khóa dập xung điện áp ngược sinh ra khi ngắt dòng qua cuộn cảm, bảo vệ MOSFET. Hai ngăn dùng hai mạch giống hệt nhau, điều khiển bởi GPIO25 và GPIO26. Còi báo được điều khiển bởi tín hiệu BUZZ_EN (GPIO27) trên cùng trang sơ đồ."
+  },
+  {
+    "i": 609,
+    "text": ""
+  },
+  {
+    "i": 610,
+    "text": "Hình 2. 8. Sơ đồ nguyên lí điều khiển còi cảnh báo"
+  },
+  {
+    "i": 611,
+    "text": "Hệ thống nguồn được cấp từ adapter 12 V DC qua đầu nối nguồn vào (Hình 2.9). Từ nguồn này có hai nhánh: nhánh 12 V cấp riêng cho các khóa qua mạch MOSFET, và nhánh vào module hạ áp LM2596 để tạo mức 5 V. Trên đường 12 V có diode TVS P6KE16A bảo vệ quá áp và tụ 470 µF/25 V làm bộ đệm khi khóa đóng cắt. Đầu ra 5 V có tụ 470 µF/25 V và tụ 100 nF để lọc, cấp cho đầu đọc GM65 và cấp cho chân VIN của ESP32 thông qua cầu nối JP1, cầu này có thể tháo ra khi lập trình bằng cổng USB để tránh hai nguồn cùng cấp cho ESP32. Mức 3,3 V lấy từ bộ ổn áp của ESP32 cấp cho màn hình, hai module HX711 và các điện trở kéo lên. Tất cả các khối dùng chung GND."
+  },
+  {
+    "i": 612,
+    "text": ""
+  },
+  {
+    "i": 613,
+    "text": "Hình 2. 9. Sơ đồ nguyên lí khối nguồn cấp"
+  },
+  {
+    "i": 614,
+    "text": "2.4. Xây dựng cơ sở dữ liệu"
+  },
+  {
+    "i": 615,
+    "text": "2.4.1. Các thực thể và mối quan hệ"
+  },
+  {
+    "i": 616,
+    "text": "Cơ sở dữ liệu smart_locker_db trên MySQL 8.0 gồm 12 bảng, chia thành bốn nhóm theo vai trò như trong Hình 2.10. Nhóm hạ tầng tủ gồm lockers, compartments và locker_slot_schedules: điểm tủ, các ngăn của tủ và sức chứa của tủ theo từng ngày. Nhóm giao nhận gồm orders và pickup_credentials. Mỗi đơn hàng tương ứng một bưu kiện, nên tên hàng và thông tin thanh toán lưu ngay trong orders mà không tách thành bảng chi tiết. Nhóm giám sát và vận hành gồm command_logs (nhật ký lệnh mở khóa gửi qua MQTT), device_events (sự kiện cảm biến do tủ gửi lên) và locker_maintenance_logs (nhật ký bảo trì do quản trị viên thực hiện). Nhóm người dùng và xác thực gồm users, auth_sessions, shipper_identity_tokens (mã QR định danh của nhân viên giao hàng) và notifications."
+  },
+  {
+    "i": 617,
+    "text": "Quan hệ khóa ngoại cứng (FK): Một trạm tủ (lockers) quản lý nhiều ngăn chứa (compartments) và nhiều bản ghi sức chứa theo ngày (locker_slot_schedules) theo quan hệ 1 – N. Đồng thời, lockers liên kết 1 – N với các bảng giám sát (command_logs, device_events, locker_maintenance_logs) và mã định danh nhân viên giao hàng (shipper_identity_tokens). Khi đơn hàng (orders) được tạo, hệ thống gán trạm tủ và ngăn tủ tương ứng theo quan hệ 1 – N, sau đó sinh ra duy nhất một bộ mã xác thực nhận hàng (pickup_credentials) theo quan hệ 1 – 1. Về phía người dùng, mỗi tài khoản (users) có thể khởi tạo nhiều phiên đăng nhập (auth_sessions) theo quan hệ 1 – N."
+  },
+  {
+    "i": 618,
+    "text": "Quan hệ tham chiếu logic (ref): Giữa users với orders (qua số điện thoại phone), giữa orders với notifications (qua order_id), cũng như giữa shipper_identity_tokens với users (qua shipper_id) sử dụng liên kết tham chiếu logic thay vì khóa ngoại cứng. Thiết kế này cho phép khách vãng lai nhận hàng qua số điện thoại mà không bắt buộc đăng ký tài khoản trước, đồng thời bảo toàn nguyên vẹn dữ liệu nhật ký khi có sự thay đổi ở các bảng nghiệp vụ."
+  },
+  {
+    "i": 619,
+    "text": "Các mối quan hệ giữa các thực thể trong cơ sở dữ liệu được thiết kế nhằm phản ánh chính xác nghiệp vụ vận hành tủ, đặt chỗ, giao nhận hàng hóa, xác thực người dùng và ghi nhận nhật ký giám sát."
+  },
+  {
+    "i": 620,
+    "text": "Ngoài các liên kết khóa ngoại trực tiếp, một số liên kết như giữa users với orders (qua số điện thoại) hoặc giữa orders với notifications (qua order_id) được tổ chức theo dạng tham chiếu logic để linh hoạt trong quá trình tra cứu, thông báo và lưu vết nghiệp vụ."
+  },
+  {
+    "i": 621,
+    "text": ""
+  },
+  {
+    "i": 622,
+    "text": ""
+  },
+  {
+    "i": 623,
+    "text": "Hình 2. 10. Lược đồ ERD"
+  },
+  {
+    "i": 624,
+    "text": "Bảng lockers là trung tâm của lược đồ vì phần lớn bảng còn lại đều tham chiếu đến một tủ cụ thể. Các mối quan hệ khóa ngoại được tổng hợp trong Bảng 2.3."
+  },
+  {
+    "i": 625,
+    "text": ""
+  },
+  {
+    "i": 626,
+    "text": ""
+  },
+  {
+    "i": 627,
+    "text": "Bảng cha"
+  },
+  {
+    "i": 628,
+    "text": "Bảng con"
+  },
+  {
+    "i": 629,
+    "text": "Bản số"
+  },
+  {
+    "i": 630,
+    "text": "Cha xóa"
+  },
+  {
+    "i": 631,
+    "text": "Ý nghĩa"
+  },
+  {
+    "i": 632,
+    "text": "Lockers"
+  },
+  {
+    "i": 633,
+    "text": "Compartments"
+  },
+  {
+    "i": 634,
+    "text": "1:N"
+  },
+  {
+    "i": 635,
+    "text": "Xóa theo"
+  },
+  {
+    "i": 636,
+    "text": "Một tủ chứa nhiều ngăn; ngăn không tồn tại độc lập với tủ"
+  },
+  {
+    "i": 637,
+    "text": "Lockers"
+  },
+  {
+    "i": 638,
+    "text": "Locker_slot_schedules"
+  },
+  {
+    "i": 639,
+    "text": "1:N"
+  },
+  {
+    "i": 640,
+    "text": "Xóa theo"
+  },
+  {
+    "i": 641,
+    "text": "Mỗi tủ có một bản ghi sức chứa cho mỗi ngày"
+  },
+  {
+    "i": 642,
+    "text": "Lockers"
+  },
+  {
+    "i": 643,
+    "text": "Orders"
+  },
+  {
+    "i": 644,
+    "text": "1:N"
+  },
+  {
+    "i": 645,
+    "text": "Đặt rỗng"
+  },
+  {
+    "i": 646,
+    "text": "Một tủ nhận nhiều đơn; xóa tủ thì đơn vẫn được giữ lại"
+  },
+  {
+    "i": 647,
+    "text": "Compartments"
+  },
+  {
+    "i": 648,
+    "text": "Orders"
+  },
+  {
+    "i": 649,
+    "text": "1:N"
+  },
+  {
+    "i": 650,
+    "text": "Đặt rỗng"
+  },
+  {
+    "i": 651,
+    "text": "Một ngăn phục vụ nhiều đơn theo các ngày khác nhau"
+  },
+  {
+    "i": 652,
+    "text": "Orders"
+  },
+  {
+    "i": 653,
+    "text": "Pickup_credentials"
+  },
+  {
+    "i": 654,
+    "text": "1:1"
+  },
+  {
+    "i": 655,
+    "text": "Xóa theo"
+  },
+  {
+    "i": 656,
+    "text": "Mỗi đơn có một bộ mã nhận gồm một QR và một OTP"
+  },
+  {
+    "i": 657,
+    "text": "Lockers"
+  },
+  {
+    "i": 658,
+    "text": "Shipper_identity_tokens"
+  },
+  {
+    "i": 659,
+    "text": "1:N"
+  },
+  {
+    "i": 660,
+    "text": "Xóa theo"
+  },
+  {
+    "i": 661,
+    "text": "Mã định danh của shipper chỉ có hiệu lực tại tủ đã quét"
+  },
+  {
+    "i": 662,
+    "text": "Lockers"
+  },
+  {
+    "i": 663,
+    "text": "Command_logs"
+  },
+  {
+    "i": 664,
+    "text": "1:N"
+  },
+  {
+    "i": 665,
+    "text": "Từ chối xóa"
+  },
+  {
+    "i": 666,
+    "text": "Một tủ có nhiều lệnh mở khóa đã gửi"
+  },
+  {
+    "i": 667,
+    "text": "Lockers"
+  },
+  {
+    "i": 668,
+    "text": "Device_events"
+  },
+  {
+    "i": 669,
+    "text": "1:N"
+  },
+  {
+    "i": 670,
+    "text": "Từ chối xóa"
+  },
+  {
+    "i": 671,
+    "text": "Một tủ gửi lên nhiều sự kiện cảm biến"
+  },
+  {
+    "i": 672,
+    "text": "Lockers"
+  },
+  {
+    "i": 673,
+    "text": "Locker_maintaince_logs"
+  },
+  {
+    "i": 674,
+    "text": "1:N"
+  },
+  {
+    "i": 675,
+    "text": "Từ chối xóa"
+  },
+  {
+    "i": 676,
+    "text": "Một tủ có nhiều bản ghi bảo trì"
+  },
+  {
+    "i": 677,
+    "text": "Users"
+  },
+  {
+    "i": 678,
+    "text": "Auth_sessions"
+  },
+  {
+    "i": 679,
+    "text": "1:N"
+  },
+  {
+    "i": 680,
+    "text": "Xóa theo"
+  },
+  {
+    "i": 681,
+    "text": "Một tài khoản có nhiều phiên đăng nhập"
+  },
+  {
+    "i": 682,
+    "text": "Bảng 2. 3. Bảng mô tả mối quan hệ"
+  },
+  {
+    "i": 683,
+    "text": "2.4.2. Cấu trúc các bảng dữ liệu"
+  },
+  {
+    "i": 684,
+    "text": "Bảng lockers chứa dữ liệu cấu hình mà bản đồ cần: tọa độ để đặt điểm đánh dấu, tên và địa chỉ để hiển thị thông tin, connection_status (ONLINE, OFFLINE hoặc MAINTENANCE) và last_heartbeat để xác định tình trạng kết nối. Trường is_virtual phân biệt tủ ảo với tủ vật lý duy nhất (thiết bị Tu_1 ứng với tủ LOCKER_HN_01). Tủ ảo không bao giờ gửi tín hiệu nhịp tim, nên last_heartbeat không được ghi giả. Trạng thái có kết nối của tủ ảo suy ra từ chính cờ này và luôn hiển thị kèm nhãn tủ ảo."
+  },
+  {
+    "i": 685,
+    "text": "Bảng compartments lưu trạng thái sử dụng (status: EMPTY, OCCUPIED, RESERVED hoặc OUT_OF_SERVICE), cỡ ngăn (S hoặc L) và dữ liệu cảm biến gồm khối lượng, trạng thái cửa và tín hiệu hồng ngoại ir_detected. Trường ir_detected hiện chỉ được lưu để truy vết, chưa dùng để quyết định status. Bảng locker_slot_schedules giữ số chỗ còn trống của từng tủ theo ngày, kèm version phục vụ khóa lạc quan ở mục 2.4.3."
+  },
+  {
+    "i": 686,
+    "text": "Bảng orders ghi lại toàn bộ vòng đời một bưu kiện. status nhận các giá trị PENDING, DEPOSITED, COMPLETED hoặc OVERDUE, còn expiry_deadline là hạn chót nhận hàng vào 24 giờ 00 của ngày hôm sau. Khi nhân viên giao hàng chủ động đặt trước ngăn, hệ thống ghi shipper_reserved_at và reserve_expires_at (giữ chỗ 1 giờ hoặc 2 giờ). tracking_code là mã vận đơn in trên nhãn, duy nhất, mặc định lấy theo mã đơn. Bảng pickup_credentials lưu mã QR (qr_token, duy nhất) và mã OTP, kèm is_used, failed_attempts, expired_at và used_at để kiểm soát việc sử dụng. Bảng shipper_identity_tokens lưu mã QR cố định của nhân viên giao hàng và tủ đã xác thực (locker_id)."
+  },
+  {
+    "i": 687,
+    "text": "Ba bảng nhật ký tách dữ liệu vận hành khỏi dữ liệu nghiệp vụ. command_logs ghi lệnh mở khóa với trạng thái SENT, SUCCESS hoặc TIMEOUT cùng thời điểm gửi và nhận phản hồi. device_events ghi sự kiện cảm biến (cửa đóng, thay đổi trọng lượng, quét QR). locker_maintenance_logs ghi thao tác khóa hoặc mở khóa tủ, ngăn do quản trị viên thực hiện, kèm lý do và người làm. Bảng users lưu tài khoản với ba vai trò ADMIN, SHIPPER và CUSTOMER; auth_sessions lưu phiên đăng nhập bằng token ngẫu nhiên 32 byte có hạn 8 giờ và cờ thu hồi revoked. Bảng notifications lưu thông báo gửi cho khách theo số điện thoại hoặc cho một vai trò, kèm trạng thái đã đọc."
+  },
+  {
+    "i": 688,
+    "text": "2.4.3. Ràng buộc dữ liệu và quản lý trạng thái"
+  },
+  {
+    "i": 689,
+    "text": "Tính toàn vẹn được bảo đảm ngay tại cơ sở dữ liệu. Các khóa ngoại ở Bảng 2.3 buộc mỗi ngăn thuộc một tủ, mỗi đơn gắn với tủ và ngăn hợp lệ, mỗi bộ mã nhận gắn với một đơn, mỗi phiên đăng nhập gắn với một tài khoản. Các ràng buộc duy nhất gồm: cặp (locker_id, comp_index) để một tủ không có hai ngăn trùng số, cặp (locker_id, schedule_date) để mỗi tủ chỉ có một bản ghi sức chứa mỗi ngày, qr_token, tracking_code, dynamic_token, username, phone và token của phiên. Mã nhận gắn với đơn nên chỉ dùng được cho đúng giao dịch như yêu cầu ở mục 2.1.3; is_used, expired_at và failed_attempts chặn việc dùng lại, dùng quá hạn hoặc thử mã nhiều lần."
+  },
+  {
+    "i": 690,
+    "text": "Để hai yêu cầu đồng thời không cùng đặt một ngăn hay vượt quá sức chứa trong ngày, hệ thống dùng khóa lạc quan qua trường version của locker_slot_schedules: mỗi lần giảm available_slots, câu lệnh cập nhật kèm điều kiện phiên bản đã đọc, nếu phiên bản đã bị giao dịch khác thay đổi thì thao tác bị từ chối và phải thực hiện lại. Việc đặt đơn, gán ngăn và sinh mã nhận được thực hiện trong cùng một giao dịch, hoặc hoàn tất toàn bộ hoặc hoàn tác toàn bộ."
+  },
+  {
+    "i": 691,
+    "text": "Về trạng thái, dữ liệu được tách thành các nhóm độc lập để không lẫn nghĩa: trạng thái sử dụng của ngăn (status), tín hiệu cảm biến (is_door_closed, current_weight, ir_detected), trạng thái kết nối của tủ (connection_status, last_heartbeat) và trạng thái của đơn (orders.status). Việc gửi hoặc nhận chỉ được ghi nhận hoàn tất khi dữ liệu cửa và tải trọng xác nhận, không dựa vào việc lệnh mở khóa đã được gửi đi. Lệnh trong command_logs được đối chiếu với phản hồi của thiết bị để biết lệnh đã thực hiện (SUCCESS) hay quá thời gian chờ (TIMEOUT). Mọi sự kiện cảm biến và thao tác bảo trì đều có bản ghi kèm thời điểm, phục vụ truy vết và đối soát. Khi tủ quá thời gian không nhận được tín hiệu, tủ bị đánh dấu mất kết nối và dữ liệu sức chứa có thể đã cũ; sau khi kết nối lại, dữ liệu được đối chiếu với trạng thái từ thiết bị trước khi coi là đã xác minh."
+  },
+  {
+    "i": 692,
+    "text": "2.5. Xây dựng phần mềm hệ thống"
+  },
+  {
+    "i": 693,
+    "text": "2.5.1. Xây dựng chương trình điều khiển ESP32"
+  },
+  {
+    "i": 694,
+    "text": "2.5.1.1. Cấu hình thiết bị và mạng."
+  },
+  {
+    "i": 695,
+    "text": "Việc cấu hình cho màn hình hiển thị rất phức tạp nên nhóm quyết định sử dụng thư viện có sẵn của Esspressif. Đầu tiên khởi tạo bus SPI (LCD_HOST) có bật DMA (SPI_DMA_CH_AUTO), thiết lập giao tiếp SPI cho màn hình ILI9341 (spi_mode = 0, định dạng màu 16-bit RGB565, thứ tự BGR, lật ngang mirror(true, false) và bật hiển thị). Khởi tạo LVGL với hai bộ đệm vẽ (buf1, buf2) cấp phát vùng nhớ DMA theo chế độ vẽ từng phần (LV_DISPLAY_RENDER_MODE_PARTIAL), tạo esp_timer (\"lvgl_tick\") cập nhật nhịp tick định kỳ và đăng ký callback hoàn tất truyền DMA. Cảm ứng XPT2046 Dùng chung bus SPI (LCD_HOST) với CS riêng, xung nhịp 1 MHz, cấu hình chiều rộng/cao, đảo trục ngang (mirror_x = 1) và đăng ký thiết bị nhập kiểu con trỏ (LV_INDEV_TYPE_POINTER) cho LVGL."
+  },
+  {
+    "i": 696,
+    "text": ""
+  },
+  {
+    "i": 697,
+    "text": "Hình 2. 11. Khỏi tạo bus SPI"
+  },
+  {
+    "i": 698,
+    "text": ""
+  },
+  {
+    "i": 699,
+    "text": "Hình 2. 12. Các hàm tạo màn hình làm việc"
+  },
+  {
+    "i": 700,
+    "text": ""
+  },
+  {
+    "i": 701,
+    "text": "Hình 2. 13. Các hàm thao tác chính"
+  },
+  {
+    "i": 702,
+    "text": "Vì có sử dụng chân Touch_IRQ của màn hình nên mỗi thao tác chạm vào màn hình là một ngắt được sinh ra. Mỗi lần chạm vào một nút sẽ xử lí logic tương ứng trong một ngắt. Ví dụ khi nhấn nút quét mã vận đơn, hàm ngắt sẽ gọi giao diện màn hình với thông báo “Dua ma van don vao may quet” và cờ scan_enabled ở phần trên sẽ được bật lên cho phép hệ thống nhận mã và đẩy mã lên MQTT Broker."
+  },
+  {
+    "i": 703,
+    "text": ""
+  },
+  {
+    "i": 704,
+    "text": "Đối với GM65 Module chỉ cần cấu hình đường truyền UART trong Code, việc cấu hình chế độ hoạt động dựa vào tài liệu của hãng cung cấp sẵn, chỉ việc quét các mã QR có sẵn trong tài liệu là có thể cho module hoạt động theo cách mong muốn."
+  },
+  {
+    "i": 705,
+    "text": ""
+  },
+  {
+    "i": 706,
+    "text": "Hình 2. 14. Cấu hình đường truyền UART"
+  },
+  {
+    "i": 707,
+    "text": ""
+  },
+  {
+    "i": 708,
+    "text": ""
+  },
+  {
+    "i": 709,
+    "text": "Hình 2. 15. Cấu hình khóa và hàm mở khóa"
+  },
+  {
+    "i": 710,
+    "text": "Đối với HX711, cấu hình chân DT làm ngõ vào (GPIO_MODE_INPUT, tắt kéo lên/kéo xuống và ngắt) và chân SCK làm ngõ ra (GPIO_MODE_OUTPUT), đưa mức ban đầu của SCK về 0. Đọc dữ liệu thô hx711_read_raw bằng cách chờ chân DT xuống mức 0 (có kiểm tra timeout 1.000.000 µs qua esp_timer_get_time()), dịch đọc 24 bit dữ liệu theo xung SCK (trễ micro-giây bằng esp_rom_delay_us(1)), xuất xung thứ 25 để chọn kênh A với độ lợi 128 và chuyển đổi số bù hai 24-bit sang int32_t. Lấy trung bình 10 mẫu (HX711_TARE_SAMPLES) đọc từ hx711_read_raw() để xác định giá trị offset ban đầu."
+  },
+  {
+    "i": 711,
+    "text": ""
+  },
+  {
+    "i": 712,
+    "text": "Hình 2. 16. Cấu hình HX711"
+  },
+  {
+    "i": 713,
+    "text": ""
+  },
+  {
+    "i": 714,
+    "text": "Hình 2. 17. Đọc giá trị thô"
+  },
+  {
+    "i": 715,
+    "text": "Đối với cấu hình wi-fi, đầu tiên khởi tạo/xóa-khởi tạo lại phân vùng nvs_flash (phục vụ lưu thông tin Wi-Fi/cấu hình), khởi tạo tầng mạng TCP/IP (esp_netif_init) và event loop mặc định (esp_event_loop_create_default). Tạo giao diện Wi-Fi STA mặc định, gán WIFI_SSID, WIFI_PASS, yêu cầu xác thực tối thiểu WIFI_AUTH_WPA2_PSK, đặt chế độ WIFI_MODE_STA và khởi chạy (esp_wifi_start). Trong xử lý sự kiện & tự kết nối lại (wifi_event_handler): Tự gọi esp_wifi_connect() khi khởi động (WIFI_EVENT_STA_START) hoặc khi mất kết nối (WIFI_EVENT_STA_DISCONNECTED), cập nhật cờ s_wifi_connected và ghi log địa chỉ IP khi nhận được (IP_EVENT_STA_GOT_IP)."
+  },
+  {
+    "i": 716,
+    "text": ""
+  },
+  {
+    "i": 717,
+    "text": "Hình 2. 18. Cấu hình Wi-fi chế độ STA"
+  },
+  {
+    "i": 718,
+    "text": ""
+  },
+  {
+    "i": 719,
+    "text": "Hình 2. 19. Xử lí sự kiện Wi-fi"
+  },
+  {
+    "i": 720,
+    "text": "Hàm my_mqtt_init thực hiện khởi tạo và khởi chạy kết nối MQTT bảo mật qua TLS bằng cách thiết lập địa chỉ Broker (uri, ví dụ mqtts://broker.emqx.io), đính kèm tập chứng chỉ số gốc thông qua esp_crt_bundle_attach để xác thực máy chủ, gán client_id theo định danh riêng của từng tủ (LOCKER_ID) và cấu hình thông tin xác thực username/password (nếu có) từ menuconfig. Đồng thời, hàm đăng ký cơ chế Last Will and Testament (LWT) để Broker tự động công bố thông điệp \"OFFLINE\" (với qos = 1 và retain = 1) lên chủ đề trạng thái (TOPIC_PREFIX \"status\") khi thiết bị ngắt kết nối bất thường, sau đó khởi tạo client bằng esp_mqtt_client_init, đăng ký hàm xử lý sự kiện mqtt_event_handler, khởi động client (esp_mqtt_client_start) và tạo tác vụ nền heartbeat_task (\"mqtt_heartbeat\", stack 2048 bytes, độ ưu tiên 1) nhằm duy trì và giám sát trạng thái kết nối."
+  },
+  {
+    "i": 721,
+    "text": ""
+  },
+  {
+    "i": 722,
+    "text": "Hình 2. 20. Cấu hình giao thức MQTT"
+  },
+  {
+    "i": 723,
+    "text": "Hàm mqtt_event_handler xử lý các sự kiện vòng đời của kết nối MQTT: khi kết nối thành công (MQTT_EVENT_CONNECTED), hàm cập nhật cờ s_connected = true, công bố trạng thái \"ONLINE\" (với qos = 1, retain = 1) lên status_topic và đăng ký (subscribe) các chủ đề điều khiển/xác minh của riêng tủ theo TOPIC_PREFIX (ưu tiên đăng ký các chủ đề bảo trì maintenance/locker, maintenance/compartment trước rồi mới đến verified/shipper, verified/order, verified/customer, locker/open và verified/qr_otp/failed); khi ngắt kết nối (MQTT_EVENT_DISCONNECTED), hàm đặt s_connected = false; khi nhận dữ liệu (MQTT_EVENT_DATA), hàm kiểm tra bản tin không bị chia mảnh (total_data_len == data_len) và độ dài topic/payload hợp lệ, chuẩn hóa tên chủ đề từ dạng có tiền tố tủ về dạng \"ptit/...\" rồi chuyển tiếp cho user_data_callback; đồng thời ghi nhận lỗi khi phát sinh sự kiện MQTT_EVENT_ERROR."
+  },
+  {
+    "i": 724,
+    "text": ""
+  },
+  {
+    "i": 725,
+    "text": "Hình 2. 21. Xử lí sự kiện MQTT"
+  },
+  {
+    "i": 726,
+    "text": ""
+  },
+  {
+    "i": 727,
+    "text": "2.5.1.2. Phân chia tác vụ"
+  },
+  {
+    "i": 728,
+    "text": ""
+  },
+  {
+    "i": 729,
+    "text": "Hình 2. 22. Các tác vụ chính"
+  },
+  {
+    "i": 730,
+    "text": "Tác vụ hiển thị và cảm ứng (example_lvgl_port_task – tên tác vụ \"LVGL\"): Quản lý vòng lặp tick, xử lý sự kiện chạm và kết xuất giao diện đồ họa LVGL trên màn hình ILI9341 / XPT2046. Tác vụ được cấp phát kích thước ngăn xếp lớn nhất (7 * 1024 bytes) với mức ưu tiên 2 do quá trình dựng hình, quản lý đối tượng giao diện và bộ đệm đồ họa yêu cầu vùng nhớ stack lớn. Các thao tác cập nhật giao diện từ những tác vụ khác đều được đồng bộ qua cơ chế khóa (_lock_acquire / _lock_release đối với lvgl_api_lock) nhằm đảm bảo an toàn luồng. "
+  },
+  {
+    "i": 731,
+    "text": "Tác vụ đọc dữ liệu nối tiếp (uart_read_task – tên tác vụ \"uart echo task\"): Chịu trách nhiệm tiếp nhận luồng dữ liệu từ cổng UART (như chuỗi mã QR/OTP đọc được từ mô-đun quét GM65 hoặc dữ liệu phản hồi qua giao tiếp nối tiếp), đẩy dữ liệu vào Queue để business_logic_task trực tiếp xử lí và đưa ra quyết định. Tác vụ có mức ưu tiên 3 và kích thước stack 3072 bytes nhằm đảm bảo thu nhận kịp thời các khung dữ liệu đến, tránh tình trạng tràn bộ đệm hoặc mất byte trong quá trình truyền nhận."
+  },
+  {
+    "i": 732,
+    "text": "Tác vụ điều phối nghiệp vụ (business_logic_task – tên tác vụ \"State Machine\"): Nhận chuỗi Code từ uart_echo_task, cho phép người dùng quét máy hay không thông qua cờ scan_enabled. Mã Code gồm QR xác minh danh tính shipper, mã vạch vận đơn, mã QR nhận hang được gửi chính xác tới từng topic chỉ định hỗ trợ xác minh danh tính, nạp đơn, nhận đơn và thu hồi đơn quá hạn. Mỗi lần nhấn các nút quét mã trên màn hình, cờ scan_enabled sẽ được bật cho phép mã được tiếp nhận, sau khi xong nó được tát đi cho phiên quét tiếp theo. Tác vụ được cấp phát stack 4 * 1024 bytes với mức ưu tiên 2 để đảm bảo tính nhất quán giữa trạng thái logic của hệ thống và trạng thái thực tế của phần cứng."
+  },
+  {
+    "i": 733,
+    "text": ""
+  },
+  {
+    "i": 734,
+    "text": "Hình 2. 23. Quản lí trong tác vụ Business"
+  },
+  {
+    "i": 735,
+    "text": "Tác vụ thu thập dữ liệu cảm biến (sensor_task – tên tác vụ \"sensor_task\"): Chịu trách nhiệm đọc cụm dữ liệu cảm biến ở mỗi ngăn. Task chỉ gửi lên MQTT Broker khi trạng thái trong ba cảm biến (Loadcell, IR, MC-38) thay đổi, hệ thống vẫn duy trì kết nối MQTT và không có bất cứ tình trạng bảo trì nào, giúp hệ thống nhận biết ngăn tủ có hàng hay không, tủ đang đóng hay mở ngăn nào. Tác vụ được đặt ở mức ưu tiên 3 với kích thước stack 4 * 1024 bytes để cập nhật nhanh trạng thái vật lý của từng ngăn tủ, phục vụ cho việc kiểm tra điều kiện gửi/nhận hàng và giám sát an ninh."
+  },
+  {
+    "i": 736,
+    "text": ""
+  },
+  {
+    "i": 737,
+    "text": "Hình 2. 24. Logic Task thu thập dữ liệu cảm biến"
+  },
+  {
+    "i": 738,
+    "text": "Trong quá trình vận hành, tác vụ sensor_task chỉ gửi bản tin cập nhật trạng thái lên chủ đề compartment/%d/status khi phát hiện sự thay đổi của các biến trạng thái phần cứng (compartment_has_item, ir_detected, door_closed_status) nhằm tối ưu băng thông mạng và tránh phát sinh bản tin dư thừa liên tục. Tuy nhiên, khi thiết bị chuyển từ trạng thái bảo trì sang hoạt động bình thường trở lại, trạng thái vật lý của ngăn có thể không biến đổi trong chu kỳ đầu tiên nhưng hệ thống phía máy chủ (backend) vẫn cần nhận được trạng thái hiện hành để đồng bộ dữ liệu. Mảng cờ force_compartment_status_publish[2] được sử dụng để giải quyết bài toán đồng bộ này. Khi nhận lệnh hủy bảo trì toàn tủ (ptit/maintenance/locker với giá trị \"0\") hoặc hủy bảo trì cho từng ngăn cụ thể (ptit/maintenance/compartment với định dạng <idx>,0), các cờ tương ứng được đặt về true (đồng thời xóa cờ bảo trì). Ở chu kỳ quét kế tiếp của sensor_task, điều kiện gửi bản tin MQTT được thỏa mãn nhờ force_compartment_status_publish[i] == true (với điều kiện không còn trong trạng thái bảo trì và kết nối MQTT đang hoạt động). Tác vụ đóng gói đầy đủ thông tin (has_item, ir_detected, door_closed, weight) và công bố lên compartment/%d/status. Ngay sau khi hàm gửi MQTT trả về kết quả thành công (publish_result >= 0), sensor_task đặt lại force_compartment_status_publish[i] = false và cập nhật các biến trạng thái trước đó (prev_*), đảm bảo bản tin đồng bộ chỉ được gửi một lần duy nhất cho mỗi lần thoát bảo trì."
+  },
+  {
+    "i": 739,
+    "text": "Tác vụ cảnh báo (warning_task – tên tác vụ \"warning_task\"): Điều khiển còi báo hiệu và hiển thị cảnh báo trên màn hình khi phát sinh tình huống cửa ngăn tủ bị mở quá lâu. Tác vụ có kích thước stack 3072 bytes và mức ưu tiên 2."
+  },
+  {
+    "i": 740,
+    "text": ""
+  },
+  {
+    "i": 741,
+    "text": "Hình 2. 25. Logic tác vụ cảnh báo"
+  },
+  {
+    "i": 742,
+    "text": "Tác vụ warning_task vận hành theo chu kỳ 500 ms và bỏ qua các ngăn đang bật chế độ bảo trì (locker_maintenance hoặc compartment_maintenance). Khi cửa ngăn tủ chưa đóng (!door_closed_status[i]), bộ đếm door_open_counter[i] tăng dần mỗi chu kỳ cho đến khi đạt ngưỡng WARNING_OPEN_TICKS (60 chu kỳ, tương đương khoảng 30 giây). Khi đạt ngưỡng này, cờ compartment_warning_active[i] được bật để ghi nhận trạng thái cảnh báo. Ngược lại, khi cửa đóng kín (door_closed_status[i] == true), cả bộ đếm và cờ cảnh báo của ngăn đó đều được đặt lại về trạng thái bình thường. Tác vụ điều khiển còi báo tại BUZZER_PIN (GPIO_NUM_27) theo biến tổng hợp any_warning (bật còi khi có ít nhất một ngăn đang cảnh báo). Đồng thời, mỗi khi danh sách ngăn cảnh báo thay đổi (warning_state_changed), tác vụ gọi gui_show_warning_screen() với thông báo tương ứng (\"Chua dong ngan 1\", \"Chua dong ngan 2\", hoặc \"Chua dong ngan 1 va 2\"), và gọi gui_show_warning_screen(NULL) khi trạng thái cảnh báo kết thúc."
+  },
+  {
+    "i": 743,
+    "text": "Tác vụ xử lý sự kiện (event_handler_task – tên tác vụ \"event handler task\"): Tiếp nhận và điều phối các sự kiện phát sinh trong quá trình thực hiện giao dịch. Ví dụ như Shipper quên bỏ hàng vào trong trước khi đóng ngăn tủ hay khách hang quên lấy hàng ra trước khi đóng tủ, từ đó phát thông báo giao dịch đã thành công hay thất bại. Tác vụ sử dụng kích thước stack 3 * 1024 bytes với mức ưu tiên 2. Tác vụ event_handler_task chạy theo chu kỳ 100 ms và là thành phần duy nhất quyết định chuyển màn hình về giao diện chính (gui_show_home_screen()) hoặc màn hình ngoại lệ (gui_show_exception()) sau các thao tác đóng/mở ngăn."
+  },
+  {
+    "i": 744,
+    "text": "Khi phát hiện sự kiện chuyển từ mở sang đóng (!prev_door_closed_status[i] && door_closed_status[i]), hệ thống khởi tạo bộ đếm chờ ổn định cảm biến/cân close_settle_cnt[i] = CLOSE_SETTLE_TICKS (10 chu kỳ, tương đương 1 giây); nếu cửa bị mở lại trong lúc đếm lùi thì quá trình chờ được hủy (close_settle_cnt[i] = 0). Sau khi hết thời gian chờ ổn định, tác vụ đối chiếu trạng thái compartment_has_item[i] và khối lượng compartment_weight[i] theo từng loại phiên giao dịch. "
+  },
+  {
+    "i": 745,
+    "text": "Phiên gửi hàng (waiting_for_deposit[i]): Nếu ngăn không có hàng (!compartment_has_item[i]), hệ thống gửi bản tin ngoại lệ deposit_cancelled (\"reason\":\"no_item_detected\") lên chủ đề sự kiện và hiển thị màn hình \"Failed! Chua bo hang vao trong\"; nếu có hàng, hệ thống công bố deposit_success kèm giá trị khối lượng."
+  },
+  {
+    "i": 746,
+    "text": ""
+  },
+  {
+    "i": 747,
+    "text": ""
+  },
+  {
+    "i": 748,
+    "text": "Hình 2. 26. Logic xử lí giao dịch gửi phía shipper"
+  },
+  {
+    "i": 749,
+    "text": "Phiên nhận hàng (waiting_for_pickup[i]): Nếu khách đóng cửa nhưng vẫn còn hàng trong ngăn (compartment_has_item[i]), hệ thống gửi item_uncollected kèm khối lượng và hiển thị màn hình \"Failed! Chua lay hang ra\"; nếu đã lấy hết hàng (hoặc đã xác nhận lấy hàng sớm khi cửa còn mở sau EMPTY_STABLE_TICKS), hệ thống gửi pickup_success."
+  },
+  {
+    "i": 750,
+    "text": ""
+  },
+  {
+    "i": 751,
+    "text": "Hình 2. 27. Logic xử lí giao dịch nhận phía khách hàng"
+  },
+  {
+    "i": 752,
+    "text": "Phiên thu hồi hàng (waiting_for_reclaim[i]): Nếu ngăn vẫn còn hàng sau khi đóng cửa, hệ thống gửi reclaim_failed và hiển thị màn hình \"Thu hoi that bai! Chua lay hang ra\"; nếu đã lấy hàng ra, hệ thống gửi reclaim_success."
+  },
+  {
+    "i": 753,
+    "text": ""
+  },
+  {
+    "i": 754,
+    "text": "Hình 2. 28. Logic xử lí thu hồi "
+  },
+  {
+    "i": 755,
+    "text": "Khi không phát sinh ngoại lệ (!show_exception) và ngăn còn lại không ở trạng thái cảnh báo (!compartment_warning_active[other]), tác vụ tự động đưa giao diện trở về màn hình chính (gui_show_home_screen())."
+  },
+  {
+    "i": 756,
+    "text": "2.5.2. Ứng dụng Spring Boot để xây dựng máy chủ"
+  },
+  {
+    "i": 757,
+    "text": "Máy chủ được xây dựng bằng Spring Boot 4.0.8 chạy trên Java 21, quản lý Maven và đặt mã nguồn trong gói com.ptit.smartlocker. Hệ thống sử dụng Spring Web MVC cung cấp REST API, Spring Data JPA truy cập MySQL, Spring Security kiểm soát quyền truy cập, Paho MQTT nhận và gửi bản tin thiết bị. Dữ liệu được tổ chức theo bốn tầng: controller tiếp nhận yêu cầu HTTP, service thực hiện nghiệp vụ, repository truy vấn cơ sở dữ liệu và entity ánh xạ bảng. Spring DI tạo và tiêm các dependency qua constructor, giúp tách trách nhiệm, dễ thay thế và dễ kiểm thử."
+  },
+  {
+    "i": 758,
+    "text": "Các controller bọc kết quả trong ApiResponse và cung cấp API cho đăng nhập, quản lý tủ, ngăn, đơn hàng, giao hàng, nhận hàng, thông báo và MQTT. Các service xử lý đặt trước, hết hạn giữ ngăn, giao hàng, xác thực QR/OTP, thu hồi, cảnh báo quá hạn và cập nhật trạng thái theo cảm biến. Hệ thống có các tác vụ nền chạy định kỳ để nhả ngăn giữ quá hạn, xử lý đơn quá hạn và đồng bộ dữ liệu. Khi MQTT bị ngắt hoặc broker chưa sẵn sàng, backend vẫn khởi động, ghi log rõ ràng và các chức năng REST có thể tiếp tục hoạt động."
+  },
+  {
+    "i": 759,
+    "text": "Gói"
+  },
+  {
+    "i": 760,
+    "text": "Chức năng"
+  },
+  {
+    "i": 761,
+    "text": "Controller"
+  },
+  {
+    "i": 762,
+    "text": "Nhận yêu cầu HTTP, trả kết quả cho giao diện"
+  },
+  {
+    "i": 763,
+    "text": "Service"
+  },
+  {
+    "i": 764,
+    "text": "Xử lý nghiệp vụ giao nhận, xác thực, điều khiển tủ"
+  },
+  {
+    "i": 765,
+    "text": "Repository"
+  },
+  {
+    "i": 766,
+    "text": "Truy cập và truy vấn cơ sở dữ liệu MySQL"
+  },
+  {
+    "i": 767,
+    "text": "Etity"
+  },
+  {
+    "i": 768,
+    "text": "Mô tả các bảng dữ liệu dưới dạng lớp Java"
+  },
+  {
+    "i": 769,
+    "text": "dto"
+  },
+  {
+    "i": 770,
+    "text": "Định nghĩa cấu trúc dữ liệu trao đổi với giao diện"
+  },
+  {
+    "i": 771,
+    "text": "Exception"
+  },
+  {
+    "i": 772,
+    "text": "Xử lý và chuẩn hóa các lỗi phát sinh"
+  },
+  {
+    "i": 773,
+    "text": "config"
+  },
+  {
+    "i": 774,
+    "text": "Cấu hình ứng dụng"
+  },
+  {
+    "i": 775,
+    "text": "Bảng 2. 4. Bảng phân chia các nhóm mã nguồn máy chủ"
+  },
+  {
+    "i": 776,
+    "text": "2.5.2.1. Đăng nhập và xác thực"
+  },
+  {
+    "i": 777,
+    "text": "Chức năng xác thực và quản lý tài khoản do AuthController cung cấp dưới đường dẫn gốc /api/auth, gồm bốn API như tóm tắt trong Bảng 2.5. Ba vai trò là khách hàng, nhân viên giao hàng và quản trị viên dùng chung một API đăng nhập. Việc tạo tài khoản được tách theo vai trò: khách hàng tự đăng ký, còn tài khoản nhân viên giao hàng hoặc quản trị viên phụ chỉ được cấp qua API dành cho quản trị viên. Thiết kế này nhằm bảo đảm người dùng bên ngoài chỉ có thể tự tạo tài khoản ở mức quyền thấp nhất."
+  },
+  {
+    "i": 778,
+    "text": "API"
+  },
+  {
+    "i": 779,
+    "text": "Đối tượng"
+  },
+  {
+    "i": 780,
+    "text": "Chức năng"
+  },
+  {
+    "i": 781,
+    "text": "POST /api/auth/login"
+  },
+  {
+    "i": 782,
+    "text": "Cả ba vai trò"
+  },
+  {
+    "i": 783,
+    "text": "Đăng nhập, trả về thông tin người dùng"
+  },
+  {
+    "i": 784,
+    "text": "POST /api/auth/register"
+  },
+  {
+    "i": 785,
+    "text": "Khách hàng"
+  },
+  {
+    "i": 786,
+    "text": ""
+  },
+  {
+    "i": 787,
+    "text": ""
+  },
+  {
+    "i": 788,
+    "text": "Đăng ký tài khoản khách hàng"
+  },
+  {
+    "i": 789,
+    "text": "POST /api/auth/admin/create-user"
+  },
+  {
+    "i": 790,
+    "text": "Quản trị viên"
+  },
+  {
+    "i": 791,
+    "text": "Cấp tài khoản cho nhân viên giao hàng hoặc quản trị viên phụ"
+  },
+  {
+    "i": 792,
+    "text": "GET /api/auth/users"
+  },
+  {
+    "i": 793,
+    "text": "Quản trị viên"
+  },
+  {
+    "i": 794,
+    "text": "Liệt kê người dùng, có thể lọc theo vai trò bằng tham số role"
+  },
+  {
+    "i": 795,
+    "text": "Bảng 2. 5. Các API xác thực và quản lí tài khoản người dung"
+  },
+  {
+    "i": 796,
+    "text": "Logic xác thực và quản lý tài khoản nằm ở tầng service (AuthService). Controller chỉ tiếp nhận yêu cầu, gọi service và đóng gói kết quả vào cấu trúc phản hồi ApiResponse thống nhất: khi thành công trả mã 200 kèm thông báo và dữ liệu, khi service báo lỗi thì trả mã 400 kèm thông báo. Dữ liệu vào và ra được định nghĩa bằng các lớp DTO trong AuthDTO, nên controller không làm việc trực tiếp với entity, và phản hồi thông tin người dùng không chứa mật khẩu."
+  },
+  {
+    "i": 797,
+    "text": "Trước khi tạo tài khoản, service kiểm tra dữ liệu đầu vào qua ba bước: các trường bắt buộc không được để trống, số điện thoại phải đúng định dạng số di động Việt Nam, và tên đăng nhập cùng số điện thoại chưa được dùng bởi tài khoản khác. Vai trò được kiểm soát ngay trong service. API đăng ký luôn gán vai trò khách hàng, còn API cấp tài khoản của quản trị viên chỉ chấp nhận hai vai trò nhân viên giao hàng hoặc quản trị viên, các vai trò khác bị từ chối. Các thao tác ghi dữ liệu được đặt trong giao dịch (@Transactional), để mỗi thao tác hoặc hoàn tất trọn vẹn hoặc không để lại thay đổi nào khi có lỗi."
+  },
+  {
+    "i": 798,
+    "text": "Mật khẩu không được lưu ở dạng gốc mà được băm bằng thuật toán BCrypt thông qua PasswordEncoder của Spring Security. BCrypt là hàm băm một chiều có thêm giá trị ngẫu nhiên (salt) cho từng mật khẩu, nên hai tài khoản trùng mật khẩu vẫn cho hai chuỗi băm khác nhau và rất khó dò ngược nếu cơ sở dữ liệu bị lộ. Khi đăng nhập, người dùng nhập tên đăng nhập hoặc số điện thoại, service tìm tài khoản theo một trong hai rồi so khớp mật khẩu nhập vào với chuỗi băm đã lưu. Để tương thích với dữ liệu cũ, nếu mật khẩu trong cơ sở dữ liệu chưa ở dạng BCrypt mà khớp với mật khẩu nhập vào, hệ thống băm lại và ghi đè ngay trong lần đăng nhập đó, nhờ vậy tài khoản cũ được nâng cấp dần mà không phải đặt lại mật khẩu."
+  },
+  {
+    "i": 799,
+    "text": "Sau khi mật khẩu hợp lệ, service cấp một phiên đăng nhập. Mã phiên (token) gồm 32 byte ngẫu nhiên sinh bằng SecureRandom rồi mã hóa Base64 an toàn cho đường dẫn, cho chuỗi 43 ký tự tương đương 256 bit ngẫu nhiên. Token không được suy ra từ tên đăng nhập hay bất kỳ dữ liệu nào của người dùng nên không thể đoán trước. Phiên được lưu trong bảng auth_sessions cùng người dùng, vai trò, thời điểm hết hạn sau 8 giờ và cờ thu hồi, để máy chủ kiểm tra được phiên còn hiệu lực hay không và có thể vô hiệu hóa phiên trước hạn. Token được trả về cùng thông tin người dùng, và giao diện gửi kèm token trong các yêu cầu tiếp theo để máy chủ xác định yêu cầu thuộc người dùng nào, vai trò gì. Ngoài ra, khi khởi động máy chủ tự tạo ba tài khoản mặc định cho ba vai trò nếu chưa tồn tại, phục vụ giai đoạn thử nghiệm."
+  },
+  {
+    "i": 800,
+    "text": "2.5.2.2. Vai trò các người dung"
+  },
+  {
+    "i": 801,
+    "text": "*Admin"
+  },
+  {
+    "i": 802,
+    "text": "Nhóm API quản trị viên chỉ phục vụ giám sát và vận hành. API /api/admin/orders trả danh sách đơn, lọc theo trạng thái (chờ gửi, đã gửi, hoàn tất, quá hạn, hủy hoặc tất cả) và theo tủ, làm nguồn cho các chỉ số trên trang tổng quan như số đơn đã giao, số đơn quá hạn và doanh thu; các chỉ số này được tính từ cơ sở dữ liệu thay vì dữ liệu lưu cục bộ ở trình duyệt, nên phản ánh đúng thực tế. API /api/admin/maintenance-logs trả nhật ký bảo trì, cho biết ai đã khóa tủ nào, vì lý do gì và vào lúc nào; nhật ký này bổ sung cho bảng lệnh vốn chỉ ghi lệnh kỹ thuật chứ không ghi ý định của người vận hành. "
+  },
+  {
+    "i": 803,
+    "text": ""
+  },
+  {
+    "i": 804,
+    "text": "Hình 2. 29. Logic API admin/orders và /maintance-logs"
+  },
+  {
+    "i": 805,
+    "text": "*Shipper"
+  },
+  {
+    "i": 806,
+    "text": "Quy trình thứ nhất là gửi hàng vào tủ. Trước hết nhân viên tạo mã QR định danh của mình qua /token/generate; mã này gắn cố định với từng nhân viên và được lấy từ phiên đăng nhập chứ không nhận từ yêu cầu, nên không thể xin mã của người khác. Tại tủ, đầu đọc GM65 quét mã và tủ gọi /token/verify để xác nhận nhân viên hợp lệ. Sau đó nhân viên quét mã vận đơn và gọi /deposit để hoàn tất việc gửi, trong đó máy chủ đối chiếu đồng thời tín hiệu cảm biến cửa MC-38 và cảm biến tải trọng HX711 trước khi ghi nhận đơn đã được gửi."
+  },
+  {
+    "i": 807,
+    "text": ""
+  },
+  {
+    "i": 808,
+    "text": "Hình 2. 30. Logic API tạo mã định danh QR và xác minh danh tính hợp lệ"
+  },
+  {
+    "i": 809,
+    "text": "Để gửi hàng thuận lợi, nhân viên có thể đặt trước ngăn cho các đơn đang chờ. API /orders/pending liệt kê đơn chờ gửi, /suggest-lockers gợi ý các tủ còn ngăn trống đúng cỡ, không đang bảo trì, còn gửi tín hiệu nhịp tim và chưa đầy, và nhân viên vẫn có quyền chọn tủ khác. Việc chốt tủ được thực hiện qua /orders/{orderId}/assign-locker, còn giữ một ngăn cụ thể qua /orders/{orderId}/reserve. Thời gian giữ chỗ là 1 hoặc 2 giờ, mặc định 2 giờ, và hạn này được lưu riêng trên từng đơn nên thay đổi cấu hình không làm lệch hạn của những đơn đã đặt trước. Nếu tủ mới hết ngăn, đơn giữ nguyên ngăn cũ thay vì bị mất chỗ. Khi hủy đặt trước, ngăn được trả về trạng thái trống."
+  },
+  {
+    "i": 810,
+    "text": "Quy trình thứ hai là thu hồi bưu kiện quá hạn. Nhân viên xem danh sách đơn quá hạn qua /overdue-orders, rồi dùng /recall-overdue/open để mở cửa ngăn lấy hàng và /recall-overdue để xác nhận đã thu hồi và giải phóng ngăn. Cả hai thao tác đều yêu cầu mã QR định danh thật của nhân viên, và danh tính được lấy từ phiên đăng nhập, không nhận từ yêu cầu. Tài khoản quản trị viên không có quyền thu hồi, vì đây là nghiệp vụ của nhân viên giao hàng. Lệnh mở cửa được gửi xuống tủ qua MQTT và ghi nhật ký; nếu chưa kết nối được broker, API trả lỗi và ghi rõ cửa vẫn đang đóng, để giao diện không hiển thị sai rằng cửa đã mở."
+  },
+  {
+    "i": 811,
+    "text": "*Nhận hàng"
+  },
+  {
+    "i": 812,
+    "text": "Tại tủ, khách xác thực bằng mã OTP 6 số hoặc quét mã QR qua GM65, và API /api/pickup/verify kiểm tra thông tin rồi xử lý việc lấy hàng. Khi cần mã mới, khách gọi /api/pickup/request-otp để tạo mã OTP có hiệu lực 5 phút; API yêu cầu kèm số điện thoại của khách và đối chiếu với chủ đơn, nhằm ngăn người khác lấy mã của đơn không thuộc về mình."
+  },
+  {
+    "i": 813,
+    "text": "Để giảm thao tác cho khách, hệ thống có API /api/pickup/kiosk-events: khi khách chọn nhận hàng bằng QR hoặc OTP trên màn hình tủ, tủ phát sự kiện, máy chủ ghi lại, và giao diện web của khách truy vấn định kỳ để tự mở đúng cửa sổ nhập mã mà không phải bấm lại trên điện thoại. Mỗi sự kiện có số thứ tự tăng dần; giao diện gửi kèm số thứ tự đã nhận lần trước để chỉ lấy sự kiện mới, và lần truy vấn đầu tiên chỉ trả số thứ tự hiện tại mà không phát lại sự kiện cũ. Vì bộ đệm sự kiện gắn theo tủ chứ không theo người dùng, nội dung sự kiện chỉ gồm mã đơn, mã vận đơn, số ngăn và thông báo, tuyệt đối không chứa mã QR hay mã OTP, nên người đứng cùng tủ không thể xem được mã mở tủ của người khác."
+  },
+  {
+    "i": 814,
+    "text": "2.5.2.3. Đơn hàng và tủ"
+  },
+  {
+    "i": 815,
+    "text": "Nhóm API tủ chia thành hai loại. Loại tra cứu gồm GET /api/lockers trả danh sách toàn bộ tủ kèm tọa độ và trạng thái để bản đồ số hiển thị, GET /api/lockers/{lockerId} trả chi tiết một tủ và GET /api/lockers/{lockerId}/compartments trả các ngăn của tủ. API /{lockerId}/capacity kiểm tra sức chứa theo ngày; khi ngày được chọn đã hết chỗ, hệ thống không chỉ báo lỗi mà gợi ý ngày khác còn chỗ hoặc phương án giao tận nhà, tức hạ cấp dịch vụ một cách có kiểm soát thay vì từ chối thẳng."
+  },
+  {
+    "i": 816,
+    "text": "Loại thao tác dành cho quản trị viên gồm mở khóa khẩn cấp và bảo trì. Mở khóa khẩn cấp (/compartments/{compIndex}/unlock) gửi lệnh mở cửa một ngăn từ xa. Cần phân biệt mở cửa với giải phóng ngăn: nếu ngăn còn đơn đang giữ, cửa được mở nhưng ngăn vẫn giữ trạng thái cũ cho đơn đó và phản hồi nêu rõ mã đơn, nhằm tránh việc quản trị viên tưởng ngăn đã trống rồi cấp cho đơn khác, dẫn đến hai đơn cùng một ngăn. Chỉ khi ngăn không còn đơn nào, trạng thái mới được đặt về trống."
+  },
+  {
+    "i": 817,
+    "text": "Bảo trì có hai mức: Khóa hoặc mở khóa một ngăn  và khóa hoặc mở khóa toàn tủ. êu cầu có thể kèm mã lý do và ghi chú, mặc định là khóa nếu không nêu rõ. Khi khóa toàn tủ mà còn đơn đang chờ gửi, hệ thống từ chối với mã 409 kèm danh sách mã đơn, để không làm hỏng các đơn đã đặt. Tên người thực hiện được lấy từ phiên đăng nhập chứ không nhận từ nội dung yêu cầu, vì nếu client tự khai thì nhật ký bảo trì mất giá trị truy vết. Mỗi thao tác được ghi vào nhật ký bảo trì mà API /api/admin/maintenance-logs trả về."
+  },
+  {
+    "i": 818,
+    "text": ""
+  },
+  {
+    "i": 819,
+    "text": "Hình 2. 31. Logic API bảo trì"
+  },
+  {
+    "i": 820,
+    "text": "  Nhóm đơn hàng (Bảng 2.8) gồm ba API. API /checkout tạo đơn khi khách đặt hàng. Vì nhiều khách có thể cùng chọn một ngăn hoặc một ngày còn ít chỗ, việc tạo đơn dùng khóa bi quan (pessimistic locking) ở mức cơ sở dữ liệu: bản ghi sức chứa bị khóa trong lúc kiểm tra và trừ chỗ, nên hai yêu cầu đồng thời không thể cùng giành một chỗ cuối cùng. Các lỗi nghiệp vụ, chẳng hạn tủ đang bảo trì, được chuyển cho bộ xử lý lỗi tập trung và trả mã 409. API /{orderId} trả chi tiết một đơn, còn /by-phone trả danh sách đơn theo số điện thoại của khách.  "
+  },
+  {
+    "i": 821,
+    "text": "API"
+  },
+  {
+    "i": 822,
+    "text": "Chức năng"
+  },
+  {
+    "i": 823,
+    "text": "POST /api/orders/checkout"
+  },
+  {
+    "i": 824,
+    "text": "Tạo đơn hàng, khóa bi quan để tránh tranh chấp chỗ"
+  },
+  {
+    "i": 825,
+    "text": "GET /api/orders/{orderId}"
+  },
+  {
+    "i": 826,
+    "text": "Chi tiết một đơn, kiểm tra chủ sở hữu theo số điện thoại"
+  },
+  {
+    "i": 827,
+    "text": "GET /api/orders/by-phone"
+  },
+  {
+    "i": 828,
+    "text": "Danh sách đơn theo số điện thoại, không chứa mã mở tủ"
+  },
+  {
+    "i": 829,
+    "text": "Hình 2. 32. Các API cho nhóm đơn hàng"
+  },
+  {
+    "i": 830,
+    "text": "                                                        "
+  },
+  {
+    "i": 831,
+    "text": "Hai API tra cứu đơn có cơ chế chống truy cập trái phép dữ liệu của người khác. Số điện thoại của người đang đăng nhập được lấy từ cơ sở dữ liệu theo phiên, không tin vào tham số do client gửi. Khách hàng và nhân viên chỉ tra cứu được số điện thoại của chính mình, nếu khác sẽ bị từ chối với mã 403; chỉ quản trị viên được xem theo số điện thoại bất kỳ. Lý do cần chặt như vậy là chi tiết đơn đã gửi vào tủ chứa mã QR và mã OTP dùng để mở ngăn, nên nếu cho phép đọc theo số điện thoại của người khác thì có thể lấy mã và mở được tủ. Vì vậy danh sách đơn không bao giờ chứa mã mở tủ, và mã chỉ xuất hiện trong chi tiết đơn của chính chủ."
+  },
+  {
+    "i": 832,
+    "text": "Vòng đời của một đơn gồm các trạng thái chờ gửi (PENDING), đã gửi vào tủ (DEPOSITED), hoàn tất (COMPLETED), quá hạn (OVERDUE) và hủy (CANCELLED). Khách đặt đơn qua /checkout, nhân viên gửi hàng qua API gửi hàng của nhóm shipper, khách lấy hàng qua API xác thực nhận hàng, còn đơn quá hạn do tác vụ quét hoặc quản trị viên chuyển sang OVERDUE và do nhân viên thu hồi. Mỗi bước chuyển trạng thái đều đi qua máy chủ và được kiểm tra trạng thái hiện tại, nên một thao tác không hợp lệ ở trạng thái hiện tại sẽ bị từ chối với mã 409."
+  },
+  {
+    "i": 833,
+    "text": "2.5.3. Ứng dụng MQTT/TLS để trao đổi dữ liệu"
+  },
+  {
+    "i": 834,
+    "text": "Luồng MQTT được xây dựng theo mô hình publish/subscribe với gốc topic cấu hình là ptit. Thiết bị có thể publish dữ liệu cảm biến, sự kiện giao dịch và trạng thái kết nối; backend subscribe toàn bộ ptit/# để nhận uplink, đối chiếu locker_id và chuyển dữ liệu vào cơ sở dữ liệu. Ngược lại, backend publish lệnh mở cửa, tác vụ bảo trì, trạng thái xác thực và trạng thái tủ xuống topic theo định danh thiết bị. Hệ thống hỗ trợ cả topic mới có mã thiết bị và topic phẳng cũ phục vụ firmware đang triển khai."
+  },
+  {
+    "i": 835,
+    "text": "Bản tin sử dụng QoS 1 để giảm rủi ro mất dữ liệu, đồng thời có cơ chế retain cho trạng thái tủ và bảo trì. Cổng 8883 với TLS bảo vệ kênh truyền, ACL giới hạn quyền publish/subscribe, tài khoản MQTT phân biệt vai trò thiết bị và backend. Last Will and Testament cho phép phát sự kiện offline khi thiết bị mất kết nối. Backend cũng có cơ chế phát lại trạng thái, giảm tải publish bất đồng bộ, mapping cứng cấu hình thay vì sửa schema và ghi nhật ký lịch sử lệnh để truy vết."
+  },
+  {
+    "i": 836,
+    "text": "2.5.4. Xây dựng giao diện quản lý web"
+  },
+  {
+    "i": 837,
+    "text": "Giao diện web được triển khai bằng React 19 và Vite, kết hợp Axios gọi REST API, Tailwind CSS và các thành phần Lucide cho bố cục. Người dùng được phân vai trò shipper, customer và admin. Giao diện có đăng nhập, theo dõi tủ và ngăn, đặt trước hoặc giao hàng, nhận hàng bằng QR/OTP, thu hồi đơn quá hạn, bản đồ tủ và trang quản trị."
+  },
+  {
+    "i": 838,
+    "text": "Trang quản trị cho phép xem danh sách tủ, trạng thái kết nối, sức chứa, lịch sử bảo trì, mở hoặc khoá ngăn, chuyển tủ sang trạng thái bảo trì và xem nhật ký MQTT. Giao diện shipper hiển thị đơn chờ, gợi ý tủ phù hợp, giao trình gợi ý và tác vụ thu hồi. Khách hàng có thể xác thực phiếu nhận, theo dõi ngăn được cấp và thực hiện nhận hàng. Dữ liệu được kiểm tra ở backend và giao diện chỉ hiển thị thao tác phù hợp với quyền đăng nhập."
+  },
+  {
+    "i": 839,
+    "text": ""
+  },
+  {
+    "i": 840,
+    "text": "Hình 2. 33. Giao diện quản trị viên"
+  },
+  {
+    "i": 841,
+    "text": ""
+  },
+  {
+    "i": 842,
+    "text": ""
+  },
+  {
+    "i": 843,
+    "text": "Hình 2. 34. Giao diện của Shipper"
+  },
+  {
+    "i": 844,
+    "text": "2.6. Xây dựng các quy trình giao nhận và quản lý tủ"
+  },
+  {
+    "i": 845,
+    "text": "2.6.1. Quy trình lựa chọn tủ và đặt ngăn"
+  },
+  {
+    "i": 846,
+    "text": "Khi shipper chọn đơn gửi, hệ thống truy vấn tủ đang kết nối và ngăn có trạng thái trống. Kết quả được lọc theo sức chứa, loại ngăn, vị trí và điều kiện bảo trì. Backend tính toán các ngăn khả dụng, tạo lịch đặt trong LockerSlotSchedule và chuyển ngăn sang RESERVED trong một giao dịch nghiệp vụ. Thời điểm hết hạn được ghi nhận để tác vụ ReservationTimeoutService quét và nhả ngăn sau khoảng thời gian cấu hình."
+  },
+  {
+    "i": 847,
+    "text": "Hệ thống không cho đặt hai lượt cho cùng một ngăn hoặc giữ nhiều lần trong trạng thái cạnh tranh. Mã đơn được liên kết với ngăn đã đặt để phiên giao hàng chỉ mở đúng ngăn. Khi thời hạn hết hoặc shipper huỷ đặt, trạng thái ngăn được trả về EMPTY khi điều kiện vật lý cho phép; lịch sử thao tác vẫn được giữ để truy vết."
+  },
+  {
+    "i": 848,
+    "text": "2.6.2. Quy trình gửi hàng"
+  },
+  {
+    "i": 849,
+    "text": "Shipper bắt đầu phiên gửi sau khi xác thực định danh và chọn đơn hợp lệ. Backend kiểm tra đơn, shipper và ngăn đã đặt trước; sau đó phát lệnh OPEN_DOOR kèm mã đơn đến đúng locker và compartment. Thiết bị điều khiển mô tơ cửa, đọc trạng thái cửa và tải trọng, sau đó gửi sự kiện xác nhận."
+  },
+  {
+    "i": 850,
+    "text": "Phiên gửi chỉ hoàn tất khi cửa đã đóng, giá trị tải trọng ổn định xác nhận có hàng, và dữ kiện giữ trong đúng phiên gửi. Backend cập nhật trạng thái đơn thành đã gửi, trạng thái ngăn thành OCCUPIED và ghi lịch sử giao dịch cùng nhật ký lệnh. Nếu cửa chưa đóng, mất hàng, tải trọng không đạt ngưỡng hoặc đóng cửa muộn mà không có hàng, hệ thống giữ giao dịch ở trạng thái chờ hoặc thất bại thay vì ghi hoàn tất sai."
+  },
+  {
+    "i": 851,
+    "text": ""
+  },
+  {
+    "i": 852,
+    "text": "Hình 2. 35. Quy trình gửi hàng"
+  },
+  {
+    "i": 853,
+    "text": "2.6.3. Quy trình xác thực và nhận hàng"
+  },
+  {
+    "i": 854,
+    "text": "Người nhận nhập QR hoặc OTP cùng thông tin cần thiết. PickupService kiểm tra mã thuộc đúng đơn, đúng tủ, chưa hết hạn, chưa được sử dụng và người nhận có quyền nhận. Sau khi xác thực, backend phát lệnh mở đúng ngăn và ghi phiên nhận để đối chiếu phản hồi phần cứng."
+  },
+  {
+    "i": 855,
+    "text": "Phiên nhận không kết thúc ngay khi đóng cửa hoặc mất QR. Hệ thống cần sự kiện cửa ổn định và tải trọng xác nhận ngăn đã hết hàng. Khi hai điều kiện thoả mãn, mã OTP/QR được đánh dấu đã dùng, ngăn chuyển về EMPTY và đơn chuyển sang trạng thái đã nhận. Nếu người nhận đóng cửa nhưng vẫn còn hàng, hệ thống báo chuỗi thao tác chưa hoàn tất để tránh coi hàng đã lấy."
+  },
+  {
+    "i": 856,
+    "text": ""
+  },
+  {
+    "i": 857,
+    "text": "Hình 2. 36. Quy trình nhận hàng"
+  },
+  {
+    "i": 858,
+    "text": ""
+  },
+  {
+    "i": 859,
+    "text": "2.6.4. Quy trình quản lý nhiều tủ và bưu kiện"
+  },
+  {
+    "i": 860,
+    "text": "Quản trị viên có thể xem danh sách tủ, đăng ký thiết bị, ngăn, vị trí và loại tủ. LockerService tổng hợp trạng thái kết nối, số ngăn trống, ngăn đang bảo trì và số đơn liên quan. Mỗi tủ được quản lý độc lập bằng lockerId; mỗi ngăn được phân biệt bằng compIndex và liên kết sang đơn theo lượt."
+  },
+  {
+    "i": 861,
+    "text": "Khi thiết bị mới được bổ sung, hệ thống cấu hình ánh xạ deviceId sang lockerId trong mqtt.locker.id.map để uplink của thiết bị được đối chiếu đúng tủ. Quản trị viên có thể khoá tủ hoặc ngăn, ghi lịch sử bảo trì, xem ngăn quá hạn và lệnh MQTT gần nhất. Dữ liệu mô phỏng được hiển thị rõ trên giao diện để không nhầm với thông tin của tủ vật lý."
+  },
+  {
+    "i": 862,
+    "text": "2.6.5. Xử lý tình huống bất thường"
+  },
+  {
+    "i": 863,
+    "text": "Hệ thống phân biệt mã sai, hết hạn, cửa chưa đóng, tải trọng không phù hợp, mất kết nối và lỗi broker. Các giao dịch chưa đạt điều kiện cần thiết không được cập nhật thành hoàn tất. Khi giao dịch không thành công, backend giữ trạng thái rõ ràng, tạo thông báo và ghi DeviceEvent hoặc lịch sử để quản trị viên tra cứu."
+  },
+  {
+    "i": 864,
+    "text": "Khi tủ mất kết nối, dữ liệu heartbeat quá hạn được đánh dấu offline thay vì giả định hoạt động bình thường. Khi kết nối trở lại, retained state và trạng thái bảo trì được phát lại; backend đối chiếu trạng thái cũ, phiên đang mở và lịch sử gần nhất trước khi cập nhật. Cơ chế này giảm trạng thái không nhất quán khi mạng chập chờn hoặc khởi động lại thiết bị."
+  },
+  {
+    "i": 865,
+    "text": "2.7. Thiết kế mẫu tủ và tích hợp hệ thống"
+  },
+  {
+    "i": 866,
+    "text": "2.7.1. Thiết kế kết cấu mẫu tủ"
+  },
+  {
+    "i": 867,
+    "text": "Mẫu tủ vật lý được chia thành hai ngăn độc lập. Mỗi ngăn có cửa gắn bản lề, khóa điện từ, cảm biến cửa MC-38, cảm biến hồng ngoại để phát hiện vật cản và cảm biến tải trọng kèm HX711. Kết cấu ưu tiên dạng lắp ráp, nên có thể thay riêng một ngăn hoặc thay riêng khối điều khiển mà không phải làm lại toàn bộ tủ. Cách tổ chức này cũng giúp khi mở rộng, chẳng hạn thêm ngăn chỉ cần nhân bản bộ thiết bị của một ngăn."
+  },
+  {
+    "i": 868,
+    "text": "Về phân chia trách nhiệm, ESP32 nhận lệnh từ MQTT, điều khiển khóa và đọc dữ liệu từ các chân cảm biến, nhưng không tự quyết định giao dịch. Việc xác thực và kết luận một lần gửi hoặc nhận có hoàn tất hay không do backend thực hiện, nên phần cứng không thể tự bỏ qua bước xác thực để mở ngăn."
+  },
+  {
+    "i": 869,
+    "text": "Về bố trí, tấm vỏ, vị trí màn hình, đầu đọc QR, khối nguồn và dây tín hiệu được sắp xếp để tránh các điểm chuyển động của cửa, tránh dây bị kẹt hoặc đứt khi đóng mở, và che chắn các điểm nối điện nhằm bảo đảm an toàn cho người dùng. Sơ đồ bố trí ghi rõ cầu nối nguồn của ESP32, các mức 5 V và 3,3 V, GND, mạch đệm điều khiển khóa, cảm biến và các ngõ ra, để thuận tiện kiểm tra bằng thiết bị đo khi lắp ráp và khi xử lý sự cố. Mẫu tủ hoàn chỉnh được thể hiện trong Hình 2.x."
+  },
+  {
+    "i": 870,
+    "text": "(Chèn ảnh mô hình vào đây)"
+  },
+  {
+    "i": 871,
+    "text": "2.7.2. Lắp ráp mẫu tủ và tích hợp phần cứng, phần mềm"
+  },
+  {
+    "i": 872,
+    "text": "Các khối phần cứng được lắp vào mẫu tủ và nối với ESP32 theo sơ đồ chân đã trình bày ở mục 2.3. Firmware thu thập trạng thái cửa, trạng thái tải trọng, trạng thái vật cản và sự kiện khởi động của thiết bị, gửi các dữ liệu này lên backend qua MQTT, đồng thời nhận lệnh mở cửa hoặc lệnh bảo trì từ backend. Để tránh kết luận dựa trên một giá trị cảm biến nhiễu, trạng thái cửa và tải trọng chỉ được xác nhận khi giữ ổn định trong một khoảng thời gian xác định, và việc kiểm tra này được thực hiện ở firmware hoặc ở backend."
+  },
+  {
+    "i": 873,
+    "text": "Luồng tích hợp toàn hệ thống đi qua các thành phần: thiết bị, MQTT broker, máy chủ Spring Boot, cơ sở dữ liệu MySQL, REST API và giao diện React, và theo chiều ngược lại cho các lệnh điều khiển. Mã tủ, mã ngăn, mã đơn và mã phiên giao hoặc nhận được truyền xuyên suốt trong mọi bản tin, nhờ đó mỗi sự kiện và mỗi lệnh gắn đúng ngăn, đúng giao dịch và không bị nhầm giữa các ngăn."
+  },
+  {
+    "i": 874,
+    "text": "Kết quả tích hợp được kiểm chứng qua nhật ký ở backend, gồm bảng sự kiện thiết bị và bảng nhật ký lệnh, đồng thời có thể theo dõi trực tiếp qua trang MQTT trên giao diện web. Nhờ đó khi một bước giao nhận không hoàn tất, có thể xác định lỗi nằm ở thiết bị, đường truyền hay xử lý ở máy chủ."
+  },
+  {
+    "i": 875,
+    "text": "2.8. Kết luận chương"
+  },
+  {
+    "i": 876,
+    "text": "Chương 2 đã trình bày đầy đủ từ phân tích yêu cầu đến giải pháp triển khai hệ thống. Kiến trúc gồm ba tầng là giao diện web, backend và phần cứng điện tử, kết nối với nhau bằng REST và MQTT; dữ liệu giao dịch được lưu tập trung trong cơ sở dữ liệu MySQL. Các quy trình gửi hàng, nhận hàng, thu hồi và quản lý tủ đều có xác thực, trạng thái trung gian để không ghi nhận hoàn tất khi chưa đủ điều kiện, và ghi nhật ký để truy vết."
+  },
+  {
+    "i": 877,
+    "text": "Giải pháp cũng chuẩn bị nền tảng cho bản đồ số ở Chương 3. Dữ liệu về tủ, ngăn và tình trạng kết nối được quản lý thống nhất trong backend, thay vì duy trì một nguồn dữ liệu bản đồ riêng. Nhờ vậy giao diện Leaflet phản ánh đúng tình trạng thực tế của hệ thống, đồng thời dễ mở rộng sang nhiều tủ, kể cả các tủ ảo bên cạnh tủ vật lý."
+  },
+  {
+    "i": 878,
+    "text": "CHƯƠNG 3. BẢN ĐỒ SỐ HỆ THỐNG TỦ GIAO NHẬN"
+  },
+  {
+    "i": 879,
+    "text": "3.1. Yêu cầu và mô hình chức năng bản đồ số"
+  },
+  {
+    "i": 880,
+    "text": "3.1.1. Yêu cầu hiển thị và tương tác"
+  },
+  {
+    "i": 881,
+    "text": "Bản đồ số phải hiển thị đồng thời nhiều điểm tủ trên cùng một nền bản đồ, cho phép tìm tủ theo tên, địa chỉ hoặc mã tủ, lọc theo tình trạng và xem chi tiết từng tủ. Giao diện phải dùng được trên cả máy tính và điện thoại; cửa sổ thông tin không che toàn bộ khu vực bản đồ và các nút thao tác giữ kích thước vừa phải."
+  },
+  {
+    "i": 882,
+    "text": "Nội dung và thao tác được phân theo vai trò. Khách hàng chọn tủ để xem bưu kiện của mình, tìm tủ gần vị trí hiện tại và xem đường đi. Nhân viên giao hàng chọn tủ để đến nạp hàng và có màn hình lộ trình riêng cho các tủ cần nạp trong ngày. Quản trị viên xem thêm tình trạng kết nối, số đơn quá hạn tại từng tủ, chi tiết ngăn, lịch sử mở tủ và các thao tác bảo trì. Việc không cho đặt ngăn tại tủ đang bảo trì hoặc hết chỗ do máy chủ thực hiện, không chỉ dựa vào giao diện."
+  },
+  {
+    "i": 883,
+    "text": "3.1.2. Yêu cầu về dữ liệu và tính nhất quán"
+  },
+  {
+    "i": 884,
+    "text": "Mỗi điểm tủ cần có mã tủ, vĩ độ và kinh độ theo hệ WGS84, tên, địa chỉ, tổng số ngăn, số ngăn trống, trạng thái kết nối hoặc bảo trì, thời điểm nhận tín hiệu gần nhất và cờ phân biệt tủ ảo với tủ vật lý. Khách hàng không cần dữ liệu nội bộ như nhật ký bảo trì hay nhật ký lệnh MQTT; các dữ liệu này chỉ dành cho quản trị viên."
+  },
+  {
+    "i": 885,
+    "text": "Bản đồ không giữ một bản dữ liệu riêng mà lấy từ các thực thể Locker và Compartment của máy chủ, cũng là nguồn dùng cho đặt ngăn, gửi hàng và nhận hàng. Tủ vật lý và tủ ảo dùng chung cấu trúc này; khác nhau ở chỗ tủ vật lý có tín hiệu từ thiết bị, còn tủ ảo chỉ là bản ghi khai báo. Khi dữ liệu có thể đã cũ, giao diện phải nói rõ thay vì hiển thị như dữ liệu mới."
+  },
+  {
+    "i": 886,
+    "text": "3.2. Xây dựng dữ liệu vị trí và tình trạng tủ"
+  },
+  {
+    "i": 887,
+    "text": "3.2.1. Dữ liệu vị trí và thông tin nhận diện tủ"
+  },
+  {
+    "i": 888,
+    "text": "Danh sách tủ và chi tiết từng tủ, kèm tên, địa chỉ và tọa độ, do LockerController cung cấp. Tủ không có tọa độ hợp lệ sẽ không được vẽ lên bản đồ, để không đặt điểm sai vị trí. Mỗi tủ có mã tủ duy nhất, dùng làm khóa liên kết giữa marker, danh sách tủ và các API đặt ngăn, nhận hàng."
+  },
+  {
+    "i": 889,
+    "text": "Tủ ảo được gán cờ riêng và hiển thị nhãn rõ ràng để không bị hiểu nhầm là thiết bị đang chạy: nhãn \"(tủ ảo)\" trên marker và nhãn \"tủ demo, chưa có thiết bị\" trên thẻ tủ của khách hàng. Popup của mỗi tủ hiển thị tên, trạng thái, địa chỉ, sức chứa, tọa độ và mã tủ, thay vì chỉ một điểm đánh dấu."
+  },
+  {
+    "i": 890,
+    "text": "3.2.2. Quy tắc xác định tình trạng tủ"
+  },
+  {
+    "i": 891,
+    "text": "Tình trạng hiển thị trên marker được xác định theo thứ tự ưu tiên ở Bảng 3.1. Bảo trì được xét trước hết vì đây là việc quản trị viên cố ý ngừng phục vụ, khác bản chất với tủ bị hỏng, nên dùng màu trung tính khác với màu cảnh báo. Số ngăn trống là số ngăn ở trạng thái EMPTY; ngăn đã đặt trước, đang có hàng hoặc đang bảo trì không được tính. Tủ ảo vẫn theo quy tắc sức chứa này và không rơi vào trạng thái mất kết nối vì không có thiết bị gửi tín hiệu"
+  },
+  {
+    "i": 892,
+    "text": "3.3. Xây dựng chức năng cung cấp dữ liệu cho bản đồ"
+  },
+  {
+    "i": 893,
+    "text": "3.3.1. Dữ liệu danh sách và chi tiết tủ"
+  },
+  {
+    "i": 894,
+    "text": "API của hệ thống cung cấp endpoint danh sách tủ, danh sách ngăn, sức chứa và chi tiết tủ. Frontend gọi qua services/api.js để đồng nhất header xác thực, timeout và cách xử lý lỗi. Mỗi bản ghi có mã tủ, tọa độ, tên, địa chỉ, tình trạng, số ngăn trống và thời gian cập nhật."
+  },
+  {
+    "i": 895,
+    "text": ""
+  },
+  {
+    "i": 896,
+    "text": "Hình 3. 1. API lấy danh sách tủ để hiển thị trạng thái lên bản đồ"
+  },
+  {
+    "i": 897,
+    "text": ""
+  },
+  {
+    "i": 898,
+    "text": "Chi tiết tủ có thể lấy nhiều thông tin nhưng giao diện chỉ hiển thị trường phù hợp vai trò. Khi người dùng chọn marker, component LockerMap hoặc LockerNetworkMapTab cập nhật cửa sổ popup và nút thao tác; thay đổi lọc không làm rời dữ liệu đơn hoặc phiêngiao hiện tại."
+  },
+  {
+    "i": 899,
+    "text": ""
+  },
+  {
+    "i": 900,
+    "text": "Thứ tự"
+  },
+  {
+    "i": 901,
+    "text": ""
+  },
+  {
+    "i": 902,
+    "text": ""
+  },
+  {
+    "i": 903,
+    "text": "Trạng thái"
+  },
+  {
+    "i": 904,
+    "text": "Điều kiện"
+  },
+  {
+    "i": 905,
+    "text": "Màu"
+  },
+  {
+    "i": 906,
+    "text": "1"
+  },
+  {
+    "i": 907,
+    "text": "Bảo trì"
+  },
+  {
+    "i": 908,
+    "text": "Quản trị viên đã khóa tủ"
+  },
+  {
+    "i": 909,
+    "text": "Xám xanh, kèm biểu tượng cờ-lê"
+  },
+  {
+    "i": 910,
+    "text": "2"
+  },
+  {
+    "i": 911,
+    "text": "Mất kết nối"
+  },
+  {
+    "i": 912,
+    "text": "Tủ ở trạng thái OFFLINE"
+  },
+  {
+    "i": 913,
+    "text": "Xám"
+  },
+  {
+    "i": 914,
+    "text": "3"
+  },
+  {
+    "i": 915,
+    "text": "Bận (Hết chỗ)"
+  },
+  {
+    "i": 916,
+    "text": "Không còn ngăn trống"
+  },
+  {
+    "i": 917,
+    "text": "Đỏ"
+  },
+  {
+    "i": 918,
+    "text": "4"
+  },
+  {
+    "i": 919,
+    "text": "Rỗi (còn chỗ)"
+  },
+  {
+    "i": 920,
+    "text": "Còn ít nhất 1 ngăn"
+  },
+  {
+    "i": 921,
+    "text": "Xanh lá"
+  },
+  {
+    "i": 922,
+    "text": "Bảng 3. 1. Quy tắc xác định tình trạng tủ trên Marker"
+  },
+  {
+    "i": 923,
+    "text": "Với quản trị viên và nhân viên giao hàng, mức độ hoạt động của tủ còn được suy ra từ thời điểm nhận tín hiệu gần nhất. Không quá 5 phút là hoạt động bình thường (xanh); từ 5 đến 60 phút là chưa rõ (vàng); quá 60 phút hoặc chưa từng có tín hiệu là mất kết nối (đỏ). Cách này cần thiết vì trường trạng thái kết nối chỉ được cập nhật khi có bản tin MQTT mới, nên một tủ ngừng gửi tín hiệu vẫn có thể ghi nhận là đang trực tuyến."
+  },
+  {
+    "i": 924,
+    "text": "3.3.2. Kiểm tra dữ liệu và quyền truy cập"
+  },
+  {
+    "i": 925,
+    "text": "Dữ liệu tọa độ, mã tủ và các chỉ số sức chứa được kiểm tra ở backend trước khi lưu hoặc trả cho frontend. Spring Security kiểm tra Bearer token, vai trò và endpoint trước khi cho truy cập API vận hành."
+  },
+  {
+    "i": 926,
+    "text": "Thao tác đặt ngăn và nhận hàng vẫn phải qua các service nghiệp vụ, không thể hoàn tất chỉ bằng yêu cầu HTTP tự soạn. Khi token hết hạn hoặc không có quyền, frontend nhận 401/403 và ẩn hoặc vô hiệu hoá thao tác tương ứng."
+  },
+  {
+    "i": 927,
+    "text": "3.4. Ứng dụng Leaflet để xây dựng giao diện bản đồ"
+  },
+  {
+    "i": 928,
+    "text": "3.4.1. Bản đồ nền và lớp điểm vị trí tủ"
+  },
+  {
+    "i": 929,
+    "text": "Giao diện bản đồ dùng thư viện Leaflet. Lớp nền chính là ô bản đồ tải theo địa chỉ ô của Google Maps; khi việc tải ô gặp lỗi, thư viện tự chuyển sang lớp dự phòng OpenStreetMap để bản đồ không bị trắng. Tâm và mức thu phóng mặc định đặt ở khu vực Học viện (Hà Đông, Hà Nội), sau đó bản đồ tự điều chỉnh khung nhìn để thấy tất cả marker."
+  },
+  {
+    "i": 930,
+    "text": "Bản đồ gồm ba lớp độc lập: lớp marker tủ, lớp vị trí người dùng và lớp tuyến đường. Tách lớp giúp khi danh sách tủ được làm mới, vị trí của người dùng và tuyến đường đang xem không bị xóa theo. Mỗi marker gắn với mã tủ nên khi dữ liệu đổi, ký hiệu được vẽ lại đúng tủ thay vì tạo bản sao. Khi chọn một tủ, bản đồ di chuyển đến vị trí đó với mức thu phóng lớn hơn, và nút \"Về trung tâm\" đưa khung nhìn về lại toàn bộ mạng lưới."
+  },
+  {
+    "i": 931,
+    "text": ""
+  },
+  {
+    "i": 932,
+    "text": "Hình 3. 2. Giao diện bản đồ số"
+  },
+  {
+    "i": 933,
+    "text": "3.4.2. Ký hiệu, nhãn và chú giải tình trạng"
+  },
+  {
+    "i": 934,
+    "text": "Mỗi marker là một nhãn dạng viên thuốc gồm chấm màu tình trạng, tên tủ và số ngăn trống; tủ đang bảo trì có thêm biểu tượng cờ-lê, tủ đang được chọn đổi sang nền xanh và phóng nhẹ. Màu luôn đi kèm chữ (tên, số ngăn, nhãn trạng thái) nên người dùng không phải chỉ dựa vào màu để phân biệt. Với quản trị viên, marker còn có huy hiệu số đơn quá hạn tại tủ đó, giúp nhìn ngay nơi nào đang tồn hàng."
+  },
+  {
+    "i": 935,
+    "text": ""
+  },
+  {
+    "i": 936,
+    "text": "Hình 3. 3. Gán nhận dạngi cho trạng thái Maintance và OFFLINE"
+  },
+  {
+    "i": 937,
+    "text": ""
+  },
+  {
+    "i": 938,
+    "text": "Hình 3. 4. Gán nhận dạng cho trạng thái BUSY và AVAILABLE"
+  },
+  {
+    "i": 939,
+    "text": "Chú giải ở góc dưới bên trái hình 3.2 giải thích ba màu rỗi (còn chỗ), bận (hết chỗ) và mất kết nối. Tình trạng bảo trì được thể hiện bằng màu xám xanh và biểu tượng riêng trên marker, nhãn trạng thái trong popup và thẻ tủ."
+  },
+  {
+    "i": 940,
+    "text": "3.4.3. Thông tin chi tiết và các công cụ tra cứu"
+  },
+  {
+    "i": 941,
+    "text": "Cửa sổ thông tin của mỗi tủ hiển thị tên, nhãn trạng thái, địa chỉ, sức chứa dạng số ngăn trống trên tổng số ngăn, tọa độ và mã tủ, kèm nút thao tác theo vai trò: khách hàng xem bưu kiện của mình, nhân viên giao hàng đến nạp hàng tại tủ, quản trị viên xem chi tiết trạm. Phía trên bản đồ là thanh tìm kiếm và bộ lọc. Tìm kiếm không phân biệt dấu tiếng Việt và khớp theo tên, địa chỉ hoặc mã tủ, nên gõ \"nguyen trai\" vẫn tìm được \"Nguyễn Trãi\"; phần chữ hiển thị vẫn giữ nguyên dấu. Khách hàng lọc theo rỗi, bận hoặc đang bảo trì, còn quản trị viên lọc theo mức hoạt động (online, không rõ, mất kết nối)."
+  },
+  {
+    "i": 942,
+    "text": "Khách hàng có thể bấm \"Gần tôi\" để sắp xếp tủ theo khoảng cách. Chức năng chỉ xin quyền vị trí khi người dùng bấm, không tự bật khi mở trang, và nếu bị từ chối hoặc quá 10 giây thì hiển thị thông báo giải thích. Khoảng cách dùng để sắp xếp tính theo công thức Haversine (khoảng cách trên mặt cầu), còn đường đi thực tế lấy từ dịch vụ định tuyến OSRM. Nếu không lấy được đường đi, hệ thống vẽ đoạn thẳng \"chim bay\" bằng nét đứt màu cam kèm nhãn nói rõ, còn đường thật vẽ bằng nét liền màu xanh, để người dùng không nhầm một ước lượng thành quãng đường thật. Ngoài ra có liên kết mở Google Maps để dẫn đường chi tiết."
+  },
+  {
+    "i": 943,
+    "text": ""
+  },
+  {
+    "i": 944,
+    "text": "Hình 3. 5. Khách hàng tra cứu vị trí tủ gần nhất"
+  },
+  {
+    "i": 945,
+    "text": "Nhân viên giao hàng có màn hình lộ trình riêng cho các tủ cần nạp trong ngày. Thứ tự ghé được sắp theo cách \"gần nhất trước\": từ điểm xuất phát (vị trí hiện tại hoặc điểm mặc định tại ký túc xá), luôn đến tủ gần nhất chưa ghé. Cách này không tối ưu tuyệt đối nhưng đủ tốt với vài đến mười tủ và dễ giải thích cho người đi giao. Mỗi chặng hiển thị khoảng cách chặng, khoảng cách tích lũy, số kiện cần nạp và mức hoạt động của tủ, và cảnh báo số tủ đang mất kết nối để kiểm tra trước khi đến."
+  },
+  {
+    "i": 946,
+    "text": ""
+  },
+  {
+    "i": 947,
+    "text": "Hình 3. 6. Hiển thị lộ trình giao hàng"
+  },
+  {
+    "i": 948,
+    "text": "Khi xem chi tiết một tủ, mô hình trực quan hai ngăn hiển thị theo thời gian thực trạng thái từng ngăn (trống, đã đặt trước, đang có hàng, quá hạn), trạng thái cửa theo cảm biến cửa và khối lượng theo cảm biến tải trọng."
+  },
+  {
+    "i": 949,
+    "text": "3.5. Cập nhật dữ liệu và tích hợp bản đồ với hệ thống tủ"
+  },
+  {
+    "i": 950,
+    "text": "3.5.1. Luồng cập nhật từ thiết bị đến bản đồ"
+  },
+  {
+    "i": 951,
+    "text": "Sự kiện MQTT từ thiết bị làm thay đổi thời điểm tín hiệu, trạng thái cửa, tải trọng, ngăn hoặc bảo trì. Máy chủ cập nhật thực thể tương ứng, ghi sự kiện thiết bị và nhật ký, rồi cung cấp dữ liệu qua API cho giao diện. Bản đồ lấy lại dữ liệu khi mở trang, khi người dùng bấm \"Làm mới\" và khi ứng dụng phát sự kiện cập nhật kho dữ liệu; lần tải đầu hiển thị khung chờ thay vì dữ liệu cũ."
+  },
+  {
+    "i": 952,
+    "text": "Khi tải dữ liệu lỗi, giao diện giữ danh sách đang có và hiển thị cảnh báo. Với tủ vật lý ngừng gửi tín hiệu, mức hoạt động chuyển vàng rồi đỏ theo thời điểm tín hiệu cuối, thay vì giữ màu của lần kiểm tra trước."
+  },
+  {
+    "i": 953,
+    "text": "3.5.2. Đồng bộ khi kết nối lại và bổ sung tủ"
+  },
+  {
+    "i": 954,
+    "text": "Khi tủ kết nối lại, máy chủ nhận tín hiệu mới, cập nhật thời điểm tín hiệu và đối chiếu trạng thái đã lưu với phiên đang diễn ra. Phiên chưa hoàn tất không được tự coi là thành công; chỉ khi có sự kiện cửa và tải trọng phù hợp mới ghi nhận hoàn tất."
+  },
+  {
+    "i": 955,
+    "text": "Bản đồ chỉ hiển thị những tủ có trong cơ sở dữ liệu. Tủ mới sau khi được đăng ký sẽ xuất hiện khi danh sách tủ được tải lại. Nếu máy chủ trả lỗi, giao diện hiển thị thông báo tải thất bại và không tự tạo marker từ dữ liệu chưa được xác nhận."
+  },
+  {
+    "i": 956,
+    "text": "3.6. Thử nghiệm và đánh giá"
+  },
+  {
+    "i": 957,
+    "text": "3.6.1. Môi trường và kịch bản thử nghiệm"
+  },
+  {
+    "i": 958,
+    "text": "Môi trường thử nghiệm gồm một tủ vật lý hai ngăn, các tủ ảo khai báo trong cơ sở dữ liệu, MQTT broker, máy chủ Spring Boot, MySQL và giao diện React. Công cụ MQTTX được dùng để quan sát hoặc gửi bản tin kiểm thử. Mỗi kịch bản ghi rõ cấu hình mạng, mã tủ, mã ngăn, dữ liệu cảm biến, thời gian chờ và kết quả mong đợi."
+  },
+  {
+    "i": 959,
+    "text": "Chỉ tủ vật lý phát sinh bản tin MQTT và số liệu cảm biến. Các tủ ảo không có thiết bị nên chỉ dùng để kiểm tra khả năng quản lý nhiều tủ và hiển thị trên bản đồ, không dùng để đánh giá phần cứng. Kết quả của tủ vật lý và của giao diện được ghi riêng, để khi có lỗi xác định được là do phần cứng, máy chủ, giao diện hay cấu hình."
+  },
+  {
+    "i": 960,
+    "text": ""
+  },
+  {
+    "i": 961,
+    "text": "Hình 3. 7. Dữ liệu đẩy lên MQTTX từ tủ vật lí"
+  },
+  {
+    "i": 962,
+    "text": "3.6.2. Thử nghiệm giao nhận và quản lý nhiều tủ"
+  },
+  {
+    "i": 963,
+    "text": "Các kịch bản chính gồm đặt ngăn, gửi hàng, nhận bằng QR hoặc OTP, mã sai hoặc hết hạn, cửa chưa đóng, tải trọng không đạt, gửi đơn nhẹ để kiểm tra cảm biến hồng ngoại, mất kết nối và kết nối lại. Mỗi kịch bản kiểm tra đồng thời API, cơ sở dữ liệu, bản tin MQTT, trạng thái ngăn và phản hồi giao diện. Kịch bản đồng thời kiểm tra hai yêu cầu cùng đặt một ngăn: một giao dịch thành công, giao dịch còn lại bị từ chối, và lệnh chỉ đến đúng tủ được chọn."
+  },
+  {
+    "i": 964,
+    "text": "3.6.3. Thử nghiệm các chức năng bản đồ"
+  },
+  {
+    "i": 965,
+    "text": "Kiểm tra marker khớp tọa độ, tên, địa chỉ, số ngăn và trạng thái; thử bộ lọc, tìm kiếm không dấu, chọn marker và mở popup, các nút theo vai trò. Thử chức năng \"Gần tôi\" khi cho phép và khi từ chối quyền vị trí, thử \"Xem đường đi\" khi dịch vụ định tuyến hoạt động và khi lỗi để kiểm tra nhãn \"chim bay\". Thử giao diện trên màn hình hẹp, các mức thu phóng khác nhau, và khi mất mạng hoặc máy chủ trả lỗi. "
+  },
+  {
+    "i": 966,
+    "text": "3.6.4. Tiêu chí đánh giá và tổng hợp kết quả"
+  },
+  {
+    "i": 967,
+    "text": "Tiêu chí đánh giá gồm tỷ lệ kịch bản đạt, tính đúng đắn của giao dịch, thời gian phản hồi, khả năng phát hiện mất kết nối, tính nhất quán dữ liệu giữa thiết bị, máy chủ, cơ sở dữ liệu và giao diện, và trải nghiệm bản đồ. Kết quả ghi thành bảng với các trường kịch bản, đầu vào, bước thực hiện, kết quả mong đợi, kết quả thực tế và ghi chú. Kết quả tổng hợp: [x]/[y] kịch bản đạt; thời gian phản hồi trung bình của API danh sách tủ [x] ms; thời gian phát hiện mất kết nối [x] phút."
+  },
+  {
+    "i": 968,
+    "text": "Báo cáo phân biệt kết quả của tủ vật lý và của giao diện. Nếu một kịch bản thất bại do mạng hoặc MQTT công cộng, đó là hạn chế của môi trường chứ không mặc nhiên coi phần cứng hay nghiệp vụ đã đạt. Các lỗi còn lại được phân loại theo máy chủ, firmware, giao diện hoặc cấu hình."
+  },
+  {
+    "i": 969,
+    "text": "3.7. Kết luận chương"
+  },
+  {
+    "i": 970,
+    "text": "Chương 3 đã xây dựng bản đồ số từ yêu cầu dữ liệu, quy tắc xác định tình trạng tủ, các API cung cấp dữ liệu, giao diện Leaflet với bộ lọc, định vị và chỉ đường, đến cơ chế cập nhật và kịch bản thử nghiệm. Bản đồ không phải một mô-đun độc lập mà là lớp biểu diễn dữ liệu chung của hệ thống tủ, dùng cùng nguồn dữ liệu với đặt ngăn, gửi hàng và nhận hàng."
+  },
+  {
+    "i": 971,
+    "text": "Hạn chế hiện tại gồm sự phụ thuộc vào dịch vụ bản đồ nền và dịch vụ định tuyến bên ngoài, vào mạng và MQTT, và quy mô thử nghiệm chỉ có một tủ vật lý cùng các tủ ảo. Giao diện làm mới dữ liệu theo yêu cầu chứ chưa tự cập nhật theo thời gian thực. Hướng phát triển gồm đẩy cập nhật chủ động từ máy chủ, tối ưu lộ trình cho nhiều tủ và triển khai nhiều tủ vật lý."
+  },
+  {
+    "i": 972,
+    "text": "KẾT LUẬN VÀ HƯỚNG PHÁT TRIỂN"
+  },
+  {
+    "i": 973,
+    "text": "Đồ án đã hoàn thiện hệ thống tủ giao nhận thông minh kết nối phần cứng ESP32, backend Spring Boot, cơ sở dữ liệu MySQL, giao thức MQTT/TLS, giao diện React và bản đồ Leaflet thành quy trình vận hành xuyên suốt từ đặt trước, gửi hàng, xác thực QR/OTP, thu hồi đến giám sát và quản trị. Ở tầng thiết bị nhúng trên ESP32, firmware được tổ chức theo hướng mô-đun kết hợp FreeRTOS đa tác vụ, tích hợp đọc mã QR/OTP qua UART (GM65), hiển thị và cảm ứng trực quan (ILI9341/XPT2046 với LVGL), giám sát trạng thái cửa (MC-38), phát hiện vật cản/khối lượng (cảm biến IR và loadcell HX711), cảnh báo cửa mở lâu, điều khiển khóa điện và đồng bộ trạng thái/sự kiện qua kết nối MQTT bảo mật TLS (kèm đồng bộ thời gian SNTP và cơ chế Last Will and Testament). "
+  },
+  {
+    "i": 974,
+    "text": "Hệ thống đảm bảo quản lý tài nguyên hiệu quả, giảm thao tác thủ công, phản ánh trạng thái ngăn tủ và thiết bị theo thời gian thực, minh bạch vòng đời giao dịch cũng như duy trì các cơ chế xử lý ngoại lệ và giám sát khi mất kết nối mạng hoặc phát sinh sự cố thiết bị. Các kết quả đạt được cho thấy tính khả thi của mô hình tủ giao nhận IoT trong thực tế và tạo nền tảng thuận lợi cho việc mở rộng quy mô cũng như nâng cấp tính năng ở các giai đoạn tiếp theo. "
+  },
+  {
+    "i": 975,
+    "text": "Trong giai đoạn tiếp theo, hệ thống có thể được mở rộng theo hướng tích hợp thêm các phương thức xác thực và thanh toán trực tuyến, tối ưu cơ chế tự phục hồi trạng thái ngoại tuyến (offline queue/sync) trên node ESP32, cũng như nâng cao khả năng cảnh báo và phân tích dữ liệu vận hành trên quy mô cụm tủ lớn. Cụ thể, có thể tập trung vào:"
+  },
+  {
+    "i": 976,
+    "text": "Mở rộng tính năng người dùng và vận hành: Bổ sung xác thực đa yếu tố, thanh toán phí lưu kho/giao hàng trực tuyến, thông báo đẩy thời gian thực cho người gửi/nhận và quản lý phân quyền chi tiết hơn trên hệ thống quản trị."
+  },
+  {
+    "i": 977,
+    "text": "Tối ưu độ tin cậy phần cứng và kết nối: Hoàn thiện hàng đợi lưu trữ/gửi lại dữ liệu khi gián đoạn mạng tạm thời, nâng cao khả năng chống nhiễu tín hiệu cảm biến/tải và tối ưu mạch điều khiển khóa điện để vận hành bền bỉ trong môi trường thực tế."
+  },
+  {
+    "i": 978,
+    "text": "Phân tích dữ liệu và mở rộng quy mô: Xây dựng các thống kê về tần suất sử dụng ngăn, thời gian lưu hàng trung bình, tỷ lệ giao dịch/thu hồi và cảnh báo sự cố nhằm hỗ trợ tối ưu phân bổ tủ và bảo trì chủ động trên toàn mạng lưới."
+  },
+  {
+    "i": 979,
+    "text": ""
+  },
+  {
+    "i": 980,
+    "text": "TÀI LIỆU THAM KHẢO"
+  },
+  {
+    "i": 981,
+    "text": "[1] ITU-T, Recommendation Y.4000/Y.2060 (06/2012): Overview of the Internet of Things. https://www.itu.int/rec/T-REC-Y.4000"
+  },
+  {
+    "i": 982,
+    "text": "[2] Espressif Systems, ESP-IDF Programming Guide - ESP32. https://docs.espressif.com/projects/esp-idf/en/stable/esp32/"
+  },
+  {
+    "i": 983,
+    "text": "[3] OASIS, MQTT Version 5.0, OASIS Standard, 2019. https://docs.oasis-open.org/mqtt/mqtt/v5.0/mqtt-v5.0.html"
+  },
+  {
+    "i": 984,
+    "text": "[4] E. Rescorla, The Transport Layer Security (TLS) Protocol Version 1.3, RFC 8446, IETF, 2018. https://www.rfc-editor.org/rfc/rfc8446"
+  },
+  {
+    "i": 985,
+    "text": "[5] Spring, Spring Boot Reference Documentation. https://docs.spring.io/spring-boot/reference/"
+  },
+  {
+    "i": 986,
+    "text": "[6] Oracle Corporation, MySQL Reference Manual. https://dev.mysql.com/doc/"
+  },
+  {
+    "i": 987,
+    "text": "[7] Hangzhou Grow Technology Co., Ltd., GM65 Bar Code Reader Module User Manual, Version 1.7, 2021."
+  },
+  {
+    "i": 988,
+    "text": "[8] Leaflet, Leaflet API Reference. https://leafletjs.com/reference.html"
+  },
+  {
+    "i": 989,
+    "text": "[9] OpenStreetMap Foundation, Tile Usage Policy. https://operations.osmfoundation.org/policies/tiles/"
+  },
+  {
+    "i": 990,
+    "text": "[10] Alldatasheet, Hx711 Datasheet PDF. [https://www.alldatasheet.com](https://www.alldatasheet.com)"
+  },
+  {
+    "i": 991,
+    "text": "[11] SparkFun Electronics, Load Cell Amplifier HX711 Breakout Hookup Guide."
+  },
+  {
+    "i": 992,
+    "text": "Wikipedia tiếng Việt, Hypertext Transfer Protocol. [https://vi.wikipedia.org/wiki/Hypertext_Transfer_Protocol](https://vi.wikipedia.org/wiki/Hypertext_Transfer_Protocol)"
+  },
+  {
+    "i": 993,
+    "text": "PHỤ LỤC 1 "
+  },
+  {
+    "i": 994,
+    "text": "BẢNG PHÂN CÔNG CÔNG VIỆC"
+  },
+  {
+    "i": 995,
+    "text": "(Đính kèm đề cương chi tiết)"
+  },
+  {
+    "i": 996,
+    "text": "Họ và tên nhóm sinh viên, nhóm số 64: "
+  },
+  {
+    "i": 997,
+    "text": "Nguyễn Quốc Việt - B22DCVT578…………………. ; Lớp: D22VTHI01"
+  },
+  {
+    "i": 998,
+    "text": "Nguyễn Thành Chung - B22DCVT082………………; Lớp: D22VTHI01"
+  },
+  {
+    "i": 999,
+    "text": "Đoàn Viết Hoàng - B22DCVT202…….……………..; Lớp: D22VTHI01"
+  },
+  {
+    "i": 1000,
+    "text": "STT"
+  },
+  {
+    "i": 1001,
+    "text": "Nội dung chi tiết"
+  },
+  {
+    "i": 1002,
+    "text": "SV thực hiện"
+  },
+  {
+    "i": 1003,
+    "text": "Ghi chú"
+  },
+  {
+    "i": 1004,
+    "text": "1"
+  },
+  {
+    "i": 1005,
+    "text": "Chương 1"
+  },
+  {
+    "i": 1006,
+    "text": "Tổng quan IoT, kiến trúc, cơ sở phần mềm và giao thức truyền thông"
+  },
+  {
+    "i": 1007,
+    "text": "Đoàn Viết Hoàng"
+  },
+  {
+    "i": 1008,
+    "text": ""
+  },
+  {
+    "i": 1009,
+    "text": ""
+  },
+  {
+    "i": 1010,
+    "text": ""
+  },
+  {
+    "i": 1011,
+    "text": "Cơ sở phần cứng, xác thực và ứng dụng IoT cho tủ"
+  },
+  {
+    "i": 1012,
+    "text": "Nguyễn Quốc Việt"
+  },
+  {
+    "i": 1013,
+    "text": ""
+  },
+  {
+    "i": 1014,
+    "text": ""
+  },
+  {
+    "i": 1015,
+    "text": ""
+  },
+  {
+    "i": 1016,
+    "text": "Tổng quan bản đồ số, dữ liệu và công nghệ bản đồ"
+  },
+  {
+    "i": 1017,
+    "text": "Nguyễn Thành Chung"
+  },
+  {
+    "i": 1018,
+    "text": ""
+  },
+  {
+    "i": 1019,
+    "text": "2"
+  },
+  {
+    "i": 1020,
+    "text": "Chương 2"
+  },
+  {
+    "i": 1021,
+    "text": "Xây dựng cơ sở dữ liệu, máy chủ và truyền thông MQTT"
+  },
+  {
+    "i": 1022,
+    "text": "Đoàn Viết Hoàng"
+  },
+  {
+    "i": 1023,
+    "text": ""
+  },
+  {
+    "i": 1024,
+    "text": ""
+  },
+  {
+    "i": 1025,
+    "text": ""
+  },
+  {
+    "i": 1026,
+    "text": "Xây dựng phần cứng, thiết kế mẫu tủ và quy trình gửi hàng"
+  },
+  {
+    "i": 1027,
+    "text": "Nguyễn Quốc Việt"
+  },
+  {
+    "i": 1028,
+    "text": ""
+  },
+  {
+    "i": 1029,
+    "text": ""
+  },
+  {
+    "i": 1030,
+    "text": ""
+  },
+  {
+    "i": 1031,
+    "text": "Xây dựng chương trình điều khiển, giao diện web và quy trình nhận hàng"
+  },
+  {
+    "i": 1032,
+    "text": "Nguyễn Thành Chung"
+  },
+  {
+    "i": 1033,
+    "text": ""
+  },
+  {
+    "i": 1034,
+    "text": "3"
+  },
+  {
+    "i": 1035,
+    "text": "Chương 3"
+  },
+  {
+    "i": 1036,
+    "text": "Xây dựng API và đồng bộ dữ liệu bản đồ"
+  },
+  {
+    "i": 1037,
+    "text": "Đoàn Viết Hoàng"
+  },
+  {
+    "i": 1038,
+    "text": ""
+  },
+  {
+    "i": 1039,
+    "text": ""
+  },
+  {
+    "i": 1040,
+    "text": ""
+  },
+  {
+    "i": 1041,
+    "text": "Tổng hợp trạng thái tủ và thử nghiệm tích hợp nhiều tủ"
+  },
+  {
+    "i": 1042,
+    "text": "Nguyễn Quốc Việt"
+  },
+  {
+    "i": 1043,
+    "text": ""
+  },
+  {
+    "i": 1044,
+    "text": ""
+  },
+  {
+    "i": 1045,
+    "text": ""
+  },
+  {
+    "i": 1046,
+    "text": "Xây dựng giao diện bản đồ, tổng hợp thử nghiệm và đánh giá"
+  },
+  {
+    "i": 1047,
+    "text": "Nguyễn Thành Chung"
+  },
+  {
+    "i": 1048,
+    "text": ""
+  },
+  {
+    "i": 1049,
+    "text": ""
+  },
+  {
+    "i": 1050,
+    "text": "GIẢNG VIÊN HƯỚNG DẪN"
+  },
+  {
+    "i": 1051,
+    "text": "(Ký và ghi rõ họ tên)"
+  },
+  {
+    "i": 1052,
+    "text": "ĐẠI DIỆN NHÓM SINH VIÊN"
+  },
+  {
+    "i": 1053,
+    "text": "(Ký và ghi rõ họ tên)"
+  },
+  {
+    "i": 1054,
+    "text": ""
+  },
+  {
+    "i": 1055,
+    "text": ""
+  },
+  {
+    "i": 1056,
+    "text": ""
+  }
+]

@@ -88,7 +88,7 @@ Các giá trị `status` của event:
 
 | Topic | Payload | Ý nghĩa |
 |---|---|---|
-| `ptit/{id}/locker/open` | `<idx>,<mode>` ví dụ `0,deposit`, `1,pickup` | Mở ngăn. **`idx` tính từ 0**, `mode` là `deposit` (shipper gửi) hoặc `pickup` (khách lấy) |
+| `ptit/{id}/locker/open` | `<idx>,<mode>` ví dụ `0,deposit`, `1,pickup`, `0,emergency` | Mở ngăn. **`idx` tính từ 0**. `mode`: `deposit` (shipper gửi), `pickup` (khách lấy), `reclaim` (thu hồi), `emergency` (admin mở khẩn cấp, không tạo hoặc sửa giao dịch) |
 | `ptit/{id}/verified/shipper` | `1` / `0` | Xác minh shipper thành công / thất bại |
 | `ptit/{id}/verified/order` | `1` / `0` | QR đơn có lịch đặt trước / không có lịch đặt trước |
 | `ptit/{id}/verified/customer` | `-1` / `0` / `n` | SĐT không tồn tại / không có đơn / có `n` đơn |
