@@ -22,8 +22,11 @@ static lv_obj_t *maintenance_scr = NULL;
 static lv_obj_t *compartment_selection_scr = NULL;
 static bool locker_maintenance_active = false;
 static bool selectable_compartments[2] = {false, false};
+static bool reserved_compartments[2] = {false, false};
+static bool occupied_compartments[2] = {false, false};
 static bool reclaim_flow = false;
 static lv_timer_t *exception_timer = NULL;
+static lv_timer_t *shipper_choice_timer = NULL;
 static lv_obj_t *door_warning_scr = NULL;
 static bool door_warning_active = false;
 
@@ -37,6 +40,9 @@ static lv_obj_t *kb_numpad = NULL;
 // Prototypes
 static void create_loading_screen(const char *text, lv_event_cb_t back_cb);
 static void create_loading_screen_with_actions(const char *text, lv_event_cb_t back_cb, lv_event_cb_t confirm_cb);
+static void create_loading_screen_with_labels(const char *text, const char *back_label,
+                                              lv_event_cb_t back_cb, const char *confirm_label,
+                                              lv_event_cb_t confirm_cb);
 static void create_main_screen(void);
 static void create_method_screen(void);
 static void create_receive_screen(void);
@@ -45,6 +51,7 @@ static void create_otp_screen(void);
 static void create_maintenance_screen(void);
 static void back_home_cb(lv_event_t *e);
 static void create_compartment_selection_screen(void);
+static bool redirect_to_maintenance_if_active(void);
 static void cancel_scan(void);
 static void cancel_exception_timer(void) {
     if (exception_timer != NULL) {
@@ -53,8 +60,16 @@ static void cancel_exception_timer(void) {
     }
 }
 
+static void cancel_shipper_choice_timer(void) {
+    if (shipper_choice_timer != NULL) {
+        lv_timer_delete(shipper_choice_timer);
+        shipper_choice_timer = NULL;
+    }
+}
+
 static void load_home_or_warning(void) {
     cancel_exception_timer();
+    cancel_shipper_choice_timer();
     cancel_scan();
     locker_cancel_shipper_session();
     reclaim_flow = false;
@@ -179,6 +194,33 @@ static void back_home_cb (lv_event_t *e) {
     if(lv_event_get_code(e) == LV_EVENT_CLICKED) {
         load_home_or_warning();
     }
+}
+
+static void continue_shipper_flow_cb(lv_event_t *e) {
+    if (lv_event_get_code(e) == LV_EVENT_CLICKED) {
+        cancel_shipper_choice_timer();
+        if (redirect_to_maintenance_if_active()) {
+            return;
+        }
+
+        if (reclaim_flow) {
+            cancel_scan();
+            create_loading_screen("Shipper da xac nhan.\nCho web gui lenh mo ngan thu hoi...",
+                                  back_to_main_cb_from_send_screen_cb);
+            lv_screen_load(loading_scr);
+        } else {
+            create_method_screen();
+            lv_screen_load(method_scr);
+        }
+    }
+}
+
+static void shipper_choice_timeout_cb(lv_timer_t *timer) {
+    shipper_choice_timer = NULL;
+    lv_timer_delete(timer);
+    my_mqtt_publish_kv("session/cancel", "action",
+                       reclaim_flow ? "cancel_reclaim" : "cancel_send", 1);
+    load_home_or_warning();
 }
 
 // Callback khi nhấn Xác nhận trên màn hình thông báo có đơn -> chuyển sang màn hình chọn phương thức
@@ -347,7 +389,14 @@ static void create_main_screen(void) {
 
 // 2. Màn hình Chờ / Thông báo linh hoạt (Hỗ trợ 1 hoặc 2 nút)
 static void create_loading_screen_with_actions(const char *text, lv_event_cb_t back_cb, lv_event_cb_t confirm_cb) {
+    create_loading_screen_with_labels(text, "Quay lai", back_cb, "Xac nhan", confirm_cb);
+}
+
+static void create_loading_screen_with_labels(const char *text, const char *back_label,
+                                              lv_event_cb_t back_cb, const char *confirm_label,
+                                              lv_event_cb_t confirm_cb) {
     cancel_exception_timer();
+    cancel_shipper_choice_timer();
     if (loading_scr) {
         lv_obj_clean(loading_scr);
     } else {
@@ -372,7 +421,7 @@ static void create_loading_screen_with_actions(const char *text, lv_event_cb_t b
         lv_obj_add_event_cb(btn_back, back_cb, LV_EVENT_CLICKED, NULL);
 
         lv_obj_t *lbl_back = lv_label_create(btn_back);
-        lv_label_set_text(lbl_back, "Quay lai");
+        lv_label_set_text(lbl_back, back_label);
         lv_obj_center(lbl_back);
 
         lv_obj_t *btn_confirm = lv_button_create(loading_scr);
@@ -382,7 +431,7 @@ static void create_loading_screen_with_actions(const char *text, lv_event_cb_t b
         lv_obj_add_event_cb(btn_confirm, confirm_cb, LV_EVENT_CLICKED, NULL);
 
         lv_obj_t *lbl_confirm = lv_label_create(btn_confirm);
-        lv_label_set_text(lbl_confirm, "Xac nhan");
+        lv_label_set_text(lbl_confirm, confirm_label);
         lv_obj_center(lbl_confirm);
     } else if (back_cb != NULL){
         // Chỉ có 1 nút Quay lại ở giữa
@@ -422,17 +471,30 @@ static void create_compartment_selection_screen(void) {
 
     bool any_available = false;
     for (int i = 0; i < 2; i++) {
-        if (!selectable_compartments[i]) continue;
-        any_available = true;
+        if (!selectable_compartments[i] &&
+            !reserved_compartments[i] &&
+            !occupied_compartments[i]) continue;
 
         lv_obj_t *button = lv_button_create(compartment_selection_scr);
         lv_obj_set_size(button, 125, 90);
         lv_obj_align(button, LV_ALIGN_CENTER, i == 0 ? -70 : 70, 5);
-        lv_obj_set_style_bg_color(button, lv_color_hex(0x10B981), LV_PART_MAIN);
-        lv_obj_add_event_cb(button, select_compartment_cb, LV_EVENT_CLICKED, (void *)(intptr_t)i);
 
         lv_obj_t *label = lv_label_create(button);
-        lv_label_set_text_fmt(label, "NGAN %d", i + 1);
+        if (selectable_compartments[i]) {
+            any_available = true;
+            lv_obj_set_style_bg_color(button, lv_color_hex(0x10B981), LV_PART_MAIN);
+            lv_obj_add_event_cb(button, select_compartment_cb, LV_EVENT_CLICKED, (void *)(intptr_t)i);
+            lv_label_set_text_fmt(label, "NGAN %d", i + 1);
+        } else {
+            lv_obj_set_style_bg_color(button, lv_color_hex(0x6B7280), LV_PART_MAIN);
+            lv_obj_remove_flag(button, LV_OBJ_FLAG_CLICKABLE);
+            if (reserved_compartments[i]) {
+                lv_label_set_text_fmt(label, "NGAN %d\nDA DAT TRUOC", i + 1);
+            } else {
+                lv_label_set_text_fmt(label, "NGAN %d\nCO HANG", i + 1);
+            }
+            lv_obj_set_style_text_align(label, LV_TEXT_ALIGN_CENTER, LV_PART_MAIN);
+        }
         lv_obj_center(label);
     }
 
@@ -670,6 +732,7 @@ void gui_set_locker_maintenance(bool enabled) {
     _lock_acquire(&lvgl_api_lock);
     locker_maintenance_active = enabled;
     cancel_exception_timer();
+    cancel_shipper_choice_timer();
     locker_cancel_shipper_session();
     if (main_scr != NULL) {
         if (enabled) {
@@ -682,14 +745,26 @@ void gui_set_locker_maintenance(bool enabled) {
     _lock_release(&lvgl_api_lock);
 }
 
-void gui_show_compartment_selection(const bool available[2]) {
+void gui_show_compartment_selection(const bool available[2], const bool reserved[2],
+                                    const bool occupied[2]) {
     _lock_acquire(&lvgl_api_lock);
     if (!redirect_to_maintenance_if_active()) {
         for (int i = 0; i < 2; i++) {
             selectable_compartments[i] = available[i];
+            reserved_compartments[i] = reserved[i];
+            occupied_compartments[i] = occupied[i];
         }
         create_compartment_selection_screen();
         lv_screen_load(compartment_selection_scr);
+    }
+    _lock_release(&lvgl_api_lock);
+}
+
+void gui_show_order_invalid(void) {
+    _lock_acquire(&lvgl_api_lock);
+    if (!redirect_to_maintenance_if_active()) {
+        create_loading_screen("Ma don khong hop le", back_to_method_cb);
+        lv_screen_load(loading_scr);
     }
     _lock_release(&lvgl_api_lock);
 }
@@ -710,6 +785,29 @@ void gui_show_reclaim_waiting(void) {
         create_loading_screen("Shipper da xac nhan.\nCho web gui lenh mo ngan thu hoi...",
                               back_to_main_cb_from_send_screen_cb);
         lv_screen_load(loading_scr);
+    }
+    _lock_release(&lvgl_api_lock);
+}
+
+void gui_show_shipper_next_action(bool reclaim) {
+    _lock_acquire(&lvgl_api_lock);
+    if (!redirect_to_maintenance_if_active()) {
+        reclaim_flow = reclaim;
+        const char *prompt = reclaim
+            ? "Thu hoi hoan tat.\nBan co muon thu hoi tiep?"
+            : "Gui hang hoan tat.\nBan co muon gui don tiep?";
+        const char *continue_label = reclaim ? "Thu hoi tiep" : "Gui don tiep";
+        create_loading_screen_with_labels(prompt, "Quay lai",
+                                          back_to_main_cb_from_send_screen_cb,
+                                          continue_label, continue_shipper_flow_cb);
+        lv_screen_load(loading_scr);
+        shipper_choice_timer = lv_timer_create(shipper_choice_timeout_cb, 10000, NULL);
+        if (shipper_choice_timer == NULL) {
+            ESP_LOGE(TAG_GUI, "Failed to create shipper choice timeout");
+            my_mqtt_publish_kv("session/cancel", "action",
+                               reclaim_flow ? "cancel_reclaim" : "cancel_send", 1);
+            load_home_or_warning();
+        }
     }
     _lock_release(&lvgl_api_lock);
 }

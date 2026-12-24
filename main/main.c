@@ -6,6 +6,7 @@
 #include "mqtt.h"
 #include "esp_netif_sntp.h"
 #include "hx711.h"
+#include "nvs.h"
 #include "gm65.h"
 #include "driver/uart.h"
 #include "lock.h"
@@ -32,6 +33,9 @@ static const char *TAG_EVENT = "EVENT";
 #define HX711_ZERO_THRESHOLD_G 10.0f
 // ADC counts per gram: 2280 * 8.5 / 45, calibrated with a 45 g reference.
 #define HX711_CALIBRATION_FACTOR 430.6667f
+#define SCALE_CALIBRATION_NAMESPACE "scale_cal"
+#define SCALE_CALIBRATION_KEY "offsets"
+#define SCALE_CALIBRATION_MAGIC 0x53434C31U
 
 #define MC38_PIN_1 GPIO_NUM_34  // Cảm biến từ cửa ngăn 1 
 #define MC38_PIN_2 GPIO_NUM_35  // Cảm biến từ cửa ngăn 2
@@ -44,6 +48,56 @@ static const gpio_num_t ir_sensor_pins[2] = {
     IR_SENSOR_PIN_1,
     IR_SENSOR_PIN_2,
 };
+
+typedef struct {
+    uint32_t magic;
+    int32_t offsets[2];
+} scale_calibration_t;
+
+static esp_err_t load_scale_calibration(int32_t offsets[2])
+{
+    nvs_handle_t handle;
+    esp_err_t err = nvs_open(SCALE_CALIBRATION_NAMESPACE, NVS_READONLY, &handle);
+    if (err != ESP_OK) {
+        return err;
+    }
+
+    scale_calibration_t calibration = {0};
+    size_t calibration_size = sizeof(calibration);
+    err = nvs_get_blob(handle, SCALE_CALIBRATION_KEY, &calibration, &calibration_size);
+    nvs_close(handle);
+    if (err != ESP_OK) {
+        return err;
+    }
+    if (calibration_size != sizeof(calibration) ||
+        calibration.magic != SCALE_CALIBRATION_MAGIC) {
+        return ESP_ERR_INVALID_STATE;
+    }
+
+    offsets[0] = calibration.offsets[0];
+    offsets[1] = calibration.offsets[1];
+    return ESP_OK;
+}
+
+static esp_err_t save_scale_calibration(const int32_t offsets[2])
+{
+    nvs_handle_t handle;
+    esp_err_t err = nvs_open(SCALE_CALIBRATION_NAMESPACE, NVS_READWRITE, &handle);
+    if (err != ESP_OK) {
+        return err;
+    }
+
+    const scale_calibration_t calibration = {
+        .magic = SCALE_CALIBRATION_MAGIC,
+        .offsets = {offsets[0], offsets[1]},
+    };
+    err = nvs_set_blob(handle, SCALE_CALIBRATION_KEY, &calibration, sizeof(calibration));
+    if (err == ESP_OK) {
+        err = nvs_commit(handle);
+    }
+    nvs_close(handle);
+    return err;
+}
 
 void on_mqtt_data(const char *topic, const char *data, int data_len);
 
@@ -124,6 +178,7 @@ static volatile bool compartment_warning_active[2] = {false, false};
 static volatile bool hx711_fault[2] = {true, true};
 static volatile bool locker_maintenance = false;
 static volatile bool compartment_maintenance[2] = {false, false};
+static volatile bool compartment_reserved[2] = {false, false}; // Ngăn đang giữ cho đơn khác
 static volatile bool force_compartment_status_publish[2] = {false, false};
 
 // Cờ theo dõi phiên giao dịch
@@ -135,6 +190,7 @@ static volatile bool reclaim_shipper_verified = false;
 
 // event_handler_task SỞ HỮU: các biến dưới đây
 static bool pickup_seen_item[2]  = {false, false}; // Đã thấy hàng trong ngăn khi chờ lấy
+static bool reclaim_success_pending_close[2] = {false, false};
 static int  empty_stable_cnt[2]  = {0, 0};         // Đếm chu kỳ ngăn trống ổn định (cửa mở)
 static int  close_settle_cnt[2]  = {0, 0};         // Đếm lùi chờ loadcell ổn định sau khi đóng cửa
 
@@ -144,8 +200,23 @@ static void reset_compartment_transaction(int index)
     waiting_for_pickup[index] = false;
     waiting_for_reclaim[index] = false;
     pickup_seen_item[index] = false;
+    reclaim_success_pending_close[index] = false;
     empty_stable_cnt[index] = 0;
     close_settle_cnt[index] = 0;
+}
+
+static bool parse_emergency_open_command(const char *data, int *compartment_idx)
+{
+    int index = -1;
+    char mode[16] = {0};
+    char trailing_char;
+    if (sscanf(data, "%d,%15s %c", &index, mode, &trailing_char) != 2 ||
+        index < 0 || index >= 2 || strcmp(mode, "emergency") != 0) {
+        return false;
+    }
+
+    *compartment_idx = index;
+    return true;
 }
 
 void locker_begin_shipper_verification(bool reclaim)
@@ -178,6 +249,7 @@ void set_scan_enabled(bool enable) {
 void set_compartment_expecting(int index, bool is_deposit) {
     if (index >= 0 && index < 2) {
         waiting_for_reclaim[index] = false;
+        reclaim_success_pending_close[index] = false;
         pickup_seen_item[index] = false;
         empty_stable_cnt[index] = 0;
         if (is_deposit) {
@@ -193,7 +265,7 @@ void set_compartment_expecting(int index, bool is_deposit) {
 int locker_select_and_open_compartment(int index)
 {
     if (index < 0 || index >= 2 || locker_maintenance ||
-        compartment_maintenance[index] || hx711_fault[index] ||
+        compartment_reserved[index] || compartment_maintenance[index] || hx711_fault[index] ||
         compartment_has_item[index] || !door_closed_status[index]) {
         return -1;
     }
@@ -277,28 +349,56 @@ void on_mqtt_data(const char *topic, const char *data, int data_len)
     }
 
     if (strcmp(topic, "ptit/maintenance/compartment") == 0) {
-        int compartment_idx = -1;
-        int enabled_value = -1;
+        int first_index = -1;
+        int first_state = -1;
+        int second_index = -1;
+        int second_state = -1;
         char trailing_char;
-        if (sscanf(data, "%d,%d %c", &compartment_idx, &enabled_value, &trailing_char) != 2 ||
-            compartment_idx < 0 || compartment_idx >= 2 ||
-            (enabled_value != 0 && enabled_value != 1)) {
-            ESP_LOGW(TAG, "Invalid compartment maintenance command: %s", data);
+        if (sscanf(data, "%d,%d,%d,%d %c",
+                   &first_index, &first_state, &second_index, &second_state,
+                   &trailing_char) != 4 ||
+            first_index != 0 || second_index != 1 ||
+            (first_state != 0 && first_state != 1) ||
+            (second_state != 0 && second_state != 1)) {
+            ESP_LOGW(TAG, "Invalid compartment maintenance snapshot: %s", data);
             return;
         }
 
-        bool enabled = (enabled_value == 1);
-        if (compartment_maintenance[compartment_idx] != enabled) {
-            compartment_maintenance[compartment_idx] = enabled;
-            my_mqtt_set_compartment_maintenance(compartment_idx, enabled);
-            if (enabled) {
-                reset_compartment_transaction(compartment_idx);
+        const bool enabled_states[2] = {
+            first_state == 1,
+            second_state == 1,
+        };
+        for (int i = 0; i < 2; i++) {
+            if (compartment_maintenance[i] == enabled_states[i]) {
+                continue;
+            }
+
+            compartment_maintenance[i] = enabled_states[i];
+            my_mqtt_set_compartment_maintenance(i, enabled_states[i]);
+            if (enabled_states[i]) {
+                reset_compartment_transaction(i);
             } else {
-                force_compartment_status_publish[compartment_idx] = true;
+                force_compartment_status_publish[i] = true;
             }
             ESP_LOGW(TAG, "Compartment %d maintenance %s",
-                     compartment_idx + 1, enabled ? "enabled" : "disabled");
+                     i + 1, enabled_states[i] ? "enabled" : "disabled");
         }
+        return;
+    }
+
+    // Backend gửi ngay trước verified/order = 0 và khi có ngăn vừa được đặt trước.
+    // Chỉ chặn shipper tự chọn trên TFT; lệnh locker/open của đơn đã đặt trước vẫn mở được.
+    if (strcmp(topic, "ptit/reserved/compartment") == 0) {
+        int compartment_idx = -1;
+        int reserved_value = -1;
+        char trailing_char;
+        if (sscanf(data, "%d,%d %c", &compartment_idx, &reserved_value, &trailing_char) != 2 ||
+            compartment_idx < 0 || compartment_idx >= 2 ||
+            (reserved_value != 0 && reserved_value != 1)) {
+            ESP_LOGW(TAG, "Invalid compartment reservation: %s", data);
+            return;
+        }
+        compartment_reserved[compartment_idx] = (reserved_value == 1);
         return;
     }
 
@@ -307,19 +407,44 @@ void on_mqtt_data(const char *topic, const char *data, int data_len)
             ESP_LOGI(TAG, "Order QR matches a reservation; waiting for backend locker/open command");
         } else if (strcmp(data, "0") == 0) {
             bool available[2];
+            bool reserved[2];
+            bool occupied[2];
             for (int i = 0; i < 2; i++) {
-                available[i] = !locker_maintenance &&
+                occupied[i] = compartment_has_item[i];
+                bool is_free = !locker_maintenance &&
                                !compartment_maintenance[i] &&
                                !hx711_fault[i] &&
                                !compartment_has_item[i] &&
                                door_closed_status[i];
+                reserved[i] = is_free && compartment_reserved[i];
+                available[i] = is_free && !reserved[i];
             }
-            ESP_LOGI(TAG, "Order QR has no reservation; showing available compartments");
-            gui_show_compartment_selection(available);
+            ESP_LOGI(TAG, "Order QR has no reservation; showing compartment states");
+            gui_show_compartment_selection(available, reserved, occupied);
+        } else if (strcmp(data, "-1") == 0) {
+            ESP_LOGW(TAG, "Order QR rejected by backend");
+            portENTER_CRITICAL(&current_order_qr_mux);
+            current_order_qr[0] = '\0';
+            portEXIT_CRITICAL(&current_order_qr_mux);
+            gui_show_order_invalid();
         } else {
             ESP_LOGW(TAG, "Invalid order QR result: %s", data);
         }
         return;
+    }
+
+    if (strcmp(topic, "ptit/locker/open") == 0) {
+        int compartment_idx;
+        if (parse_emergency_open_command(data, &compartment_idx)) {
+            reset_compartment_transaction(compartment_idx);
+            ESP_LOGW(TAG, "Emergency unlock bypassing maintenance for compartment %d",
+                     compartment_idx + 1);
+            open_lock(compartment_idx);
+            char open[32];
+            snprintf(open, sizeof(open), "Da mo ngan %d", compartment_idx + 1);
+            show_lock_open(open);
+            return;
+        }
     }
 
     if (locker_maintenance) {
@@ -398,11 +523,6 @@ void on_mqtt_data(const char *topic, const char *data, int data_len)
                     waiting_for_reclaim[compartment_idx] = true;
                     waiting_for_deposit[compartment_idx] = false;
                     waiting_for_pickup[compartment_idx] = false;
-                }
-                else if (strcmp(mode_str, "emergency") == 0) {
-                    reset_compartment_transaction(compartment_idx);
-                    ESP_LOGW(TAG, "Emergency unlock requested for compartment %d; no transaction will be started",
-                             compartment_idx + 1);
                 }
                 else {
                     ESP_LOGW(TAG, "Unknown locker open mode: %s", mode_str);
@@ -589,6 +709,9 @@ void event_handler_task(void *arg) {
                                  success_status, i + 1);
                         my_mqtt_publish_json(event_topic, event_payload, 1);
 
+                        if (waiting_for_reclaim[i]) {
+                            reclaim_success_pending_close[i] = true;
+                        }
                         waiting_for_pickup[i] = false;  // không gửi lặp khi đóng cửa
                         waiting_for_reclaim[i] = false;
                         pickup_seen_item[i]   = false;
@@ -615,6 +738,8 @@ void event_handler_task(void *arg) {
             // ===== B2. HẾT THỜI GIAN CHỜ -> đánh giá kết quả và quyết định màn hình =====
             if (close_settle_cnt[i] > 0 && --close_settle_cnt[i] == 0) {
                 bool show_exception = false;
+                bool show_shipper_next_action = false;
+                bool reclaim_next_action = false;
 
                 // Trường hợp 1: Shipper gửi hàng
                 if (waiting_for_deposit[i]) {
@@ -631,6 +756,7 @@ void event_handler_task(void *arg) {
                                  "{\"status\":\"deposit_success\", \"weight\":%.1f, \"compartment\":%d}",
                                  compartment_weight[i], i + 1);
                         my_mqtt_publish_json(event_topic, event_payload, 1);
+                        show_shipper_next_action = true;
                     }
                     waiting_for_deposit[i] = false;
                 }
@@ -668,15 +794,27 @@ void event_handler_task(void *arg) {
                         snprintf(event_payload, sizeof(event_payload),
                                  "{\"status\":\"reclaim_success\", \"compartment\":%d}", i + 1);
                         my_mqtt_publish_json(event_topic, event_payload, 1);
+                        show_shipper_next_action = true;
+                        reclaim_next_action = true;
                     }
                     waiting_for_reclaim[i] = false;
                 }
 
-                // Không có lỗi -> về home (cũng thoát màn hình cảnh báo vốn không có nút).
+                if (reclaim_success_pending_close[i]) {
+                    show_shipper_next_action = true;
+                    reclaim_next_action = true;
+                    reclaim_success_pending_close[i] = false;
+                }
+
+                // Nếu giao dịch shipper thành công, cho phép tiếp tục trong cùng phiên.
                 // Nếu ngăn còn lại vẫn đang cảnh báo thì giữ nguyên màn hình cảnh báo.
                 int other = 1 - i;
                 if (!show_exception && !compartment_warning_active[other]) {
-                    gui_show_home_screen();
+                    if (show_shipper_next_action) {
+                        gui_show_shipper_next_action(reclaim_next_action);
+                    } else {
+                        gui_show_home_screen();
+                    }
                 }
 
                 pickup_seen_item[i] = false;
@@ -693,14 +831,50 @@ void event_handler_task(void *arg) {
 void sensor_task(void *arg)
 {
     int32_t offset[2] = {0};
+    bool scale_ready[2] = {false, false};
+    esp_err_t calibration_err = load_scale_calibration(offset);
+
+    if (calibration_err == ESP_OK) {
+        for (int i = 0; i < 2; i++) {
+            scale_ready[i] = true;
+            ESP_LOGI(TAG_SENSOR, "Loaded saved tare offset for [%d]: %" PRId32,
+                     i, offset[i]);
+        }
+    } else if (calibration_err == ESP_ERR_NVS_NOT_FOUND) {
+        bool all_scales_tared = true;
+        ESP_LOGW(TAG_SENSOR, "No saved tare offsets; ensure both scales are empty for first calibration");
+        for (int i = 0; i < 2; i++) {
+            esp_err_t err = hx711_tare(&hx[i], &offset[i]);
+            scale_ready[i] = (err == ESP_OK);
+            hx711_fault[i] = !scale_ready[i];
+            if (err != ESP_OK) {
+                all_scales_tared = false;
+                ESP_LOGE(TAG_SENSOR, "HX711 [%d] initial tare failed: %s",
+                         i, esp_err_to_name(err));
+            } else {
+                ESP_LOGI(TAG_SENSOR, "Initial tare complete for [%d]. Offset=%" PRId32,
+                         i, offset[i]);
+            }
+        }
+
+        if (all_scales_tared) {
+            calibration_err = save_scale_calibration(offset);
+            if (calibration_err != ESP_OK) {
+                ESP_LOGE(TAG_SENSOR, "Failed to persist tare offsets: %s",
+                         esp_err_to_name(calibration_err));
+            } else {
+                ESP_LOGI(TAG_SENSOR, "Tare offsets saved to NVS");
+            }
+        }
+    } else {
+        ESP_LOGE(TAG_SENSOR, "Saved tare offsets are unavailable or invalid: %s",
+                 esp_err_to_name(calibration_err));
+    }
 
     for (int i = 0; i < 2; i++) {
-        esp_err_t err = hx711_tare(&hx[i], &offset[i]);
-        hx711_fault[i] = (err != ESP_OK);
-        if (err != ESP_OK) {
-            ESP_LOGE(TAG_SENSOR, "HX711 [%d] tare failed!", i);
-        } else {
-            ESP_LOGI(TAG_SENSOR, "Tare complete for [%d]. Offset=%" PRId32, i, offset[i]);
+        hx711_fault[i] = !scale_ready[i];
+        if (!scale_ready[i]) {
+            ESP_LOGE(TAG_SENSOR, "HX711 [%d] disabled until valid tare offsets are available", i);
         }
     }
 
@@ -718,25 +892,30 @@ void sensor_task(void *arg)
         for (int i = 0; i < 2; i++) {
             bool ir_detected =
                 gpio_get_level(ir_sensor_pins[i]) == IR_SENSOR_DETECTED_LEVEL;
-            int32_t raw;
-            esp_err_t err = hx711_read_raw(&hx[i], &raw);
-            hx711_fault[i] = (err != ESP_OK);
-            if (err == ESP_OK) {
-                int32_t net_raw = raw - offset[i];
-                float weight_grams = (float)net_raw / HX711_CALIBRATION_FACTOR;
+            if (scale_ready[i]) {
+                int32_t raw;
+                esp_err_t err = hx711_read_raw(&hx[i], &raw);
+                hx711_fault[i] = (err != ESP_OK);
+                if (err == ESP_OK) {
+                    int32_t net_raw = raw - offset[i];
+                    float weight_grams = (float)net_raw / HX711_CALIBRATION_FACTOR;
 
-                if (weight_grams < 0.0f) {
-                    weight_grams = -weight_grams;
-                }
-                if (weight_grams < HX711_ZERO_THRESHOLD_G) {
-                    weight_grams = 0.0f;
-                }
+                    if (weight_grams < 0.0f) {
+                        weight_grams = -weight_grams;
+                    }
+                    if (weight_grams < HX711_ZERO_THRESHOLD_G) {
+                        weight_grams = 0.0f;
+                    }
 
-                // Lưu vào biến toàn cục để các task khác dùng chung
-                compartment_weight[i] = weight_grams;
-                weight_has_item[i] = (weight_grams >= HX711_ZERO_THRESHOLD_G);
+                    // Lưu vào biến toàn cục để các task khác dùng chung
+                    compartment_weight[i] = weight_grams;
+                    weight_has_item[i] = (weight_grams >= HX711_ZERO_THRESHOLD_G);
+                } else {
+                    ESP_LOGW(TAG_SENSOR, "HX711 [%d] read failed: %s",
+                             i, esp_err_to_name(err));
+                }
             } else {
-                ESP_LOGW(TAG_SENSOR, "HX711 [%d] read failed: %s", i, esp_err_to_name(err));
+                hx711_fault[i] = true;
             }
 
             compartment_has_item[i] = ir_detected || weight_has_item[i];
@@ -840,77 +1019,3 @@ void app_main(void)
     xTaskCreate(business_logic_task, "State Machine", 4 * 1024, NULL, 2, NULL);
 }
 
-
-/*
-#include <inttypes.h>
-#include <stdbool.h>
-#include <stddef.h>
-
-#include "esp_err.h"
-#include "esp_log.h"
-#include "freertos/FreeRTOS.h"
-#include "freertos/task.h"
-#include "hx711.h"
-
-#define HX711_SAMPLE_COUNT 10
-#define HX711_CALIBRATION_FACTOR 434.0f
-
-static const char *TAG = "HX711_TEST";
-static hx711_pin scales[] = {
-    {.DT = 36, .SCK = 32},
-    {.DT = 39, .SCK = 33},
-};
-static int32_t offsets[sizeof(scales) / sizeof(scales[0])];
-
-static esp_err_t read_average(hx711_pin *scale, int32_t *average)
-{
-    int64_t total = 0;
-    for (int sample = 0; sample < HX711_SAMPLE_COUNT; sample++) {
-        int32_t reading;
-        esp_err_t err = hx711_read_raw(scale, &reading);
-        if (err != ESP_OK) {
-            return err;
-        }
-        total += reading;
-    }
-
-    *average = (int32_t)(total / HX711_SAMPLE_COUNT);
-    return ESP_OK;
-}
-
-void app_main(void)
-{
-    const size_t scale_count = sizeof(scales) / sizeof(scales[0]);
-
-    for (size_t i = 0; i < scale_count; i++) {
-        ESP_ERROR_CHECK(hx711_init(&scales[i]));
-        ESP_ERROR_CHECK(hx711_tare(&scales[i], &offsets[i]));
-        ESP_LOGI(TAG, "Can %u da tru bi, offset=%" PRId32,
-                 (unsigned)(i + 1), offsets[i]);
-    }
-    ESP_LOGI(TAG, "Dat qua can len cac can de kiem tra gia tri RAW.");
-
-    while (true) {
-        for (size_t i = 0; i < scale_count; i++) {
-            int32_t raw_average;
-            esp_err_t err = read_average(&scales[i], &raw_average);
-            if (err != ESP_OK) {
-                ESP_LOGE(TAG, "Can %u doc that bai: %s",
-                         (unsigned)(i + 1), esp_err_to_name(err));
-                continue;
-            }
-
-            int64_t net_raw = (int64_t)raw_average - offsets[i];
-            float weight_grams = (float)net_raw / HX711_CALIBRATION_FACTOR;
-            if (weight_grams < 0.0f) {
-                weight_grams = -weight_grams;
-            }
-            ESP_LOGI(TAG, "Can %u: RAW=%" PRId32 " | sau tru bi=%" PRId64
-                     " | khoi luong uoc tinh=%.1f g",
-                     (unsigned)(i + 1), raw_average, net_raw, weight_grams);
-        }
-
-        vTaskDelay(pdMS_TO_TICKS(1000));
-    }
-}
-*/

@@ -96,7 +96,7 @@ Firmware subscribe các topic dưới đây theo QoS 1. Payload gửi xuống l�
 | `ptit/{id}/verified/qr_otp/failed` | `-1` | QR/OTP nhận hàng không hợp lệ; TFT hiện thông báo sai mã. Giao diện hiện tại điều hướng về màn hình nhập OTP. |
 | `ptit/{id}/locker/open` | `<index>,<mode>` ví dụ `0,deposit`, `1,pickup`, `0,reclaim` hoặc `0,emergency` | Mở ngăn. `index` bắt đầu từ 0; `deposit` là gửi hàng, `pickup` là khách nhận hàng, `reclaim` là shipper thu hồi hàng. `emergency` là admin mở khẩn cấp và không bắt đầu hoặc thay đổi giao dịch. |
 | `ptit/{id}/maintenance/locker` | `1` / `0` | Bật/tắt bảo trì toàn tủ. Khi bật, tủ khóa luồng thao tác thường và hiện màn hình bảo trì. Nên publish retained để khôi phục trạng thái sau reconnect. |
-| `ptit/{id}/maintenance/compartment` | `<index>,<state>` ví dụ `0,1` hoặc `1,0` | Bật/tắt bảo trì một ngăn. Index bắt đầu từ 0; state `1` là bảo trì, `0` là hoạt động. Nên publish retained. |
+| `ptit/{id}/maintenance/compartment` | `<idx1>,<state1>,<idx2>,<state2>` ví dụ `0,1,1,0` | Snapshot trạng thái bảo trì của cả hai ngăn trong một retained message. `idx1` cố định là `0`, `idx2` cố định là `1`; state `1` là bảo trì, `0` là hoạt động. |
 
 ### Lưu ý lệnh mở ngăn
 
@@ -128,10 +128,12 @@ Trong MQTTX, chọn **Plaintext**, nhập topic đầy đủ và payload tương
 | Mô phỏng shipper đã xác minh | `ptit/Tu_1/verified/shipper` | `1` |
 | Bật bảo trì tủ | `ptit/Tu_1/maintenance/locker` | `1` |
 | Tắt bảo trì tủ | `ptit/Tu_1/maintenance/locker` | `0` |
-| Bảo trì ngăn 1 | `ptit/Tu_1/maintenance/compartment` | `0,1` |
-| Cho ngăn 1 hoạt động | `ptit/Tu_1/maintenance/compartment` | `0,0` |
+| Bảo trì ngăn 1 | `ptit/Tu_1/maintenance/compartment` | `0,1,1,0` |
+| Bảo trì ngăn 2 | `ptit/Tu_1/maintenance/compartment` | `0,0,1,1` |
+| Bảo trì cả hai ngăn | `ptit/Tu_1/maintenance/compartment` | `0,1,1,1` |
+| Không ngăn nào bảo trì | `ptit/Tu_1/maintenance/compartment` | `0,0,1,0` |
 
-Với trạng thái bảo trì, bật **Retain** để firmware nhận lại trạng thái khi reconnect. Không bật Retain cho kết quả xác minh hay lệnh mở vì đây là phản hồi theo một giao dịch cụ thể, không phải trạng thái bền vững. Khi thử thủ công, nên tạm dừng backend để tránh backend đồng thời phản hồi các bản tin test.
+Với trạng thái bảo trì, bật **Retain** để firmware nhận lại trạng thái khi reconnect. Mỗi lần một ngăn thay đổi, backend phải gửi lại trạng thái hiện tại của cả hai ngăn trong payload. Không bật Retain cho kết quả xác minh hay lệnh mở vì đây là phản hồi theo một giao dịch cụ thể, không phải trạng thái bền vững. Khi thử thủ công, nên tạm dừng backend để tránh backend đồng thời phản hồi các bản tin test.
 
 ## 6. Luồng nghiệp vụ đầy đủ
 

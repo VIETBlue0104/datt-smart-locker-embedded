@@ -103,9 +103,10 @@ Backend gửi lệnh retained (QoS 1) tới các topic:
 | Topic | Payload | Tác dụng |
 |---|---|---|
 | `ptit/{id}/maintenance/locker` | `1` / `0` | Bật / tắt bảo trì toàn tủ. Khi bật, màn hình báo bảo trì, mọi thao tác thường và bản tin ứng dụng bị chặn, hai LED chuyển xanh dương. Kết nối MQTT và heartbeat `ONLINE` vẫn duy trì. |
-| `ptit/{id}/maintenance/compartment` | `<idx>,<state>` ví dụ `0,1` hoặc `0,0` | Bật / tắt bảo trì ngăn có index `idx` (0 hoặc 1). Ngăn đó không nhận lệnh mở và không gửi status/event; LED ngăn chuyển xanh dương. Ngăn còn lại vẫn hoạt động bình thường. |
+| `ptit/{id}/maintenance/compartment` | `<idx1>,<state1>,<idx2>,<state2>` ví dụ `0,1,1,0` | Snapshot bảo trì của cả hai ngăn trong một bản tin retained. `idx1` luôn là `0`, `idx2` luôn là `1`; state `1` là bảo trì, `0` là hoạt động. |
 
 `1` là bảo trì, `0` là hoạt động bình thường. Backend cần publish trạng thái retained để tủ khôi phục chế độ sau khi reconnect/khởi động lại; chỉ xóa bảo trì sau khi admin được xác thực. Firmware không xác minh danh tính người publish nên broker/backend phải giới hạn quyền publish các topic này.
+Mỗi lần trạng thái một ngăn thay đổi, backend cần gửi lại trạng thái hiện tại của cả hai ngăn trong payload retained.
 
 ## Luồng hoạt động
 
@@ -130,7 +131,7 @@ Backend gửi lệnh retained (QoS 1) tới các topic:
    - topic `ptit/{id}/locker/open`, payload `0,deposit`
    - topic `ptit/{id}/verified/customer`, payload `2`
    - topic `ptit/{id}/maintenance/locker`, payload `1` hoặc `0`, bật **Retain** để trạng thái được khôi phục sau reconnect
-   - topic `ptit/{id}/maintenance/compartment`, payload `0,1` hoặc `0,0`, bật **Retain**
+   - topic `ptit/{id}/maintenance/compartment`, payload `0,1,1,0` (ngăn 1), `0,0,1,1` (ngăn 2), `0,1,1,1` (cả hai), hoặc `0,0,1,0` (không ngăn nào), bật **Retain**
 4. Khi thử bằng MQTTX nên tắt backend để bản tin không bị trả lời chồng.
 
 ## Ghi chú

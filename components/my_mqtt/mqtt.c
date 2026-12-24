@@ -102,6 +102,7 @@ static void mqtt_event_handler(void *handler_args, esp_event_base_t base, int32_
             my_mqtt_subscribe(TOPIC_PREFIX "maintenance/compartment", 1);
             // Chỉ subscribe topic của chính tủ này
             my_mqtt_subscribe(TOPIC_PREFIX "verified/shipper", 1);
+            my_mqtt_subscribe(TOPIC_PREFIX "reserved/compartment", 1);
             my_mqtt_subscribe(TOPIC_PREFIX "verified/order", 1);
             my_mqtt_subscribe(TOPIC_PREFIX "verified/customer", 1);
             my_mqtt_subscribe(TOPIC_PREFIX "locker/open", 1);
